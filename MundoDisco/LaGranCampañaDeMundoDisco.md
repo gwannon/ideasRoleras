@@ -38,7 +38,7 @@ Como este libro tiene un montón de páginas, he hecho una sinopsis rápida. En 
 
 ### Capítulo 1. Dura lex, sed lex
 
-Lord Vetinari, el patricio de Ankh-Morpork, dentro de sus políticas de reinserción social de criminales, permite conmutar las penas de cárcel a cambio de trabajar de entrevistadoras del censo electoral municipal.
+Lord Vetinari, el patricio de Ankh-Morpork, dentro de sus políticas de reinserción social de criminales, permite conmutar las penas de cárcel a cambio de trabajar de entrevistadoras del censo electoral municipal para Wilbuck Moreless, el encargado municipal del censo.
 
 Muy pocas han aceptado trabajar de encuestadoras para reducir sus condenas o librarse de ir a la cárcel, pero siempre hay nuevas tontas que creen que es una opción aceptable y hoy esas tontas son tus jugadoras.
 
@@ -60,11 +60,11 @@ A la vuelta al almacén donde Wilbuck guarda toda la información que recoge y q
 
 ### Capítulo 3. Luchadores por la democracia
 
-Si no hacen algo, el tema del censo se va al garete. Así que tus jugadoras deberán devanarse los sesos para conseguir hacer las entrevistas, hasta que finalmente descubren el poder del chisme.
+Si no hacen algo, el tema del censo se va al garete. Según Wilbuck si consiguen hacer el censo, se podría pasar de una democracia unipersonal a una multipersonal, que él está convencido que es una gran mejora para la ciudad. Así que tus jugadoras deberán devanarse los sesos para conseguir hacer las entrevistas, hasta que finalmente descubren el poder del chisme.
 
 Gracias a los chismes, el censo va muy bien, demasiado bien incluso. Según Wilbuck en muy pocas semanas podrían tenerlo terminado y con ello, los aires de la democracia multipersonal podrían empezar a soplar y traer aire limpio a las malolientes calles de Ankh-Morpork, podridas por la pestilencia de la democracia unipersonal. 
 
-XXX
+Con la cantidad de encuestas rellenadas, Wilbuck necesita más almacenes de datos y que estén conectados, así que buscará a Trazcuatro para que conecte mediante tubería de agua otros dos almacenes que ha comprado y que está llenado con los datos que le consiguen tus jugadoras. 
 
 ### Capítulo 4. La caída del Patricio
 
