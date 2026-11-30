@@ -12,6 +12,8 @@ Otra opción para acabar con los almacenes de datos es sindicar a los diablillos
 
 XXX
 
+\sp
+
 \sinc
 
 ## Cameos y momentos estelares

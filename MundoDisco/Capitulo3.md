@@ -63,6 +63,12 @@ Una de las mañana al ir a la zona de cocina a desayunar, se encontrarán con Tr
 
 XXX
 
+### Permisos de construcción
+
+Recuerdas «Las 12 Pruebas de Asterix», cuando tienen que pasar la casa de los locos que es un tremendo edificio lleno de burocracia, pues eso es esta escena. XXX
+
+XXX
+
 \sp
 
 \sinc
@@ -79,6 +85,6 @@ XXX
 
 Estas son las apariciones estelares que puedes meter en este capítulo:
 
-* **Lady Sybil Ramkin:** Es posible que durante sus movimientos por la ciudad se encuentren con Lady Sybil Ramkin paseando a alguno de sus dragones de pantano, esas desgracias de la naturaleza que nadie saben como han conseguido llegar al presente sin extinguirse. Quizás alguno de los dragones erupte algo de fuego durante el encuentro o XXX
 * **XXX:** XXX
+* **Lady Sybil Ramkin:** Es posible que durante sus movimientos por la ciudad se encuentren con Lady Sybil Ramkin paseando a alguno de sus dragones de pantano, esas desgracias de la naturaleza que nadie saben como han conseguido llegar al presente sin extinguirse. Quizás alguno de los dragones erupte algo de fuego durante el encuentro y creen alguna situación divertida, como que le prenda el culo a alguien que les haya molestado mientras hacían las encuestas o que queme algún puesto de comida y cree algún tipo de comida deliciosa, como patatas asadas rellenas de queso y bacón. Lo divertido es que le dejen a alguna de tus jugadoras ponerle nombre como el «paquecón» (PAtata+QUEso+baCÓN). Si puedes, haz que el «paquecón» sea recurrente el resto de la partida con gente hablando sobre él, comiéndolo o pidiéndolo.
 * **Cohen el bárbaro:** No nos olvidemos que si tienen monturas u otro medio de transporte, seguramente se lo robará para seguir con sus aventuras por todo Mundodisco, aunque siempre parezca que está todo el rato en Ankh-Morpork por lo mucho que aparece en la aventura. Si intentan usar lo del chisme con Cohen de poco servirá porque es un bárbaro sanguinario, pero nada chismoso. Su mamá ya le dijo que a la gente barbara de bien no cuenta ni escucha chismes.

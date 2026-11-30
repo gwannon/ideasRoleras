@@ -70,6 +70,10 @@ Con la cantidad de encuestas rellenadas, Wilbuck necesita más almacenes de dato
 
 XXX
 
+### Capítulo 5. La Résistance
+
+XXX
+
 Los almacenes de datos están gestionados por millones geniecillos ultrarrápidos que buscan los datos que Wilbuck requiere en segundos. Estos diablillos gastan muchísima agua para beber y asearse y eso está secando los manantiales de la ciudad. Además, comen muchísimos y defecan mucho más y sus purines acaban en el Ankh. Eso hace que en el Ankh huela aún peor y ya no se pueda ni pescar con un arpón andando sobre la superficie.
 
 XXX
@@ -78,9 +82,7 @@ Cuando hayan descubierto todo el plan de Wilbuck, debería ser demasiado tarde p
 
 XXX
 
-### Capítulo 5. La Résistance
 
-XXX
 
 La única manera de derrotarle es acabar con su fuente de poder, los edificios donde se guardan las encuestas y las estadísticas, o como Wilbuck llama, los almacenes de datos.
 
@@ -89,8 +91,6 @@ XXX
 ### Capítulo 6. El regreso del Patricio
 
 XXX
-
-
 
 
 
@@ -170,7 +170,7 @@ La Esta-Listica niega la Suerte, ya que son totalmente incompatibles, no existe 
 
 Por último, un practicante de la Esta-Listica puede demostrar que una situación o plan que tiene unas probabilidades de **uno entre un millón** en realidad son unas probabilidades de 0.000001%, que es ridículamente baja. Así que la regla de uno entre un millón no puede afectar a una esta-lista. La esta-lista no puede aprovecharse de esta regla, ni otros puede de usar esta regla en perjuicio o beneficio de la esta-lista.
 
-> Nota importante, las practicantes de la Esta-Listica no son magos y, por tanto, la MUERTE no está obligada a ir a buscar su alama cuando muera. Lo cual no quiere decir que no vaya, pero solo si ella quiera. Quizás quiera que la esta-lista revise los datos y los porcentajes del informe trimestral de productividad que tiene que presentar la semana que viene.  
+> Nota importante, las practicantes de la Esta-Listica no son magos y, por tanto, la MUERTE no está obligada a ir a buscar su alma cuando muera. Lo cual no quiere decir que no vaya, pero solo si ella quiera. Quizás quiera que la esta-lista revise los datos y los porcentajes del informe trimestral de productividad que tiene que presentar la semana que viene.  
 
 [ESPERAR A LAS REGLAS TRADUCIDAS]
 
@@ -816,14 +816,17 @@ Piensa que llevas dos capítulos y no ha aparecido ningún enemigo claro. Segura
 
 La Universidad Invisible es un lugar genial para tener momentos estelares, porque todo es posible. Rayos mágicos perdidos, maldiciones sin control y personajes muy extravagantes.
 
-* Un rayo mágico de quién sabe donde alcanza a tu jugadora. Desde ese momento puede leer las mentes, literalmente. Lo que la gente piensa aparece escrito en su frente (y con faltas de ortografía). Lo que no sabe, a no ser que se lo digan el resto, es que todo lo que está pensando también aparece en su frente.
-* Hay una cata ciega para el concurso del mejor vino de retrouvas. A los magos les encanta el vino de retrouvas, por eso de jugar con el «continuum» del tiempo y joderlo irremediablemente. Uno de los catadores oficiales esta ya de reseca de la borrachera que va a tener después de la cata y está indispuesto. Tu jugadora deberá participar, pero debe tener cuidado porque si se emborracha sin haber tenido antes la resaca puede romper el continuo espacio-temporal o pillar una diarrea muy grave. 
-* Un libro con lomos de hierro y cadenas rotas aparece aleteando hacia tu jugadora y se cierra atrapando la cara de tu jugadora. Lo que haga a partir de ahora es cosa de tu jugadora, cierra los ojos o los abre y lee lo que hay escrito, los abre un poquito, pero sin mirar directamente, las opciones son muchas. Sea como sea, dale alguna ventaja temporal para que se mole, como volverse invisible (dejando un contorno borroso), o flotar (que no volar). Hay jugadoras a las que les gusta el drama, así que también puedes tirar por ese camino. Quizás ahora le siga la mala suerte o atraiga la mala suerte para los demás, o tal vez no pueda volver a usar la S y «zolo pueda comunicarze con la zeta».
+* Un rayo mágico lanzado desde quién sabe donde (en realidad la propia campaña cuando nadie miraba) alcanza a tu jugadora. Desde ese momento puede leer las mentes, literalmente. Lo que la gente piensa aparece escrito en su frente (y con faltas de ortografía). Lo que no sabe, a no ser que se lo digan el resto, es que todo lo que está pensando también aparece en su frente.
+* Hay una cata ciega para el concurso del mejor vino de retrouvas. A los magos les encanta el vino de retrouvas, por eso de jugar con el «continuum» del tiempo y joderlo irremediablemente. Uno de los catadores oficiales esta ya de reseca de la borrachera que va a tener después de la cata y está indispuesto. En realidad, la que debe preocuparse de emborrachar luego al catador es la _campaña_, porque es bastante poderosa, pero no puede joder el espacio-tiempo o le pondrá caldo en las reseñas de internet y no se descargará la _campaña_. Tu jugadora deberá participar, pero debe tener cuidado porque si se emborracha sin haber tenido antes la resaca puede romper el continuo espacio-temporal o pillar una diarrea muy grave.
+* Un libro con lomos de hierro y cadenas rotas aparece aleteando hacia tu jugadora y se cierra atrapando la cara de tu jugadora (otra vez la _campaña_ divirtiéndose en la biblioteca). Lo que haga a partir de ahora es cosa de tu jugadora, cierra los ojos o los abre y lee lo que hay escrito, los abre un poquito, pero sin mirar directamente, las opciones son muchas. Sea como sea, dale alguna ventaja temporal para que se mole, como volverse invisible (dejando un contorno borroso), o flotar (que no volar). Hay jugadoras a las que les gusta el drama, así que también puedes tirar por ese camino. Quizás ahora le siga la mala suerte o atraiga la mala suerte para los demás, o tal vez no pueda volver a usar la S y «zolo pueda comunicarze con la zeta».
 
 Estos son los personajes que puedes meter si la historia decae:
 
 * **Rincewind:** Sea como sea el cameo, Rincewind estará corriendo mientras se agarra su sombrero con una mano y se sujeta la túnica con la otra. Y detrás del mago vendrá algo malo, siempre. Si quieres, que tus jugadoras dejen un lugar, ver a Rincewind pasar como una exhalación es la mejor manera.
 * **El bibliotecario:** Sí o sí hay que sacar al bibliotecario. Quizás este en el comedor comiendo sus cereales o tal vez le vean fugazmente moviéndose acrobáticamente entre los pasillos de su biblioteca dejando libros en los estantes más altos. Y no te olvides de hacer los «Ook» de rigor.
+
+
+
 * **Cohen el bárbaro:** El bárbaro no suele acercarse a la magia, pero nada impide que se haya metido una gesta menor de matar ratas en las cloacas por dinero, se haya perdido y haya salido por los desagües de la Universidad Invisible. Quizás salude y se vuelva a bajar a las alcantarillas o quizás robe algo cercano, brillante y/o que parezca de valor.
 
 
@@ -901,6 +904,12 @@ Una de las mañana al ir a la zona de cocina a desayunar, se encontrarán con Tr
 
 XXX
 
+### Permisos de construcción
+
+Recuerdas «Las 12 Pruebas de Asterix», cuando tienen que pasar la casa de los locos que es un tremendo edificio lleno de burocracia, pues eso es esta escena. XXX
+
+XXX
+
 
 
 
@@ -917,8 +926,8 @@ XXX
 
 Estas son las apariciones estelares que puedes meter en este capítulo:
 
-* **Lady Sybil Ramkin:** Es posible que durante sus movimientos por la ciudad se encuentren con Lady Sybil Ramkin paseando a alguno de sus dragones de pantano, esas desgracias de la naturaleza que nadie saben como han conseguido llegar al presente sin extinguirse. Quizás alguno de los dragones erupte algo de fuego durante el encuentro o XXX
 * **XXX:** XXX
+* **Lady Sybil Ramkin:** Es posible que durante sus movimientos por la ciudad se encuentren con Lady Sybil Ramkin paseando a alguno de sus dragones de pantano, esas desgracias de la naturaleza que nadie saben como han conseguido llegar al presente sin extinguirse. Quizás alguno de los dragones erupte algo de fuego durante el encuentro y creen alguna situación divertida, como que le prenda el culo a alguien que les haya molestado mientras hacían las encuestas o que queme algún puesto de comida y cree algún tipo de comida deliciosa, como patatas asadas rellenas de queso y bacón. Lo divertido es que le dejen a alguna de tus jugadoras ponerle nombre como el «paquecón» (PAtata+QUEso+baCÓN). Si puedes, haz que el «paquecón» sea recurrente el resto de la partida con gente hablando sobre él, comiéndolo o pidiéndolo.
 * **Cohen el bárbaro:** No nos olvidemos que si tienen monturas u otro medio de transporte, seguramente se lo robará para seguir con sus aventuras por todo Mundodisco, aunque siempre parezca que está todo el rato en Ankh-Morpork por lo mucho que aparece en la aventura. Si intentan usar lo del chisme con Cohen de poco servirá porque es un bárbaro sanguinario, pero nada chismoso. Su mamá ya le dijo que a la gente barbara de bien no cuenta ni escucha chismes.
 
 
@@ -939,7 +948,35 @@ XXX
 
 
 
+Este capítulo es un capítulo únicamente de acción. Son una sucesión de escenas de acción durante los disturbios que ha provocado Wilbuck. Son escenas muy divertidas y bastante ridículas muchas veces. Tus jugadoras deberán superarlas para sobrevivir a los disturbios y averiguar que ha tramado Wilbuck.
+
+El orden no es importante presenta las escenas a tu gusto, lo único importante es que cada vez estén más cerca del Palacio de Patricio. Si una situación no te cuadra en ese proceso de acercarte al palacio, es fácil adaptarlo a otra localización.
+
+
+
+## Disturbios …
+
+
+
 XXX
+
+
+
+## … y saqueos
+
+
+
+XXX
+
+
+
+## Caída del Patricio Vetinari y ascenso del Patricio Moreless
+
+
+
+XXX
+
+
 
 
 
@@ -951,7 +988,7 @@ Pasan muchas cosas en este capítulo, así que las posibilidades de momentos est
 
 * XXX
 * XXX
-* Durante los saqueos los desbocados caballos de una carreta por el fuego y el ruido van a atropellar a una dulce ancianita que está en mi mitad de la calle moviéndose lentamente sin saber qué hacer. Tu jugadora deberá detener la carreta y evitar que la señora sea atropellada. En realidad, este no es el momento estelar, el momento estelar es cuando aparezca la dueña del carro y se le ponga a gritar porque ha roto su carro. Déjale que le dé un puñetazo en la cara y le deje seco de un golpe. Ese es el momento estelar real. Si ves que no reacciona que empiece a gritarle a la anciana y que esta se ponga a llorar.
+* Durante los saqueos los desbocados caballos de una carreta por el fuego y el ruido van a atropellar a una dulce ancianita (encarnada por la _campaña_ claro) que está en mi mitad de la calle moviéndose lentamente sin saber qué hacer. Tu jugadora deberá detener la carreta y evitar que la señora sea atropellada. En realidad, este no es el momento estelar, el momento estelar es cuando aparezca la dueña del carro y se le ponga a gritar porque ha roto su carro. Déjale que le dé un puñetazo en la cara y le deje seco de un golpe. Ese es el momento estelar real. Si ves que no reacciona que empiece a gritarle a la anciana y que esta se ponga a llorar.
 
 Si ves que la historia decae puede hacer unos cameos con:
 
@@ -982,6 +1019,8 @@ XXX
 Otra opción para acabar con los almacenes de datos es sindicar a los diablillos. Tan fácil como explicarles que lo que pone en sus pactos infernales de servicio que firmaron con Wilbuck, más conocido como convenio colectivo, pone muchas cosas y algunas de ellas no se las han estado dando. De ahí a la huelga hay muy poco.
 
 XXX
+
+
 
 
 
@@ -1040,6 +1079,8 @@ XXX
 
 
 
+
+
 ## Cameos y momentos estelares
 
 
@@ -1048,10 +1089,9 @@ XXX
 
 Es el capítulo final así que los cameos que puedes meter deben ser espectaculares:
 
-* **XXX:** XXX
+* **La MUERTE:** A ver, seamos sinceros, en este capítulo debería poder haber muertes y si hay muertes, tiene que venir la propia MUERTE, la original, la que habla en mayúsculas, no la copia falsa que salió al principio que hablaba en cursiva. Las apariciones de MUERTE deben ser parte momento de asombro total (¡Ohhh, dios mío! Es la gran segadora que viene a por mi alma) con un pequeño detalle totalmente ridículo, como una bolsa de rafia con «Bonjour, Paris» serigrafiado y lleno de baguettes y cruasanes que ha comprado para su club de lectura que se reúne esta tarde en su dominio. Hazme caso, si eres fan de Mundodisco, morir y que te venga a buscar la MUERTE, hace que tu muerte sea la más molona de tu mesa.
 * **Cohen el bárbaro:** Si tienen monturas u otro medio de transporte, seguramente aparecerá y se lo robará.
-
-
+* **XXX:** XXX
 
 
 
