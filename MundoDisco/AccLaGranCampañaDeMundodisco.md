@@ -900,15 +900,25 @@ Seguramente tu mesa no entienda nada y se quede que la ciencia sea disfraces rar
 
 
 
-Una de las mañana al ir a la zona de cocina a desayunar, se encontrarán con Trazcuatro preparando café. Si la interrogan les dirá que lleva un par de semanas en el almacén montando su sistema de comunicación por agua entre este, como ella lo llama, almacén de datos y otro que Wilbuck ha conseguido en el otro extremo de la ciudad. Si le pregunta que como es que no la han visto, les dirá que es muy discreta y que es la lleva haciendo el café todas las mañanas desde hace días o se creían que la jarra de café era mágica y se llenaba sola.
+Una de las mañana al ir a la zona de cocina a desayunar, se encontrarán con Trazcuatro preparando café. Si la interrogan les dirá que lleva un par de semanas en el almacén montando su sistema de comunicación por agua entre este, como ella lo llama, almacén de datos y otro que Wilbuck ha conseguido en el otro lado del rio. Si le pregunta que como es que no la han visto, les dirá que es muy discreta y que es la lleva haciendo el café todas las mañanas desde hace días o se creían que la jarra de café era mágica y se llenaba sola.
 
 XXX
 
 ### Permisos de construcción
 
-Recuerdas «Las 12 Pruebas de Asterix», cuando tienen que pasar la casa de los locos que es un tremendo edificio lleno de burocracia, pues eso es esta escena. XXX
+Recuerdas «Las 12 Pruebas de Asterix», cuando tienen que pasar la casa de los locos que es un tremendo edificio lleno de burocracia, pues eso es esta escena. En este caso necesitan un permiso para tirar una tubería entre las dos orillas del Ankh. 
+
+> Aunque pueda parecer complicado lo de tender tuberías bajo el agua, en el caso del Ankh es bastante sencillo, simplemente coges una pala y excavas en la semi-sólida agua del río y pone las tuberías mientras se llena el agujero lentamente de agua. Lo complicado es que no te roben las tuberías de plomo mientras haces las obras.
+
+
 
 XXX
+
+### Empiezan las obras
+
+Si una vez conseguido el permiso de construcción quieren pasarse por la ribera del río para ver como van las obras, verán que el río huele peor que de normal. Es un olor a azufre bastante insoportable, muy parecido al cuándo los diablillos del almacén de datos se tiran flatulencias. En realidad, la gran cantidad de heces de diablillo que generan los dos almacenes de datos están llegando al río. No solo hacen que huela peor también que sea más sólido.
+
+No deberían sospechar que los almacenes estén contaminando el río, pero puedes ir dejándolo caer para que en capítulos siguientes el tema de la contaminación entre en la historia.
 
 
 
@@ -1286,7 +1296,7 @@ Pues, esto es muy sencillo. Después de leerte toda la campaña y ver de qué tr
 
 «La gran campaña de Mundodisco» es una campaña NO OFICIAL creado por [Gwannon](https://gwannon.com) para «Terry Pratchett’s Discworld: Adventures in Ankh-Morpork» de la editorial Modiphius. Está preparada para una directora de juego y de 1 a 4 jugadoras con personajes recién creados o muy poca experiencia.
 
-La campaña trae en sus 53 páginas reglas de específicas de creación de personajes, una nueva forma de magia, la Esta-Listica, una campaña estructurada en 6 capítulos con sus PNJ y cameos, muchísimos cameos.
+La campaña trae en sus 58 páginas reglas de específicas de creación de personajes, una nueva forma de magia, la Esta-Listica, una campaña estructurada en 6 capítulos con sus PNJ y cameos, muchísimos cameos.
 
 La campaña se entrega sin haber sido testeada para nada. Como autor, si testeara lo que escribo, sería de esos que testea sus juegos.
 
