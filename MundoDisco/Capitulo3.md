@@ -91,12 +91,14 @@ No deberían sospechar que los almacenes estén contaminando el río, pero puede
 
 XXX
 
-* XXX
+Si no has gastado todos los momentos estelares de Capítulo 1, al volver a las calles de Ankh-Morpork, puedes usarlos en este capítulo de nuevo. Aun así quí tiene algunos momentos estelares nuevos para que los uses con tu mesa:
+
+* La _campaña_ va a buscar la forma de que tu jugadora haga un descubrimiento gastronómico increíble. Por ejemplo, haciendo que tu maga (aprovechando un desastre mágico) prenda mágicamente sin querer algún puesto de comida y cree algún tipo de comida deliciosa, como patatas asadas rellenas de queso y bacón. O quizas al frenar un caballo desbocado que tiraba de un carro llevo de toneles, acabe mezclando vodka del Eje y restos de naranjas. Sea como sea, lo divertido es que le dejes a la jugadora ponerle nombre como el «paquecón» (PAtata+QUEso+baCÓN) o «Naranjada ejeña». Si puedes, en siguientes sesiones haz que estos platos y bebidas sean recurrentes en la partida con gente hablando sobre ellos, comiéndolos, bebiéndolos o pidiéndolos delante suyo. Y si reclaman su autoría que nadie les crea.
 * XXX
 * XXX
 
-Estas son las apariciones estelares que puedes meter en este capítulo:
+Estas son los cameos que puedes meter en este capítulo:
 
 * **XXX:** XXX
-* **Lady Sybil Ramkin:** Es posible que durante sus movimientos por la ciudad se encuentren con Lady Sybil Ramkin paseando a alguno de sus dragones de pantano, esas desgracias de la naturaleza que nadie saben como han conseguido llegar al presente sin extinguirse. Quizás alguno de los dragones erupte algo de fuego durante el encuentro y creen alguna situación divertida, como que le prenda el culo a alguien que les haya molestado mientras hacían las encuestas o que queme algún puesto de comida y cree algún tipo de comida deliciosa, como patatas asadas rellenas de queso y bacón. Lo divertido es que le dejen a alguna de tus jugadoras ponerle nombre como el «paquecón» (PAtata+QUEso+baCÓN). Si puedes, haz que el «paquecón» sea recurrente el resto de la partida con gente hablando sobre él, comiéndolo o pidiéndolo.
-* **Cohen el bárbaro:** No nos olvidemos que si tienen monturas u otro medio de transporte, seguramente se lo robará para seguir con sus aventuras por todo Mundodisco, aunque siempre parezca que está todo el rato en Ankh-Morpork por lo mucho que aparece en la aventura. Si intentan usar lo del chisme con Cohen de poco servirá porque es un bárbaro sanguinario, pero nada chismoso. Su mamá ya le dijo que a la gente barbara de bien no cuenta ni escucha chismes.
+* **Lady Sybil Ramkin:** Es posible que durante sus movimientos por la ciudad se encuentren con Lady Sybil Ramkin paseando a alguno de sus dragones de pantano, esas desgracias de la naturaleza que nadie saben como han conseguido llegar al presente sin extinguirse. Quizás alguno de los dragones erupte algo de fuego durante el encuentro y creen alguna situación divertida, como que le prenda el culo a alguien que les haya molestado mientras hacían las encuestas. Igual quema un puesto callejero y de entre las llamas sale este aperitivo sorprendente del que hablamos antes.
+* **Cohen el bárbaro:** No nos olvidemos que si tienen monturas u otro medio de transporte, seguramente se lo robará para seguir con sus aventuras por todo Mundodisco, aunque siempre parezca que está todo el rato en Ankh-Morpork por lo mucho que aparece en la aventura. Si intentan usar lo del chisme con Cohen de poco servirá porque es un bárbaro sanguinario, pero nada chismoso. Su mamá ya le dijo que la gente bárbara de bien no cuenta ni escucha chismes.

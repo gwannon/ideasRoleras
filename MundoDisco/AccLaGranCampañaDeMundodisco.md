@@ -64,7 +64,7 @@ Si no hacen algo, el tema del censo se va al garete. Según Wilbuck si consiguen
 
 Gracias a los chismes, el censo va muy bien, demasiado bien incluso. Según Wilbuck en muy pocas semanas podrían tenerlo terminado y con ello, los aires de la democracia multipersonal podrían empezar a soplar y traer aire limpio a las malolientes calles de Ankh-Morpork, podridas por la pestilencia de la democracia unipersonal. 
 
-Con la cantidad de encuestas rellenadas, Wilbuck necesita más almacenes de datos y que estén conectados, así que buscará a Trazcuatro para que conecte mediante tubería de agua otros dos almacenes que ha comprado y que está llenado con los datos que le consiguen tus jugadoras. 
+Con la cantidad de encuestas rellenadas, Wilbuck necesita más almacenes de datos y que estén conectados, así que buscará a Trazcuatro para que conecte mediante tubería de agua otros dos almacenes que ha comprado y que está llenado con los datos que le consiguen tus jugadoras. Tus jugadoras deberán pedir un simple permiso de obra para meter una cañería que atraviese el Ankh. Parece sencillo, pero la burocracia no lo hace. 
 
 ### Capítulo 4. La caída del Patricio
 
@@ -932,14 +932,16 @@ No deberían sospechar que los almacenes estén contaminando el río, pero puede
 
 XXX
 
-* XXX
+Algunos momentos estelares para tu mesa en este capítulo:
+
+* La _campaña_ va a buscar la forma de que tu jugadora haga un descubrimiento gastronómico increíble. Por ejemplo, haciendo que tu maga prenda mágicamente sin querer algún puesto de comida y cree algún tipo de comida deliciosa, como patatas asadas rellenas de queso y bacón. O quizas al frenar un caballo desbocado, acabe mezcle de vodka del Eje y restos de naranjas. Sea como sea, lo divertido es que le dejes a la jugadora ponerle nombre como el «paquecón» (PAtata+QUEso+baCÓN) o «Naranjada ejeña». Si puedes, en siguientes sesiones haz que estos platos y bebidas sean recurrentes en la partida con gente hablando sobre ellos, comiéndolos, bebiéndolos o pidiéndolos delante suyo. Y si reclaman su autoría que nadie les crea.
 * XXX
 * XXX
 
-Estas son las apariciones estelares que puedes meter en este capítulo:
+Estas son los cameos que puedes meter en este capítulo:
 
 * **XXX:** XXX
-* **Lady Sybil Ramkin:** Es posible que durante sus movimientos por la ciudad se encuentren con Lady Sybil Ramkin paseando a alguno de sus dragones de pantano, esas desgracias de la naturaleza que nadie saben como han conseguido llegar al presente sin extinguirse. Quizás alguno de los dragones erupte algo de fuego durante el encuentro y creen alguna situación divertida, como que le prenda el culo a alguien que les haya molestado mientras hacían las encuestas o que queme algún puesto de comida y cree algún tipo de comida deliciosa, como patatas asadas rellenas de queso y bacón. Lo divertido es que le dejen a alguna de tus jugadoras ponerle nombre como el «paquecón» (PAtata+QUEso+baCÓN). Si puedes, haz que el «paquecón» sea recurrente el resto de la partida con gente hablando sobre él, comiéndolo o pidiéndolo.
+* **Lady Sybil Ramkin:** Es posible que durante sus movimientos por la ciudad se encuentren con Lady Sybil Ramkin paseando a alguno de sus dragones de pantano, esas desgracias de la naturaleza que nadie saben como han conseguido llegar al presente sin extinguirse. Quizás alguno de los dragones erupte algo de fuego durante el encuentro y creen alguna situación divertida, como que le prenda el culo a alguien que les haya molestado mientras hacían las encuestas. Igual quema un puesto callejero y de entre las llamas sale este aperitivo sorprendente del que hablamos antes.
 * **Cohen el bárbaro:** No nos olvidemos que si tienen monturas u otro medio de transporte, seguramente se lo robará para seguir con sus aventuras por todo Mundodisco, aunque siempre parezca que está todo el rato en Ankh-Morpork por lo mucho que aparece en la aventura. Si intentan usar lo del chisme con Cohen de poco servirá porque es un bárbaro sanguinario, pero nada chismoso. Su mamá ya le dijo que a la gente barbara de bien no cuenta ni escucha chismes.
 
 
