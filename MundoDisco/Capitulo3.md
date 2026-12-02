@@ -67,7 +67,7 @@ XXX
 
 Recuerdas «Las 12 Pruebas de Asterix», cuando tienen que pasar la casa de los locos que es un tremendo edificio lleno de burocracia, pues eso es esta escena. En este caso necesitan un permiso para tirar una tubería entre las dos orillas del Ankh. 
 
-> Aunque pueda parecer complicado lo de tender tuberías bajo el agua, en el caso del Ankh es bastante sencillo, simplemente coges una pala y excavas en la semi-sólida agua del río y pone las tuberías mientras el agujero se llena lentamente de agua. Lo complicado es que no te roben las tuberías de plomo mientras haces las obras.
+> Aunque pueda parecer complicado lo de tender tuberías bajo el agua, en el caso del Ankh es bastante sencillo. Simplemente, coges una pala y excavas en la semi-sólida agua del río y pones las tuberías mientras el agua se vuelve a deslizar lentamente dentro del agujero que acabas de hacer. Lo complicado es que no te roben las tuberías de plomo mientras haces las obras.
 
 \sp
 
