@@ -64,7 +64,7 @@ Si no hacen algo, el tema del censo se va al garete. Según Wilbuck si consiguen
 
 Gracias a los chismes, el censo va muy bien, demasiado bien incluso. Según Wilbuck en muy pocas semanas podrían tenerlo terminado y con ello, los aires de la democracia multipersonal podrían empezar a soplar y traer aire limpio a las malolientes calles de Ankh-Morpork, podridas por la pestilencia de la democracia unipersonal. 
 
-Con la cantidad de encuestas rellenadas, Wilbuck necesita más almacenes de datos y que estén conectados, así que buscará a Trazcuatro para que conecte mediante tubería de agua otros dos almacenes que ha comprado y que está llenado con los datos que le consiguen tus jugadoras. 
+Con la cantidad de encuestas rellenadas, Wilbuck necesita más almacenes de datos y que estén conectados, así que buscará a Trazcuatro para que conecte mediante tubería de agua otros dos almacenes que ha comprado y que está llenado con los datos que le consiguen tus jugadoras. Tus jugadoras deberán pedir un simple permiso de obra para meter una cañería que atraviese el Ankh. Parece sencillo, pero la burocracia no lo hace. 
 
 ### Capítulo 4. La caída del Patricio
 
