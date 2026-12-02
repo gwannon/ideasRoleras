@@ -175,7 +175,7 @@ Aunque todavía no deberías necesitar momentos estelares, porque el primer mome
 \sp
 
 * Una señora mayor algo ciega y sorda confunde a tu jugadora con su nieta. Tras decirle que está muy flaca, empieza darle tarteras con estofado, pasteles, sopa, caldo, etc. Puede compartirlo con sus compañeras y quedárselo para ella sola, pero desde luego va a ser la envidia de la oficina. Recuerda la máxima de Y-Voy-A-La-Ruina Escurridizo: La comida rica, si es gratis, esta más rica y si es robada, mucho más rica. ¡Buen provecho! 
-* Al llamar a una puerta, una mano (al final de un brazo que sale de detrás de la puerta, si no, sería raro ver una mano flotando sola, bueno n tan raro, digamos que), sexualmente atractiva para tu jugadora, hace un gesto con los dedos de que entre. Si acepta, hay fundido a negro y en rato volverá a su tarea con el pelo despeinado, la ropa arrugada y bastante en las nubes.
+* Al llamar a una puerta, una mano (al final de un brazo que sale de detrás de la puerta, si no, sería raro ver una mano flotando sola, bueno no tan raro, digamos que peculiar), sexualmente atractiva para tu jugadora, hace un gesto con los dedos de que entre. Si acepta, hay fundido a negro y en rato volverá a su tarea con el pelo despeinado, la ropa arrugada y bastante en las nubes.
 * En la casa hay un fiestón tremendo, música, comida, bebida, puede ser desde una despedida de soltero de hasta un velatorio enano, pero sea como sea, te invitan y te lo pasas tremendo. Eso sí, sales varias horas más tarde muy borracha y seguramente con un ojo morado, un dedo roto y/o tatuaje del que no sabes explicar su significado.  
 
 Entre los cameos que meter en tu historia tenemos:

@@ -46,7 +46,7 @@ Pasan muchas cosas en este capítulo, así que las posibilidades de momentos est
 
 * XXX
 * XXX
-* Durante los saqueos los desbocados caballos de una carreta por el fuego y el ruido van a atropellar a una dulce ancianita (encarnada por la _campaña_ claro) que está en mi mitad de la calle moviéndose lentamente sin saber qué hacer. Tu jugadora deberá detener la carreta y evitar que la señora sea atropellada. En realidad, este no es el momento estelar, el momento estelar es cuando aparezca la dueña del carro y se le ponga a gritar porque ha roto su carro. Déjale que le dé un puñetazo en la cara y le deje seco de un golpe. Ese es el momento estelar real. Si ves que no reacciona que empiece a gritarle a la anciana y que esta se ponga a llorar.
+* Durante los saqueos, los desbocados caballos de una carreta por el fuego y el ruido van a atropellar a una dulce ancianita (encarnada por la _campaña_ claro) que está en mi mitad de la calle moviéndose lentamente sin saber qué hacer. Tu jugadora deberá detener la carreta y evitar que la señora sea atropellada. En realidad, este no es el momento estelar, el momento estelar es cuando aparezca la dueña del carro y se le ponga a gritar porque ha roto su carro. Déjale que le dé un puñetazo en la cara y le deje seco de un golpe. Ese es el momento estelar real. Si ves que no reacciona que empiece a gritarle a la anciana y que esta se ponga a llorar.
 
 Si ves que la historia decae puede hacer unos cameos con:
 

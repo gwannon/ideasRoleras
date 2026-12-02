@@ -570,7 +570,7 @@ Aunque todavía no deberías necesitar momentos estelares, porque el primer mome
 
 
 * Una señora mayor algo ciega y sorda confunde a tu jugadora con su nieta. Tras decirle que está muy flaca, empieza darle tarteras con estofado, pasteles, sopa, caldo, etc. Puede compartirlo con sus compañeras y quedárselo para ella sola, pero desde luego va a ser la envidia de la oficina. Recuerda la máxima de Y-Voy-A-La-Ruina Escurridizo: La comida rica, si es gratis, esta más rica y si es robada, mucho más rica. ¡Buen provecho! 
-* Al llamar a una puerta, una mano (al final de un brazo que sale de detrás de la puerta, si no, sería raro ver una mano flotando sola, bueno n tan raro, digamos que), sexualmente atractiva para tu jugadora, hace un gesto con los dedos de que entre. Si acepta, hay fundido a negro y en rato volverá a su tarea con el pelo despeinado, la ropa arrugada y bastante en las nubes.
+* Al llamar a una puerta, una mano (al final de un brazo que sale de detrás de la puerta, si no, sería raro ver una mano flotando sola, bueno no tan raro, digamos que peculiar), sexualmente atractiva para tu jugadora, hace un gesto con los dedos de que entre. Si acepta, hay fundido a negro y en rato volverá a su tarea con el pelo despeinado, la ropa arrugada y bastante en las nubes.
 * En la casa hay un fiestón tremendo, música, comida, bebida, puede ser desde una despedida de soltero de hasta un velatorio enano, pero sea como sea, te invitan y te lo pasas tremendo. Eso sí, sales varias horas más tarde muy borracha y seguramente con un ojo morado, un dedo roto y/o tatuaje del que no sabes explicar su significado.  
 
 Entre los cameos que meter en tu historia tenemos:
@@ -930,19 +930,20 @@ No deberían sospechar que los almacenes estén contaminando el río, pero puede
 
 
 
-XXX
+Volvemos a las calles de Ankh-Morpork, así que si no has gastado todos los momentos estelares de Capítulo 1, puedes usarlos en este capítulo de nuevo. Aun así aquí tienes algunos momentos estelares nuevos para que los uses con tu mesa:
 
-Algunos momentos estelares para tu mesa en este capítulo:
-
-* La _campaña_ va a buscar la forma de que tu jugadora haga un descubrimiento gastronómico increíble. Por ejemplo, haciendo que tu maga prenda mágicamente sin querer algún puesto de comida y cree algún tipo de comida deliciosa, como patatas asadas rellenas de queso y bacón. O quizas al frenar un caballo desbocado, acabe mezcle de vodka del Eje y restos de naranjas. Sea como sea, lo divertido es que le dejes a la jugadora ponerle nombre como el «paquecón» (PAtata+QUEso+baCÓN) o «Naranjada ejeña». Si puedes, en siguientes sesiones haz que estos platos y bebidas sean recurrentes en la partida con gente hablando sobre ellos, comiéndolos, bebiéndolos o pidiéndolos delante suyo. Y si reclaman su autoría que nadie les crea.
-* XXX
+* La _campaña_ va a buscar la forma de que tu jugadora haga **un descubrimiento gastronómico increíble**. Por ejemplo, haciendo que tu maga (aprovechando un desastre mágico) prenda mágicamente sin querer algún puesto de comida y cree algún tipo de comida deliciosa, como patatas asadas rellenas de queso y bacón. O quizas al frenar un caballo desbocado que tiraba de un carro llevo de toneles, acabe mezclando vodka del Eje y restos de naranjas. Sea como sea, lo divertido es que le dejes a la jugadora ponerle nombre como el «paquecón» (PAtata+QUEso+baCÓN) o «Naranjada ejeña». Si puedes, en siguientes sesiones haz que estos platos y bebidas sean recurrentes en la partida con gente hablando sobre ellos, comiéndolos, bebiéndolos o pidiéndolos delante suyo. Y si reclaman su autoría, nadie les crea.
+* Mientras piden los permisos de obra, tu jugadora se tropieza con una burócrata despistada (encarnada por la _campaña_) que lleva montones de documentos. Se caen todos los papeles y se mezclan al recogerlos. De alguna manera tu jugadora ahora tiene un **permiso especial muy divertido y altamente ridículo**. Quizas ahora puede literalmente, no figuradamente, hacer de «abogado del diablo», se ha inscrito en el gremio de mendigas, tiene permiso para ejercer la cabezología (sea lo que sea eso) en la ciudad o tiene derecho a cobrar un 1% de impuesto por cada «paquecón» que se venda en la ciudad.
 * XXX
 
 Estas son los cameos que puedes meter en este capítulo:
 
-* **XXX:** XXX
+* **Detritus:** El troll portero del «Tambor roto» XXX
 * **Lady Sybil Ramkin:** Es posible que durante sus movimientos por la ciudad se encuentren con Lady Sybil Ramkin paseando a alguno de sus dragones de pantano, esas desgracias de la naturaleza que nadie saben como han conseguido llegar al presente sin extinguirse. Quizás alguno de los dragones erupte algo de fuego durante el encuentro y creen alguna situación divertida, como que le prenda el culo a alguien que les haya molestado mientras hacían las encuestas. Igual quema un puesto callejero y de entre las llamas sale este aperitivo sorprendente del que hablamos antes.
-* **Cohen el bárbaro:** No nos olvidemos que si tienen monturas u otro medio de transporte, seguramente se lo robará para seguir con sus aventuras por todo Mundodisco, aunque siempre parezca que está todo el rato en Ankh-Morpork por lo mucho que aparece en la aventura. Si intentan usar lo del chisme con Cohen de poco servirá porque es un bárbaro sanguinario, pero nada chismoso. Su mamá ya le dijo que a la gente barbara de bien no cuenta ni escucha chismes.
+
+
+
+* **Cohen el bárbaro:** No nos olvidemos que si tienen monturas u otro medio de transporte, seguramente se lo robará para seguir con sus aventuras por todo Mundodisco, aunque siempre parezca que está todo el rato en Ankh-Morpork por lo mucho que aparece en la aventura. Si intentan usar lo del chisme con Cohen de poco servirá porque es un bárbaro sanguinario, pero nada chismoso. Su mamá ya le dijo que la gente bárbara de bien no cuenta ni escucha chismes.
 
 
 
@@ -1002,7 +1003,7 @@ Pasan muchas cosas en este capítulo, así que las posibilidades de momentos est
 
 * XXX
 * XXX
-* Durante los saqueos los desbocados caballos de una carreta por el fuego y el ruido van a atropellar a una dulce ancianita (encarnada por la _campaña_ claro) que está en mi mitad de la calle moviéndose lentamente sin saber qué hacer. Tu jugadora deberá detener la carreta y evitar que la señora sea atropellada. En realidad, este no es el momento estelar, el momento estelar es cuando aparezca la dueña del carro y se le ponga a gritar porque ha roto su carro. Déjale que le dé un puñetazo en la cara y le deje seco de un golpe. Ese es el momento estelar real. Si ves que no reacciona que empiece a gritarle a la anciana y que esta se ponga a llorar.
+* Durante los saqueos, los desbocados caballos de una carreta por el fuego y el ruido van a atropellar a una dulce ancianita (encarnada por la _campaña_ claro) que está en mi mitad de la calle moviéndose lentamente sin saber qué hacer. Tu jugadora deberá detener la carreta y evitar que la señora sea atropellada. En realidad, este no es el momento estelar, el momento estelar es cuando aparezca la dueña del carro y se le ponga a gritar porque ha roto su carro. Déjale que le dé un puñetazo en la cara y le deje seco de un golpe. Ese es el momento estelar real. Si ves que no reacciona que empiece a gritarle a la anciana y que esta se ponga a llorar.
 
 Si ves que la historia decae puede hacer unos cameos con:
 
