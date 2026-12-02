@@ -934,16 +934,18 @@ Volvemos a las calles de Ankh-Morpork, así que si no has gastado todos los mome
 
 * La _campaña_ va a buscar la forma de que tu jugadora haga **un descubrimiento gastronómico increíble**. Por ejemplo, haciendo que tu maga (aprovechando un desastre mágico) prenda mágicamente sin querer algún puesto de comida y cree algún tipo de comida deliciosa, como patatas asadas rellenas de queso y bacón. O quizas al frenar un caballo desbocado que tiraba de un carro llevo de toneles, acabe mezclando vodka del Eje y restos de naranjas. Sea como sea, lo divertido es que le dejes a la jugadora ponerle nombre como el «paquecón» (PAtata+QUEso+baCÓN) o «Naranjada ejeña». Si puedes, en siguientes sesiones haz que estos platos y bebidas sean recurrentes en la partida con gente hablando sobre ellos, comiéndolos, bebiéndolos o pidiéndolos delante suyo. Y si reclaman su autoría, nadie les crea.
 * Mientras piden los permisos de obra, tu jugadora se tropieza con una burócrata despistada (encarnada por la _campaña_) que lleva montones de documentos. Se caen todos los papeles y se mezclan al recogerlos. De alguna manera tu jugadora ahora tiene un **permiso especial muy divertido y altamente ridículo**. Quizas ahora puede literalmente, no figuradamente, hacer de «abogado del diablo», se ha inscrito en el gremio de mendigas, tiene permiso para ejercer la cabezología (sea lo que sea eso) en la ciudad o tiene derecho a cobrar un 1% de impuesto por cada «paquecón» que se venda en la ciudad.
-* XXX
+* La chavalada que vive a la orilla del Ankh ha creado **su propio deporte, el «deslizaplancher»**, muy parecido al «skateboard». Cogen unas planchas de madera, las ponen sobre el agua y se impulsan dando zancadas contra el agua. No necesitan ruedas en sus tablas, porque la espesa agua no permiten que se hunda y que avance dando impulso con un pie. Hacen toca clase de trucos y usan las pequeñas olas y rápidos del río (bueno son casi más dunas que olas) para hacer saltos y piruetas. Déjale a tu jugadora que se luzca antes las jóvenes y atónitas «deslizaplanchers» con sus piruetas y trucos sacando unas tiradas de pura suerte. Corearán su nombre, le pondrán un mote y le dirán que es un «vieja escuela».
 
-Estas son los cameos que puedes meter en este capítulo:
+Y si puedes usar los momentos estelares del Capítulo 1, pues también puedes usar sus cameos. Y adicionalmente esos son los cameos que puedes meter en este capítulo:
 
-* **Detritus:** El troll portero del «Tambor roto» XXX
+
+
+* **Detritus:** Detritus puede darte bastante juego, ya que en las novelas pasa de ser el troll portero del «Tambor roto» a miembro de la guardia de la noche. Puedes hacerle aparecer y desaparecer en un papel para volver a aparecer en el otro papel casi al instante. Puedes repetirlo durante bastantes escenas hasta que tus jugadoras estén esperando que aparezca tras abrir una puerta o al doblar una esquina.
+
 * **Lady Sybil Ramkin:** Es posible que durante sus movimientos por la ciudad se encuentren con Lady Sybil Ramkin paseando a alguno de sus dragones de pantano, esas desgracias de la naturaleza que nadie saben como han conseguido llegar al presente sin extinguirse. Quizás alguno de los dragones erupte algo de fuego durante el encuentro y creen alguna situación divertida, como que le prenda el culo a alguien que les haya molestado mientras hacían las encuestas. Igual quema un puesto callejero y de entre las llamas sale este aperitivo sorprendente del que hablamos antes.
-
-
-
 * **Cohen el bárbaro:** No nos olvidemos que si tienen monturas u otro medio de transporte, seguramente se lo robará para seguir con sus aventuras por todo Mundodisco, aunque siempre parezca que está todo el rato en Ankh-Morpork por lo mucho que aparece en la aventura. Si intentan usar lo del chisme con Cohen de poco servirá porque es un bárbaro sanguinario, pero nada chismoso. Su mamá ya le dijo que la gente bárbara de bien no cuenta ni escucha chismes.
+
+> Si eres una DJ responsable, te abras leído toda la campaña antes de dirigirlas, así que puedes hacer al revés y usar estos cameos y momentos estelares en el Capítulo 1. Esta es tu recompensa por se una persona concienzuda y sería.
 
 
 
