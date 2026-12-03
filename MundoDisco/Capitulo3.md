@@ -34,10 +34,9 @@ Una sola señora que escucha detrás de las puertas y espía por la mirilla pued
 
 Ya hemos dicho varias veces que las jugadoras de tu mesa no son los lápices más afilados de la caja, pero alguna vez pueden sorprenderte. Así que si ellos no lo descubren puedes dejarles sutiles migas de pan, con frases como:
 
-* Yo no soy una cotilla y de esas cosas que me pregunta no sé, pero mi vecina …
-
 \sp
 
+* Yo no soy una cotilla y de esas cosas que me pregunta no sé, pero mi vecina …
 * Yo no. Eso mi cuñada que es de fuera.
 * Cómo se atreve a preguntarme - a gritos - eso mi vecina que es de esas, ya sabe - en susurros
 
@@ -59,19 +58,38 @@ Seguramente tu mesa no entienda nada y se quede que la ciencia sea disfraces rar
 
 \conc
 
-Una de las mañana al ir a la zona de cocina a desayunar, se encontrarán con Trazcuatro preparando café. Si la interrogan les dirá que lleva un par de semanas en el almacén montando su sistema de comunicación por agua entre este, como ella lo llama, almacén de datos y otro que Wilbuck ha conseguido en el otro lado del rio. Si le pregunta que como es que no la han visto, les dirá que es muy discreta y que es la lleva haciendo el café todas las mañanas desde hace días o se creían que la jarra de café era mágica y se llenaba sola.
+Una de las mañana al ir a la zona de cocina a desayunar, se encontrarán con Trazcuatro preparando café. Si la interrogan, les dirá que lleva un par de semanas en el almacén montando su sistema de comunicación por agua entre este, como ella lo llama, almacén de datos y otro que Wilbuck ha conseguido en el otro lado del río.
 
-XXX
+Si le pregunta que como es que no la han visto, les dirá que es muy discreta, pero que es la lleva haciendo el café todas las mañanas desde hace días o se creían que la jarra de café era mágica y se llenaba sola.
 
-### Permisos de construcción
+Sea como sea, el tema es que debido al éxito del nuevo método de recogida de encuestas, Wilbuck ha alquilado otro almacén de datos y necesita tenerlos comunicados. Así que como le hablásteís de ella, la ha debido de buscar y la ha contratado para probar su sistema.
+
+\sp
+
+Por ahora solo está haciendo pruebas, pero cree que en unas semanas podrás conectar sin problemas los almacenes, pero para ello necesita pasar una tubería de un lado al otro del río, y claro hay que sacar todos los permisos necesarios y de casualidad ella tiene todos los formularios rellenados y como no tiene tiempo porque está atareada con sus cosas, les toca a tus jugadoras ir a entregar los papeles y conseguir el permiso de obras. 
+
+Si le ponen pegas a la tarea que les ha sugerido Trazcuatro, aparecerá Wilbuck para recordarles que están obligados a seguir esas cosas si no quieren volver a la cárcel o limpiar los aseos de los diablillos. Además, ha traído natillas ejeñas caseras y en su casa su madre siempre decía que las natillas solo son para los que consiguen los permisos de construcción. Los que no consiguen permisos de obra no se merecen natillas o se las merecen flambeadas en la cara.
+
+> Como ya habrás visto en general todo lo ejeño es un eufemismo de alcohol fuerte y barato. Las natillas ejeña son 50% azucar y 50% alcohol malo y algo de huevo por darle color. Si se flambéa puede estar días sin apagarse y durante los asedios a castillos se ha usado como forma de repeler a los atacantes en vez de aceite hirviendo. Los historiadores del futuro las definirán como el «napalm de los antiguos».
+
+### Permisos de obra
 
 Recuerdas «Las 12 Pruebas de Asterix», cuando tienen que pasar la casa de los locos que es un tremendo edificio lleno de burocracia, pues eso es esta escena. En este caso necesitan un permiso para tirar una tubería entre las dos orillas del Ankh. 
 
 > Aunque pueda parecer complicado lo de tender tuberías bajo el agua, en el caso del Ankh es bastante sencillo. Simplemente, coges una pala y excavas en la semi-sólida agua del río y pones las tuberías mientras el agua se vuelve a deslizar lentamente dentro del agujero que acabas de hacer. Lo complicado es que no te roben las tuberías de plomo mientras haces las obras.
 
+XXX
+
+El edificio parece que tiene 3 pisos y dos niveles de sótano donde guardan la documentación, aun así si se asoman al hueco de la escalera central, parece que hay muchos más pisos. La burocracia no es como la magia, pero suele afectar también a la física de los lugares.
+
+Truquillos para hacer más loca y desquiciante la experiencia burocrática:
+
+* Prepara una frase que les repitan todo el tiempo, algo como «Es que estas cosas hay que traerlas hechas de casa», «Los de [la anterior ventanilla que los ha mandado a esta] no tienen ni idea» o «Si lo hiciéramos así, esto sería un caos administrativo».
+
 \sp
 
-XXX
+* Mete una mecánica estúpida que al principio sea graciosa, pero que a medida que se vayan desquiciando pasen completamente porque es totalmente una chorrada. Por ejemplo, cada vez que les mandan a otro sitio, tiran un 1d6, la siguiente ventanilla está en el piso de arriba (1-2), en el mismo piso (3-4) o en el piso de abajo (5-6). Lo divertido es que puede pasar que suban a pisos que estén por encima de la altura de edificio al que han entrado o bajen a sótanos que no deberían existir. 
+* XXX
 
 > Sinceramente, esta parte de la aventura ha sido una prueba para tu mesa. Si les has hecho pedir un permiso de obra en el ayuntamiento y no se han levantado, roto su hoja de personaje e ido a su casa, es que las tienes enganchadas con como diriges esta campaña. Enhorabuena, esto se te da bien.
 
