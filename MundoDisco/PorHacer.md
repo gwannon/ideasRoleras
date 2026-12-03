@@ -14,7 +14,7 @@ Truquillos para hacer más loca y desquiciante la experiencia burocrática:
 
 \sp
 
-* Mete una mecánica estúpida que al principio sea graciosa, pero que a medida que se vayan desquiciando pasen completamente porque es totalmente una chorrada. Por ejemplo, cada vez que les mandan a otro sitio, tiran un 1d6, la siguiente ventanilla está en el piso de arriba (1-2), en el mismo piso (3-4) o en el piso de abajo (5-6). Lo divertido es que puede pasar que suban a pisos que estén por encima de la altura de edificio al que han entrado o bajen a sótanos que no deberían existir. 
+* Mete una mecánica estúpida que al principio sea graciosa, pero que a medida que repita sea desquiciante y cansina. Por ejemplo, cada vez que les mandan a otro sitio, tiran un 1d6, la siguiente ventanilla está en el piso de arriba (1-2), en el mismo piso (3-4) o en el piso de abajo (5-6). Lo divertido es que puede pasar que suban a pisos que estén por encima de la altura de edificio al que han entrado o bajen a sótanos que no deberían existir. 
 * XXX
 * XXX
 * XXX
