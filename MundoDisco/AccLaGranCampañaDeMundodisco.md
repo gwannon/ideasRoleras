@@ -925,7 +925,7 @@ El edificio parece que tiene 3 pisos y dos niveles de sótano donde guardan la d
 
 XXX
 
-Sí quieren mejorar sus tiradas pueden hacer lo clásico, sobornos o leerse el manual municipal de funcionamiento. Leerse las 888 páginas del manual exigiría en otros juegos una tirada extrema de cordura o de voluntad y acabarías como la escena final de la película 2001, cosas que no hay en este juego,   así que tendrán que sobornar a todo el mundo.
+Sí quieren mejorar sus tiradas pueden hacer lo clásico, sobornos o leerse el manual municipal de funcionamiento. Leerse las 888 páginas del manual exigiría en otros juegos una tirada extrema de cordura o de voluntad y acabarías como la escena final de la película 2001, cosas que no hay en este juego, así que tendrán que sobornar a todo el mundo.
 
 XXX
 
@@ -938,8 +938,8 @@ Truquillos para hacer más loca y desquiciante la experiencia burocrática:
 * Prepara una frase que les repitan todo el tiempo, algo como «Es que estas cosas hay que traerlas hechas de casa», «Los de [la anterior ventanilla que los ha mandado a esta] no tienen ni idea» o «Si lo hiciéramos así, esto sería un caos administrativo».
 * Mete una mecánica estúpida que al principio sea graciosa, pero que a medida que repita sea desquiciante y cansina. Por ejemplo, cada vez que les mandan a otro sitio, tiran un 1d6, la siguiente ventanilla está en el piso de arriba (1-2), en el mismo piso (3-4) o en el piso de abajo (5-6). Lo divertido es que puede pasar que suban a pisos que estén por encima de la altura de edificio al que han entrado o bajen a sótanos que no deberían existir. 
 * Todos los papeles que presenten estará mal, puede que estén mal rellenados, les falte el sello del supervisor o la firma del encargado o el formulario no sea específicamente ese.
-* Ponles delante o detrás de las colas gente que lleva horas y horas allí y que están más desesperadas que ellas. Estos personajes deberían darles más información, pero cuánto más loca y extrañas mejor.
-* XXX
+* Ponles delante o detrás de las colas gente que lleva horas y horas allí y que están más desesperadas que ellas. Estos personajes deberían darles más información, pero cuánta más loca y extraña mejor.
+* Si tienes que inventarte un nuevo departamento o sección, ponle es nombre más largo posible y los más parecido entre sí.
 
 > Sinceramente, esta parte de la aventura ha sido una prueba para tu mesa. Si les has hecho pedir un permiso de obra en el ayuntamiento y no se han levantado, roto su hoja de personaje e ido a su casa, es que las tienes enganchadas con como diriges esta campaña. Enhorabuena, esto se te da bien.
 
