@@ -917,22 +917,22 @@ Si le ponen pegas a la tarea que les ha sugerido Trazcuatro, aparecerá Wilbuck 
 
 Recuerdas «Las 12 Pruebas de Asterix», cuando tienen que pasar la casa de los locos que es un tremendo edificio lleno de burocracia, pues eso es esta parte del capítulo. En este caso necesitan un permiso para tirar una tubería entre las dos orillas del Ankh. 
 
+[![Libro de magia](./images/762.jpg "Libro de magia")](https://www.magnific.com/free-vector/book-magic-spells-witchcraft_9947851.htm "Libro de magia")
+
 > Aunque pueda parecer complicado lo de tender tuberías bajo el agua, en el caso del Ankh es bastante sencillo. Simplemente, coges una pala y excavas en la semi-sólida agua del río y pones las tuberías mientras el agua se vuelve a deslizar lentamente dentro del agujero que acabas de hacer. Lo complicado es que no te roben las tuberías de plomo mientras haces las obras.
 
 El edificio del registro municipal, que es donde tienen que tramitar los permisos, parece que tiene 3 pisos y dos niveles de sótano donde guardan la documentación, aun así si se asoman al hueco de la escalera central, parece que hay muchos más pisos. La burocracia no es como la magia, pero suele afectar también a la física de los lugares.
+
+
 
 En principio debes llevarlos de una ventanilla a otra y pese a que pasen las tiradas siempre les enviarán a otro sitio a pedir un nuevo papel. Cada nueva ventanilla debería ser una nueva escena con una situación completamente diferente y su propia tirada para solucionar el problema que supone esta escena. Aquí tienes unos ejemplos:
 
 * La ventanilla tiene un cartel que pone «Salí a desayunar, vuelvo en 5 minutos».
 * Según las instrucciones que les han dado deben ir a la ventanilla «donce» y cuando llegan no existe la «donce» y la 11 y 12 tienen una cola larguísima.
-
-
-
 * Una ciudadana cabreada y obnubilada está esgrimiendo un abrecartas muy agresivamente contra una trabajadora del registro, el resto de burócratas no se atreven a acercarse y deciden que tus jugadoras son las nuevas negociadoras de rehenes. Si quieren el permiso deberán solucionar la situación con rehenes.
-* En la cola, delante de tus jugadoras, hay 3 trolls que quieren abrir un puesto callejero de magdalenas y están más perdidos que tus jugadoras y no van a dejar pasar a nadie hasta que consigan su permiso de ventas callejera.
+* En la cola, delante de tus jugadoras, hay 3 trolls que quieren abrir un puesto callejero de magdalenas y están más perdidos que tus jugadoras y no van a dejar pasar a nadie hasta que consigan su permiso de venta callejera.
 * Se han acabado todos los formularios en papel, si alguien no baja a los almacenes a conseguir más, no se podrá hacer nada. El problema es que el encargado del almacén no entrega formularios en papel nuevos sin el formulario adecuado totalmente rellenado.
 * Alguien entra en la sala gritando «Pelea en el piso de arriba». Todo el mundo sale corriendo al piso superior y haciendo apuestas. Tus jugadoras se quedan solas delante de la ventanilla. pueden hacer lo que quieran, pero tampoco hay nadie que les ayude.
-
 
 Las consecuencias burocráticas de fallar las tiradas pueden ser muy variadas,
 
@@ -943,9 +943,9 @@ Las consecuencias burocráticas de fallar las tiradas pueden ser muy variadas,
 
 Sí quieren mejorar sus tiradas pueden hacer lo clásico, sobornos o leerse el manual municipal de funcionamiento. Leerse las 888 páginas del manual exigiría en otros juegos una tirada extrema de cordura o de voluntad y acabarías como la escena final de la película 2001, cosas que no hay en este juego, así que tendrán que sobornar a todo el mundo.
 
+
+
 El verdadero truco para conseguir el permiso de obra es fallar las tiradas y que todas las jugadoras tengan consecuencias burocráticas muy malas de manera que el subdirector del Registro tenga que salir de su despacho a solucionar el problema. En ese momento firmará y sellará sus permisos y podrán irse. La burocracia es un poco el mundo al revés y hacerlo bien no soluciona tus problemas, sino que te trae nuevos problemas. Tienes que hacerlo todo terriblemente mal para que quieran deshacerte ti, dándote los papeles que necesitan.
-
-
 
 > Realmente, la mejor manera de hacer el papeleo es no hacerlo. Volver al almacén con los papeles firmados con un garabato. El número de empleadas municipales que trabajan en las oficinas es inversamente proporcional al de las que vigilan que las obras tengan los permisos en regla. Y en ese edificio hay un gran montón de funcionarias.
 
@@ -959,6 +959,8 @@ Truquillos para hacer más loca y desquiciante la experiencia burocrática:
 * Si tienes que inventarte un nuevo departamento o sección, ponle es nombre más largo posible y lo más parecido entre sí. Por ejemplo, Subseccíon intermedia de asuntos colaterales de calles y callejones y si lo dicen mal pues le dicen que no es ahí o le indican que está en otro sitio. Y eso es importante, si le cambian el nombre sin querer ese departamento existe, por muy raro que sea su nombre.
 
 > Sinceramente, esta parte de la aventura ha sido una prueba para tu mesa. Si les has hecho pedir un permiso de obra en el ayuntamiento y no se han levantado, roto su hoja de personaje e ido a su casa, es que las tienes enganchadas con como diriges esta campaña. Enhorabuena, esto se te da bien.
+
+
 
 ### Empiezan las obras
 
@@ -1335,6 +1337,7 @@ Estoy usando imágenes con licencia CC y siguiendo la licencia paso a atribuirla
 * [Clase de magia](https://www.magnific.com/free-vector/potion-boiling-witch-cauldron-castle-room_328347931.htm) por [upklyak](https://www.magnific.com/author/upklyak)
 + [Manos mágicas](https://www.magnific.com/free-vector/hand-holding-magic-crystal-ball-fortune-teller-skull-water-sphere-open-globe-icon-gypsy-predict-future-retro-circle-fortuneteller-woman-hands-paranormal-witchcraft-prophet_86378636.htm) por [upklyak](https://www.magnific.com/author/upklyak)
 * [Ventanales con vidrieras](https://www.magnific.com/es/vector-gratis/ilustracion-salon-baile-o-palacio-sala-gotica-real-noche-vidrieras_3090746.htm) por [vectorpouch](https://www.magnific.com/es/autor/vectorpouch)
+* [Libro de magia](https://www.magnific.com/free-vector/book-magic-spells-witchcraft_9947851.htm) de [Valadzionak_volha](https://www.magnific.com/author/valadzionak-volha)
 
 Si hay algún error o se me ha colado alguna imagen hecha con IA generativa, hacédmelo saber para corregirlo.
 
