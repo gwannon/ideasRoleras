@@ -1,15 +1,51 @@
-### Permisos de obra
-
-Recuerdas «Las 12 Pruebas de Asterix», cuando tienen que pasar la casa de los locos que es un tremendo edificio lleno de burocracia, pues eso es esta escena. En este caso necesitan un permiso para tirar una tubería entre las dos orillas del Ankh. 
-
-> Aunque pueda parecer complicado lo de tender tuberías bajo el agua, en el caso del Ankh es bastante sencillo. Simplemente, coges una pala y excavas en la semi-sólida agua del río y pones las tuberías mientras el agua se vuelve a deslizar lentamente dentro del agujero que acabas de hacer. Lo complicado es que no te roben las tuberías de plomo mientras haces las obras.
+La elaboración del censo va bastante mal y la elaboración del censo necesita un revulsivo que relance la campaña censal. Así que Wilbuck va a incentivar a tus jugadoras para que busquen la mejor manera para poder hacer el censo.
 
 XXX
 
-El edificio parece que tiene 3 pisos y dos niveles de sótano donde guardan la documentación, aun así si se asoman al hueco de la escalera central, parece que hay muchos más pisos. La burocracia no es como la magia, pero suele afectar también a la física de los lugares.
+---
+
+\conc
+
+Wilbuck llama a todas tus jugadoras a su oficina, parece intranquilo. XXX
+
+Adicionalmente, ofrece 875 dólares de Ankh-Morpork (DAM) y 17 chelines al que consiga una forma de que la gente quiera rellenar las encuestas censales. 875 dólares y 17 chelines es lo que gana un porquero de 2ª categoría de la «Casa de la carne» durante un año, esta-listicamente hablando es el sueldo medio de la ciudad y ya sabéis lo que le gustan los medias y los porcentajes a Wilbuck.
 
 XXX
 
-Sí quieren mejorar sus tiradas pueden hacer lo clásico, sobornos o leerse el manual municipal de funcionamiento. Leerse las 888 páginas del manual exigiría en otros juegos una tirada extrema de cordura o de voluntad y acabarías como la escena final de la película 2001, cosas que no hay en este juego, así que tendrán que sobornar a todo el mundo.
+\sinc
+
+## El Chisme
+
+\conc
+
+Todo el plan de Wilbuck para hacerse con el poder se basa en obtener un buen censo lleno de datos que usar para controlar a las masas. El problema está en que el censo no avanza, nadie contesta y los que lo hacen mienten más que ven.
+
+Para salvar la situación está el hijo bastardo de la Narración, el Chisme. Nadie quiere contestar a las preguntas de la encuesta, ni pagando ni con amenazas o enseñando la placa de agente censal, pero si les preguntas por la vecina de la puerta de enfrente, te contará lo quieras.
+
+> En juego las tiradas de d4 y d6 que podían conseguir para hacer encuestas se convierten en d10 y d12 usando el Chisme
+
+Una sola señora que escucha detrás de las puertas y espía por la mirilla puede darte información de todo un edificio y encima te invitará a riquísimas rosquillas de los enanos y té.
+
+> Nota cultural: las rosquillas de los enanos son rojas, cuadradas, con más de un agujero y apilables y se usaban para apuntalar minas enanas, pero las argamaseras enanas descubrieron que a las otras especies les gustaban como merienda untándolas en infusiones y tés y empezaron a crear las primeras reposterías enanas.
+
+### Cómo descubrir el Chisme
+
+Ya hemos dicho varias veces que las jugadoras de tu mesa no son los lápices más afilados de la caja, pero alguna vez pueden sorprenderte. Así que si ellos no lo descubren puedes dejarles sutiles migas de pan, con frases como:
+
+\sp
+
+* Yo no soy una cotilla y de esas cosas que me pregunta no sé, pero mi vecina …
+* Yo no. Eso mi cuñada que es de fuera.
+* Cómo se atreve a preguntarme - a gritos - eso mi vecina que es de esas, ya sabe - en susurros
+
+Por último, si no lo pillan tras un par de intentos infructuosos de hacer una encuesta, la señora cotilla del piso de arriba que no os ha quitado el ojo de encima desde que entraron al edificio les invitará a su casa a té y rosquillas de los enanos y les contestará a todas las preguntas.
+
+> Si no eso, no lo pillan cierra el manual, guarda los trastos, diles que ya lo han conseguido, que han salvado a la ciudad. En serio, búscate otro grupo para jugar rol.
+
+### Cómo mantenerlo en secreto
 
 XXX
+
+Les contará que conoce a una señora que estudia a los castores gigantes de Lancre y sus costumbres. Ella dice que hay que mantener la integridad científica del estudio y que el ojo del observador (no tengo muy claro que tendrá que ver con el juego de rol) puede contaminar los resultados del estudio. Por ello se pone un disfraz de castor gigante y se baña en sus orines cuando se acerca a ellos.
+
+Seguramente tu mesa no entienda nada y se quede que la ciencia sea disfraces raros y malos olores.

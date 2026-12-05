@@ -66,7 +66,7 @@ Sea como sea, el tema es que debido al éxito del nuevo método de recogida de e
 
 \sp
 
-Por ahora solo está haciendo pruebas, pero cree que en unas semanas podrás conectar sin problemas los almacenes, pero para ello necesita pasar una tubería de un lado al otro del río, y claro hay que sacar todos los permisos necesarios y de casualidad ella tiene todos los formularios rellenados y como no tiene tiempo porque está atareada con sus cosas, les toca a tus jugadoras ir a entregar los papeles y conseguir el permiso de obras. 
+Por ahora, solo está haciendo pruebas, pero cree que en unas semanas podrás conectar sin problemas los almacenes, pero para ello necesita pasar una tubería de un lado al otro del río. Y claramente, hay que sacar todos los permisos necesarios y de casualidad ella tiene todos los formularios rellenados y como no tiene tiempo, porque está atareada con sus cosas, les toca a tus jugadoras ir a entregar los papeles y conseguir el permiso de obras. 
 
 Si le ponen pegas a la tarea que les ha sugerido Trazcuatro, aparecerá Wilbuck para recordarles que están obligados a seguir esas cosas si no quieren volver a la cárcel o limpiar los aseos de los diablillos. Además, ha traído natillas ejeñas caseras y en su casa su madre siempre decía que las natillas solo son para los que consiguen los permisos de construcción. Los que no consiguen permisos de obra no se merecen natillas o se las merecen flambeadas en la cara.
 
@@ -74,7 +74,7 @@ Si le ponen pegas a la tarea que les ha sugerido Trazcuatro, aparecerá Wilbuck 
 
 ### Permisos de obra
 
-Recuerdas «Las 12 Pruebas de Asterix», cuando tienen que pasar la casa de los locos que es un tremendo edificio lleno de burocracia, pues eso es esta escena. En este caso necesitan un permiso para tirar una tubería entre las dos orillas del Ankh. 
+Recuerdas «Las 12 Pruebas de Asterix», cuando tienen que pasar la casa de los locos que es un tremendo edificio lleno de burocracia, pues eso es esta parte del capítulo. En este caso necesitan un permiso para tirar una tubería entre las dos orillas del Ankh. 
 
 > Aunque pueda parecer complicado lo de tender tuberías bajo el agua, en el caso del Ankh es bastante sencillo. Simplemente, coges una pala y excavas en la semi-sólida agua del río y pones las tuberías mientras el agua se vuelve a deslizar lentamente dentro del agujero que acabas de hacer. Lo complicado es que no te roben las tuberías de plomo mientras haces las obras.
 
@@ -88,7 +88,7 @@ En principio debes llevarlos de una ventanilla a otra y pese a que pasen las tir
 \sp
 
 * Una ciudadana cabreada y obnubilada está esgrimiendo un abrecartas muy agresivamente contra una trabajadora del registro, el resto de burócratas no se atreven a acercarse y deciden que tus jugadoras son las nuevas negociadoras de rehenes. Si quieren el permiso deberán solucionar la situación con rehenes.
-* En la cola, delante de tus jugadoras, hay 3 trolls que quieren abrir un puesto callejero de magdalenas y están más perdidos que tus jugadoras y no van a dejar pasar a nadie hasta que consigan su permiso de ventas callejera.
+* En la cola, delante de tus jugadoras, hay 3 trolls que quieren abrir un puesto callejero de magdalenas y están más perdidos que tus jugadoras y no van a dejar pasar a nadie hasta que consigan su permiso de venta callejera.
 * Se han acabado todos los formularios en papel, si alguien no baja a los almacenes a conseguir más, no se podrá hacer nada. El problema es que el encargado del almacén no entrega formularios en papel nuevos sin el formulario adecuado totalmente rellenado.
 * Alguien entra en la sala gritando «Pelea en el piso de arriba». Todo el mundo sale corriendo al piso superior y haciendo apuestas. Tus jugadoras se quedan solas delante de la ventanilla. pueden hacer lo que quieran, pero tampoco hay nadie que les ayude.
 
@@ -98,19 +98,19 @@ Las consecuencias burocráticas de fallar las tiradas pueden ser muy variadas,
 * La persona de la ventanilla por accidente le pone un sello de «Rechazado» en la frente. Ahora cada vez que van a una ventanilla no se fían de ella porque por algo le habrán puesto ese sello. Los sellos de tinta no se equivocan. Cuesta quitárselo, pero con agua y jabón terminará saliendo, además así toca como la ducha anual que deberían darse. 
 * El café se derrama sobre todos los papeles y ahora casi no se leen. Cada vez que se lo den a alguien no sabrá muy bien lo que desean y les mandará a cualquier sitio para que no les molesten.
 * A una burócrata le ha gustado una de tus jugadoras y se dedicará a seguirla por todo el registro haciéndose la encontradiza. El problema es que lo lía todo porque se quiere lucir delante de tu jugadora ayudándola con sus trámites y es bastante mala empleada y se equivoca siempre.
-* XXX
+* Al consultar los archivos, alguna jugadora tiene multas por recoger las caquitas de su montura, ahora tiene que pagar la multa o presentar un saco de caquitas de animales (una especie de trabajo social) para quitarse las multas. Mientras tenga multas no puede presentar nada en el Registro.
 
 Sí quieren mejorar sus tiradas pueden hacer lo clásico, sobornos o leerse el manual municipal de funcionamiento. Leerse las 888 páginas del manual exigiría en otros juegos una tirada extrema de cordura o de voluntad y acabarías como la escena final de la película 2001, cosas que no hay en este juego, así que tendrán que sobornar a todo el mundo.
 
 El verdadero truco para conseguir el permiso de obra es fallar las tiradas y que todas las jugadoras tengan consecuencias burocráticas muy malas de manera que el subdirector del Registro tenga que salir de su despacho a solucionar el problema. En ese momento firmará y sellará sus permisos y podrán irse. La burocracia es un poco el mundo al revés y hacerlo bien no soluciona tus problemas, sino que te trae nuevos problemas. Tienes que hacerlo todo terriblemente mal para que quieran deshacerte ti, dándote los papeles que necesitan.
+
+\sp
 
 > Realmente, la mejor manera de hacer el papeleo es no hacerlo. Volver al almacén con los papeles firmados con un garabato. El número de empleadas municipales que trabajan en las oficinas es inversamente proporcional al de las que vigilan que las obras tengan los permisos en regla. Y en ese edificio hay un gran montón de funcionarias.
 
 Truquillos para hacer más loca y desquiciante la experiencia burocrática:
 
 * Prepara una frase que les repitan todo el tiempo, algo como «Es que estas cosas hay que traerlas hechas de casa», «Los de [la anterior ventanilla que los ha mandado a esta] no tienen ni idea» o «Si lo hiciéramos así, esto sería un caos administrativo».
-
-\sp
 
 * Mete una mecánica estúpida que al principio sea graciosa, pero que a medida que repita sea desquiciante y cansina. Por ejemplo, cada vez que les mandan a otro sitio, tiran un 1d6, la siguiente ventanilla está en el piso de arriba (1-2), en el mismo piso (3-4) o en el piso de abajo (5-6). Lo divertido es que puede pasar que suban a pisos que estén por encima de la altura de edificio al que han entrado o bajen a sótanos que no deberían existir. 
 * Todos los papeles que presenten estará mal, puede que estén mal rellenados, les falte el sello del supervisor o la firma del encargado o el formulario no sea específicamente ese.
