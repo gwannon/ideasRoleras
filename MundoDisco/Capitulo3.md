@@ -80,19 +80,22 @@ Recuerdas «Las 12 Pruebas de Asterix», cuando tienen que pasar la casa de los 
 
 El edificio del registro municipal, que es donde tienen que tramitar los permisos, parece que tiene 3 pisos y dos niveles de sótano donde guardan la documentación, aun así si se asoman al hueco de la escalera central, parece que hay muchos más pisos. La burocracia no es como la magia, pero suele afectar también a la física de los lugares.
 
-En principio debes llevarlos de una ventanilla a otra y pese a que pasen las tiradas siempre les le enviarán a otro sitio. Cada nueva ventanilla debería ser una nueva escena con una situación completamente diferente y su propia tirada para solucionar el problema que supone este escena. Aquí tienes unos ejemplos:
+En principio debes llevarlos de una ventanilla a otra y pese a que pasen las tiradas siempre les enviarán a otro sitio a pedir un nuevo papel. Cada nueva ventanilla debería ser una nueva escena con una situación completamente diferente y su propia tirada para solucionar el problema que supone esta escena. Aquí tienes unos ejemplos:
 
 * La ventanilla tiene un cartel que pone «Salí a desayunar, vuelvo en 5 minutos».
-* Según las instrucciones que les han dado deben ir a la ventanilla «donce» y cuando llegan no existe la «donce» y la 11 y 12 tienen una cola larguísima.  
+* Según las instrucciones que les han dado deben ir a la ventanilla «donce» y cuando llegan no existe la «donce» y la 11 y 12 tienen una cola larguísima.
 
 \sp
 
+* Una ciudadana cabreada y obnubilada está esgrimiendo un abrecartas muy agresivamente contra una trabajadora del registro, el resto de burócratas no se atreven a acercarse y deciden que tus jugadoras son las nuevas negociadoras de rehenes. Si quieren el permiso deberán solucionar la situación con rehenes.
 * XXX
 
-Las consecuencias de fallar las tiradas pueden ser muy variadas,
+Las consecuencias burocráticas de fallar las tiradas pueden ser muy variadas,
 
-* La persona de la ventanilla en un rápido movimiento le pone un sello de «Rechazado» en la frente. Ahora cada vez que van a una ventanilla no se fían de ella porque por algo le habrán puesto ese sello. Los sellos de tinta no se equivocan. Cuesta quitárselo, pero con agua y jabón terminará saliendo,además así toca como la ducha anual que deberían darse. 
-* XXX
+* La persona de la ventanilla por accidente le pone un sello de «Rechazado» en la frente. Ahora cada vez que van a una ventanilla no se fían de ella porque por algo le habrán puesto ese sello. Los sellos de tinta no se equivocan. Cuesta quitárselo, pero con agua y jabón terminará saliendo, además así toca como la ducha anual que deberían darse. 
+* El café se derrama sobre todos los papeles y ahora casi no se leen. Cada vez que se lo den a alguien no sabrá muy bien lo que desean y les mandará a cualquier sitio para que no les molesten.
+* A la burócrata le ha gustado una de tus jugadoras y se dedicará a seguirla por todo el registro haciéndose la encontradiza. El problema es que lo lía todo porque se quiere lucir delante de tu jugadora ayudándola con sus trámites y es bastante mala empleada y se equivoca siempre.
+* XXX 
 
 Sí quieren mejorar sus tiradas pueden hacer lo clásico, sobornos o leerse el manual municipal de funcionamiento. Leerse las 888 páginas del manual exigiría en otros juegos una tirada extrema de cordura o de voluntad y acabarías como la escena final de la película 2001, cosas que no hay en este juego, así que tendrán que sobornar a todo el mundo.
 
@@ -103,13 +106,13 @@ El verdadero truco para conseguir el permiso de obra es fallar las tiradas y que
 Truquillos para hacer más loca y desquiciante la experiencia burocrática:
 
 * Prepara una frase que les repitan todo el tiempo, algo como «Es que estas cosas hay que traerlas hechas de casa», «Los de [la anterior ventanilla que los ha mandado a esta] no tienen ni idea» o «Si lo hiciéramos así, esto sería un caos administrativo».
-* Mete una mecánica estúpida que al principio sea graciosa, pero que a medida que repita sea desquiciante y cansina. Por ejemplo, cada vez que les mandan a otro sitio, tiran un 1d6, la siguiente ventanilla está en el piso de arriba (1-2), en el mismo piso (3-4) o en el piso de abajo (5-6). Lo divertido es que puede pasar que suban a pisos que estén por encima de la altura de edificio al que han entrado o bajen a sótanos que no deberían existir. 
-* Todos los papeles que presenten estará mal, puede que estén mal rellenados, les falte el sello del supervisor o la firma del encargado o el formulario no sea específicamente ese.
 
 \sp
 
+* Mete una mecánica estúpida que al principio sea graciosa, pero que a medida que repita sea desquiciante y cansina. Por ejemplo, cada vez que les mandan a otro sitio, tiran un 1d6, la siguiente ventanilla está en el piso de arriba (1-2), en el mismo piso (3-4) o en el piso de abajo (5-6). Lo divertido es que puede pasar que suban a pisos que estén por encima de la altura de edificio al que han entrado o bajen a sótanos que no deberían existir. 
+* Todos los papeles que presenten estará mal, puede que estén mal rellenados, les falte el sello del supervisor o la firma del encargado o el formulario no sea específicamente ese.
 * Ponles delante o detrás de las colas gente que lleva horas y horas allí y que están más desesperadas que ellas. Estos personajes deberían darles más información, pero cuánta más loca y extraña mejor.
-* Si tienes que inventarte un nuevo departamento o sección, ponle es nombre más largo posible y lo más parecido entre sí. Por ejmeplo, Subseccíon intermedia de asuntos colaterales de calles y callejones y si lo dicen mal pues le dicen que no es ahí o le indican que está en otro sitio. Y eso es importante, si le cambian elnombre sin querer ese departamento existe, por muy raro que sea su nombre.
+* Si tienes que inventarte un nuevo departamento o sección, ponle es nombre más largo posible y lo más parecido entre sí. Por ejemplo, Subseccíon intermedia de asuntos colaterales de calles y callejones y si lo dicen mal pues le dicen que no es ahí o le indican que está en otro sitio. Y eso es importante, si le cambian el nombre sin querer ese departamento existe, por muy raro que sea su nombre.
 
 > Sinceramente, esta parte de la aventura ha sido una prueba para tu mesa. Si les has hecho pedir un permiso de obra en el ayuntamiento y no se han levantado, roto su hoja de personaje e ido a su casa, es que las tienes enganchadas con como diriges esta campaña. Enhorabuena, esto se te da bien.
 
