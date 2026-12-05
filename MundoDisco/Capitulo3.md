@@ -88,14 +88,17 @@ En principio debes llevarlos de una ventanilla a otra y pese a que pasen las tir
 \sp
 
 * Una ciudadana cabreada y obnubilada está esgrimiendo un abrecartas muy agresivamente contra una trabajadora del registro, el resto de burócratas no se atreven a acercarse y deciden que tus jugadoras son las nuevas negociadoras de rehenes. Si quieren el permiso deberán solucionar la situación con rehenes.
-* XXX
+* En la cola, delante de tus jugadoras, hay 3 trolls que quieren abrir un puesto callejero de magdalenas y están más perdidos que tus jugadoras y no van a dejar pasar a nadie hasta que consigan su permiso de ventas callejera.
+* Se han acabado todos los formularios en papel, si alguien no baja a los almacenes a conseguir más, no se podrá hacer nada. El problema es que el encargado del almacén no entrega formularios en papel nuevos sin el formulario adecuado totalmente rellenado.
+* Alguien entra en la sala gritando «Pelea en el piso de arriba». Todo el mundo sale corriendo al piso superior y haciendo apuestas. Tus jugadoras se quedan solas delante de la ventanilla. pueden hacer lo que quieran, pero tampoco hay nadie que les ayude.
+
 
 Las consecuencias burocráticas de fallar las tiradas pueden ser muy variadas,
 
 * La persona de la ventanilla por accidente le pone un sello de «Rechazado» en la frente. Ahora cada vez que van a una ventanilla no se fían de ella porque por algo le habrán puesto ese sello. Los sellos de tinta no se equivocan. Cuesta quitárselo, pero con agua y jabón terminará saliendo, además así toca como la ducha anual que deberían darse. 
 * El café se derrama sobre todos los papeles y ahora casi no se leen. Cada vez que se lo den a alguien no sabrá muy bien lo que desean y les mandará a cualquier sitio para que no les molesten.
-* A la burócrata le ha gustado una de tus jugadoras y se dedicará a seguirla por todo el registro haciéndose la encontradiza. El problema es que lo lía todo porque se quiere lucir delante de tu jugadora ayudándola con sus trámites y es bastante mala empleada y se equivoca siempre.
-* XXX 
+* A una burócrata le ha gustado una de tus jugadoras y se dedicará a seguirla por todo el registro haciéndose la encontradiza. El problema es que lo lía todo porque se quiere lucir delante de tu jugadora ayudándola con sus trámites y es bastante mala empleada y se equivoca siempre.
+* XXX
 
 Sí quieren mejorar sus tiradas pueden hacer lo clásico, sobornos o leerse el manual municipal de funcionamiento. Leerse las 888 páginas del manual exigiría en otros juegos una tirada extrema de cordura o de voluntad y acabarías como la escena final de la película 2001, cosas que no hay en este juego, así que tendrán que sobornar a todo el mundo.
 
