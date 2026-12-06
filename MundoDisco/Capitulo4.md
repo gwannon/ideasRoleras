@@ -1,6 +1,6 @@
 \sinc
 
-XXX
+El censo y las encuestas han dado a Wilbuck los suficientes datos para poder derrocar al Patricio. Tus jugadoras no van a poder hacer nada para parar el «efecto mosca del estiércol» que dice que una mosca del estiércol aketea sus alas en Lancret y todo se va a la mierda en Ankh-Morpork. Solo van a poder esquivar todos los disturbios, saqueos, incendios y explosiones que van a sucederse en la ciudad-que-duerme-muy-poquito-y-por-eso-tienes-problemas-mentales.
 
 ---
 
@@ -9,6 +9,18 @@ XXX
 Este capítulo es un capítulo únicamente de acción. Son una sucesión de escenas de acción durante los disturbios que ha provocado Wilbuck. Son escenas muy divertidas y bastante ridículas muchas veces. Tus jugadoras deberán superarlas para sobrevivir a los disturbios y averiguar que ha tramado Wilbuck.
 
 El orden no es importante presenta las escenas a tu gusto, lo único importante es que cada vez estén más cerca del Palacio de Patricio. Si una situación no te cuadra en ese proceso de acercarte al palacio, es fácil adaptarlo a otra localización.
+
+Si has llegado aquí como directora de juego igual has pensado en hacer tu propia aventura y dirigirsela a tus jugadoras. Este es el momento perfecto.
+
+Entre el capítulo 3 y 4 pasan unas semanas donde puedes meter tu aventura. Pero recuerda que si la metes y las jugadoras dejan de jugar, la _campaña_ se enfadará contigo y ya sabes que pasa si la _campaña_ se enfada.
+
+\sinc
+
+## Así empezó todo
+
+\conc
+
+XXX
 
 \sinc
 
@@ -51,5 +63,5 @@ Pasan muchas cosas en este capítulo, así que las posibilidades de momentos est
 Si ves que la historia decae puede hacer unos cameos con:
 
 * **XXX:** XXX
-* **Leonardo de Quirm:** Durante su incursión al palacio del patricio, pueden encontrarse al invitado permanente del Patricio, Leonardo de Quirm. XXX
+* **Leonardo de Quirmu:** Durante su incursión al palacio del Patricio, pueden encontrarse al invitado permanente del Patricio, Leonardo de Quirm, encerrado en un laboratorio y haciendo realidad las locuras que su prodigiosa mente inventa. Algo explotará y se abrirá un agujero en una pared del palacio de Patricio. De entre el humo saldrá Leonardo con la cara llena de hollín y las cejas quemadas. Se presentará y entregará su ultimo invento a la jugadora. Inventos que pueden de ir desde un Scrabble que solo tiene Os y Kas (perfecto para el bibliotecario de la Universidad Invisible) o un colador de pasta sin agujeros por si te gustan con caldo, hasta una especie de pistola garfio con un desatascador en vez de un gancho o un paracaídas para vacas esféricas que puedes usarse en humanos pero bajo tu responsabilidad, porque solo lo ha probado teóricamente con vacas.
 * **Cohen el bárbaro:** Si hay saqueo o pillaje, allí encontrarás a Cohen, pero a su estilo. En vez de saquear toneles de vino, cubiertos de plata u otos objetos caros, Cohen es más de llevarse cojines mulliditos y mantitas suaves, linimentos y emplastos para los dolores de cadera y buen tabaco de pipa. Y claro el clásico de que si tienen monturas u otro medio de transporte, seguramente se lo robará para no cargar él con todo el peso de lo saqueado.
