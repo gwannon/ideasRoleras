@@ -162,6 +162,10 @@ Cuando consiga tener un censo lo suficientemente grande, podrá usar su magia po
 
 \sp
 
+&nbsp;
+
+\sp
+
 \sinc
 
 # Capítulo 4. **La caída del Patricio**
