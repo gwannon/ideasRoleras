@@ -608,3 +608,11 @@
 {"rule":"MORFOLOGIK_RULE_ES","sentence":"^\\QQuizás ahora le siga la mala suerte o atraiga la mala suerte para los demás, o tal vez no pueda volver a usar la S y «zolo pueda comunicarze con la zeta».\\E$"}
 {"rule":"PRESENT","sentence":"^\\QHan interrumpido al mago al que tienen que hacerle la encuesta en mitad de un experimento en el que está trayendo versiones suyas del presente y del pasado.\\E$"}
 {"rule":"PRESENT","sentence":"^\\QEs posible que durante sus movimientos por la ciudad se encuentren con Lady Sybil Ramkin paseando a alguno de sus dragones de pantano, esas desgracias de la naturaleza que nadie saben como han conseguido llegar al presente sin extinguirse.\\E$"}
+{"rule":"REAL","sentence":"^\\QPara Vetinari, la chorrada de la conmutación de las penas cárceles y los censo como salvaguarda de que quiere ser más democrático están bien, pero si el censo y la encuesta de población se hacen reales podría buscarse problemas que no quiere.\\E$"}
+{"rule":"PHYSICIAN","sentence":"^\\QLa burocracia no es como la magia, pero suele afectar también a la física de los lugares.\\E$"}
+{"rule":"FORM","sentence":"^\\QFue la forma que a Lord Vetinari se le ocurrió para aumentar el gasto militar sin que nadie se diera cuenta.\\E$"}
+{"rule":"MORFOLOGIK_RULE_ES","sentence":"^\\QAdicionalmente, ofrece 875 dólares de Ankh-Morpork (DAM) y 17 chelines al que consiga una forma de que la gente quiera rellenar las encuestas censales.\\E$"}
+{"rule":"ES_SIMPLE_REPLACE_VERBS","sentence":"^\\QQuizás alguno de los dragones erupte algo de fuego durante el encuentro y creen alguna situación divertida, como que le prenda el culo a alguien que les haya molestado mientras hacían las encuestas.\\E$"}
+{"rule":"MORFOLOGIK_RULE_ES","sentence":"^\\QEs posible que durante sus movimientos por la ciudad se encuentren con Lady Sybil Ramkin paseando a alguno de sus dragones de pantano, esas desgracias de la naturaleza que nadie saben como han conseguido llegar al presente sin extinguirse.\\E$"}
+{"rule":"MORFOLOGIK_RULE_ES","sentence":"^\\QLady Sybil Ramkin:\\E$"}
+{"rule":"AGREEMENT_POSTPONED_ADJ","sentence":"^\\QEl problema es que el encargado del almacén no entrega formularios en papel nuevos sin el formulario adecuado totalmente rellenado.\\E$"}
