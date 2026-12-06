@@ -1035,7 +1035,7 @@ Y si puedes usar los momentos estelares del Capítulo 1, pues también puedes us
 
 
 
-El censo y las encuestas han dado a Wilbuck los suficientes datos para poder derrocar al Patricio. Tus jugadoras no van a poder hacer nada para parar el «efecto mosca del estiércol» que dice que una mosca del estiércol aletea sus alas en Lancre y todo se va a la mierda en Ankh-Morpork. Solo van a poder esquivar todos los disturbios, saqueos, incendios y explosiones que van a sucederse en la ciudad-que-duerme-muy-poquito-y-por-eso-tiene-graves-problemas-mentales.
+El censo y las encuestas han proporcionado a Wilbuck los suficientes datos para poder derrocar al Patricio. Tus jugadoras no van a poder hacer nada para parar el «efecto mosca del estiércol» que dice que una mosca del estiércol aletea sus alas en Lancre y todo se va a la mierda en Ankh-Morpork. Solo van a poder esquivar todos los disturbios, saqueos, incendios y explosiones que van a sucederse en la ciudad-que-duerme-muy-poquito-y-por-eso-tiene-graves-problemas-mentales.
 
 ---
 
