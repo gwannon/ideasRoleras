@@ -51,6 +51,7 @@ Estoy usando imágenes con licencia CC y siguiendo la licencia paso a atribuirla
 + [Manos mágicas](https://www.magnific.com/free-vector/hand-holding-magic-crystal-ball-fortune-teller-skull-water-sphere-open-globe-icon-gypsy-predict-future-retro-circle-fortuneteller-woman-hands-paranormal-witchcraft-prophet_86378636.htm) por [upklyak](https://www.magnific.com/author/upklyak)
 * [Ventanales con vidrieras](https://www.magnific.com/es/vector-gratis/ilustracion-salon-baile-o-palacio-sala-gotica-real-noche-vidrieras_3090746.htm) por [vectorpouch](https://www.magnific.com/es/autor/vectorpouch)
 * [Libro de magia](https://www.magnific.com/free-vector/book-magic-spells-witchcraft_9947851.htm) de [Valadzionak_volha](https://www.magnific.com/author/valadzionak-volha)
+ * [Havelock Vetinari](https://www.deviantart.com/azany/art/Havelock-Vetinari-471135049) de [](https://www.deviantart.com/azany/)
 
 Si hay algún error o se me ha colado alguna imagen hecha con IA generativa, hacédmelo saber para corregirlo.
 
