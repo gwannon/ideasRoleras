@@ -1031,7 +1031,7 @@ Y si puedes usar los momentos estelares del Capítulo 1, pues también puedes us
 
 
 
-XXX
+El censo y las encuestas han dado a Wilbuck los suficientes datos para poder derrocar al Patricio. Tus jugadoras no van a poder hacer nada para parar el «efecto mosca del estiércol» que dice que una mosca del estiércol aketea sus alas en Lancret y todo se va a la mierda en Ankh-Morpork. Solo van a poder esquivar todos los disturbios, saqueos, incendios y explosiones que van a sucederse en la ciudad-que-duerme-muy-poquito-y-por-eso-tienes-problemas-mentales.
 
 ---
 
@@ -1041,6 +1041,22 @@ Este capítulo es un capítulo únicamente de acción. Son una sucesión de esce
 
 El orden no es importante presenta las escenas a tu gusto, lo único importante es que cada vez estén más cerca del Palacio de Patricio. Si una situación no te cuadra en ese proceso de acercarte al palacio, es fácil adaptarlo a otra localización.
 
+Si has llegado aquí como directora de juego igual has pensado en hacer tu propia aventura y dirigírsela a tus jugadoras. Este es el momento perfecto.
+
+Entre el capítulo 3 y 4 pasan unas semanas donde puedes meter tu aventura. Pero recuerda que si la metes y las jugadoras dejan de jugar, la _campaña_ se enfadará contigo y ya sabes que pasa si la _campaña_ se enfada.
+
+
+
+## Así empezó todo
+
+
+
+XXX
+
+Wilbuck como rollo motivacional tiene un contador en la puerta de su oficina con las entrevistas hechas y dice que cuando tenga unas 5621 tendrá lo que en Esta-listica se llama muestra representativa. Se supone que es un número suficiente de personas que representan a un grupo mayor.
+
+XXX
+
 
 
 ## Disturbios …
@@ -1048,6 +1064,8 @@ El orden no es importante presenta las escenas a tu gusto, lo único importante 
 
 
 XXX
+
+
 
 
 
@@ -1075,14 +1093,14 @@ XXX
 
 Pasan muchas cosas en este capítulo, así que las posibilidades de momentos estelares también son amplias y muy atractivas.
 
-* XXX
-* XXX
 * Durante los saqueos, los desbocados caballos de una carreta por el fuego y el ruido van a atropellar a una dulce ancianita (encarnada por la _campaña_ claro) que está en mi mitad de la calle moviéndose lentamente sin saber qué hacer. Tu jugadora deberá detener la carreta y evitar que la señora sea atropellada. En realidad, este no es el momento estelar, el momento estelar es cuando aparezca la dueña del carro y se le ponga a gritar porque ha roto su carro. Déjale que le dé un puñetazo en la cara y le deje seco de un golpe. Ese es el momento estelar real. Si ves que no reacciona que empiece a gritarle a la anciana y que esta se ponga a llorar.
+* XXX
+* XXX
 
 Si ves que la historia decae puede hacer unos cameos con:
 
-* **XXX:** XXX
-* **Leonardo de Quirm:** Durante su incursión al palacio del patricio, pueden encontrarse al invitado permanente del Patricio, Leonardo de Quirm. XXX
+* **La guardia de la ciudad:** ¿Cuánto lo llevabas deseando? Pues ya ha llegado. Ya puedes sacar al comandante Vimes, las botas de 50 dólares del comandante Vimes (cabo cuando habló de ellas), al capitán Zanahoria, el cabo Nobbs, la capitana Angua, etc. Hay disturbios, saqueos, incendios, pillaje, así que tienen que salir sí o sí. XXX
+* **Leonardo de Quirmu:** Durante su incursión al palacio del Patricio, pueden encontrarse al invitado permanente del Patricio, Leonardo de Quirm, encerrado en un laboratorio y haciendo realidad las locuras que su prodigiosa mente inventa. Algo explotará y se abrirá un agujero en una pared del palacio de Patricio. De entre el humo saldrá Leonardo con la cara llena de hollín y las cejas quemadas. Se presentará y entregará su último invento a la jugadora. Inventos que pueden de ir desde un Scrabble que solo tiene Os y Kas (perfecto para el bibliotecario de la Universidad Invisible) o un colador de pasta sin agujeros por si te gustan con caldo, hasta una especie de pistola garfio con un desatascador en vez de un gancho o un paracaídas para vacas esféricas que puedes usarse en humanos pero bajo tu responsabilidad, porque solo lo ha probado teóricamente con vacas.
 * **Cohen el bárbaro:** Si hay saqueo o pillaje, allí encontrarás a Cohen, pero a su estilo. En vez de saquear toneles de vino, cubiertos de plata u otos objetos caros, Cohen es más de llevarse cojines mulliditos y mantitas suaves, linimentos y emplastos para los dolores de cadera y buen tabaco de pipa. Y claro el clásico de que si tienen monturas u otro medio de transporte, seguramente se lo robará para no cargar él con todo el peso de lo saqueado.
 
 
