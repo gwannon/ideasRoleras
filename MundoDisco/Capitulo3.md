@@ -14,7 +14,7 @@ Wilbuck llama a todas tus jugadoras a su oficina, parece intranquilo. Tus jugado
 
 Las encuestas no avanzan, así que hay que buscar otra manera de hacer las entrevistas censales o seguramente le cerrarán el departamento y dedicarán su subvención al Departamento de Antipromoción del Turismo de la ciudad.
 
-> Aunque pueda parecer sorprendente, el Departamento de Antipromoción del Turismo pertenece a la defensa de la ciudad. Este departamento se encarga de disuadir mediante el uso de la fuerza de que los anti-turistas (también conocidos como ejercitos enemigos) se acerquen a la ciudad y entren dentro de sus murallas y se queden con la riqueza (literalmente) gastronómica, cultural y económica de la ciudad. Fue la forma que a Lord Vetinari se le ocurrió para aumentar el gasto militar sin que nadie se diera cuenta. Las agentes de Antipromoción del turismo dejan panfletos sobre por qué no venir a Ankh-Morpork sobre los cadáveres de los anti-turistas que acaban de atravesar con su pica. 
+> Aunque pueda parecer sorprendente, el Departamento de Antipromoción del Turismo pertenece a la defensa de la ciudad. Este departamento se encarga de disuadir mediante el uso de la fuerza de que los anti-turistas (también conocidos como ejércitos enemigos) se acerquen a la ciudad y entren dentro de sus murallas y se queden con la riqueza (literalmente) gastronómica, cultural y económica de la ciudad. Fue la forma que a Lord Vetinari se le ocurrió para aumentar el gasto militar sin que nadie se diera cuenta. Las agentes de Antipromoción del turismo dejan panfletos sobre por qué no venir a Ankh-Morpork sobre los cadáveres de los anti-turistas que acaban de atravesar con su pica. 
 
 Adicionalmente, ofrece 875 dólares de Ankh-Morpork (DAM) y 17 chelines al que consiga un método para que la gente quiera rellenar las encuestas censales. 875 dólares y 17 chelines es lo que gana un porquero de 2ª categoría de la «Casa de la carne» durante un año, esta-listicamente hablando es el sueldo medio de la ciudad y ya sabéis lo que le gustan los medias y los porcentajes a Wilbuck.
 
@@ -69,7 +69,7 @@ Wilbuck organizará una pequeña comida en la oficina para celebrar el éxito de
 
 Una vez celebrado lo bien que va la encuesta, les reunirá a solas en su oficina.
 
-Les dice que es muy importante que no hablen de como va el censo fuera de estas paredes. Sí lo hicieran podrían estropear la integridad de los datos recabados.
+Les dice que es muy importante que no hablen de como va el censo fuera de estas paredes. Sí lo hicieran, podrían estropear la integridad de los datos recabados.
 
 Les contará que conoce a una señora que estudia a los castores gigantes de Lancre y sus costumbres. Ella dice que hay que mantener la integridad científica del estudio y que el ojo del observador (no tengo muy claro que tendrá que ver con el juego de rol) puede contaminar los resultados del estudio. Por ello se pone un disfraz de castor gigante y se baña en sus orines cuando se acerca a ellos.
 
@@ -99,7 +99,7 @@ Y claramente, hay que sacar todos los permisos necesarios y de casualidad ella t
 
 Si le ponen pegas a la tarea que les ha sugerido Trazcuatro, aparecerá Wilbuck para recordarles que están obligados a seguir esas cosas si no quieren volver a la cárcel o limpiar los aseos de los diablillos. Además, ha traído natillas ejeñas caseras y en su casa su madre siempre decía que las natillas solo son para los que consiguen los permisos de construcción. Los que no consiguen permisos de obra no se merecen natillas o se las merecen flambeadas en la cara.
 
-> Como ya habrás visto en general todo lo ejeño es un eufemismo de alcohol fuerte y barato. Las natillas ejeña son 50% azúcar y 50% alcohol malo y algo de huevo por darle color. Si se flambéa puede estar días sin apagarse y durante los asedios a castillos se ha usado como método de repeler a los atacantes en vez de aceite hirviendo. Los historiadores del futuro las definirán como el «napalm de los antiguos».
+> Como ya habrás visto en general todo lo ejeño es un eufemismo de alcohol fuerte y barato. Las natillas ejeña son 50% azúcar y 50% alcohol malo y algo de huevo por darle color. Si se flambéa, puede estar días sin apagarse y durante los asedios a castillos se ha usado como método de repeler a los atacantes en vez de aceite hirviendo. Los historiadores del futuro las definirán como el «napalm de los antiguos».
 
 ### Permisos de obra
 
@@ -163,8 +163,8 @@ No deberían sospechar que los almacenes estén contaminando el río, pero puede
 
 Volvemos a las calles de Ankh-Morpork, así que si no has gastado todos los momentos estelares de Capítulo 1, puedes usarlos en este capítulo de nuevo. Aun así aquí tienes algunos momentos estelares nuevos para que los uses con tu mesa:
 
-* La _campaña_ va a buscar la manera de que tu jugadora haga **un descubrimiento gastronómico increíble**. Por ejemplo, haciendo que tu maga (aprovechando un desastre mágico) prenda mágicamente sin querer algún puesto de comida y cree algún tipo de comida deliciosa, como patatas asadas rellenas de queso y bacón. O quizas al frenar un caballo desbocado que tiraba de un carro llevo de toneles, acabe mezclando vodka del Eje y restos de naranjas. Sea como sea, lo divertido es que le dejes a la jugadora ponerle nombre como el «paquecón» (PAtata+QUEso+baCÓN) o «Naranjada ejeña». Si puedes, en siguientes sesiones haz que estos platos y bebidas sean recurrentes en la partida con gente hablando sobre ellos, comiéndolos, bebiéndolos o pidiéndolos delante suyo. Y si reclaman su autoría, nadie les crea.
-* Mientras piden los permisos de obra, tu jugadora se tropieza con una burócrata despistada (encarnada por la _campaña_) que lleva montones de documentos. Se caen todos los papeles y se mezclan al recogerlos. De alguna manera tu jugadora ahora tiene un **permiso especial muy divertido y altamente ridículo**. Quizas ahora puede literalmente, no figuradamente, hacer de «abogado del diablo», se ha inscrito en el gremio de mendigas, tiene permiso para ejercer la cabezología (sea lo que sea eso) en la ciudad o tiene derecho a cobrar un 1% de impuesto por cada «paquecón» que se venda en la ciudad.
+* La _campaña_ va a buscar la manera de que tu jugadora haga **un descubrimiento gastronómico increíble**. Por ejemplo, haciendo que tu maga (aprovechando un desastre mágico) prenda mágicamente sin querer algún puesto de comida y cree algún tipo de comida deliciosa, como patatas asadas rellenas de queso y bacón. O quizás al frenar un caballo desbocado que tiraba de un carro llevo de toneles, acabe mezclando vodka del Eje y restos de naranjas. Sea como sea, lo divertido es que le dejes a la jugadora ponerle nombre como el «paquecón» (PAtata+QUEso+baCÓN) o «Naranjada ejeña». Si puedes, en siguientes sesiones haz que estos platos y bebidas sean recurrentes en la partida con gente hablando sobre ellos, comiéndolos, bebiéndolos o pidiéndolos delante suyo. Y si reclaman su autoría, nadie les crea.
+* Mientras piden los permisos de obra, tu jugadora se tropieza con una burócrata despistada (encarnada por la _campaña_) que lleva montones de documentos. Se caen todos los papeles y se mezclan al recogerlos. De alguna manera tu jugadora ahora tiene un **permiso especial muy divertido y altamente ridículo**. Quizás ahora puede literalmente, no figuradamente, hacer de «abogado del diablo», se ha inscrito en el gremio de mendigas, tiene permiso para ejercer la cabezología (sea lo que sea eso) en la ciudad o tiene derecho a cobrar un 1% de impuesto por cada «paquecón» que se venda en la ciudad.
 
 \sp
 
