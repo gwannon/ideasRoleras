@@ -607,3 +607,4 @@
 {"rule":"LA_ESTA","sentence":"^\\QCómo practicante de la Esta-Listica, Wilbuck Moreless busca acumular la mayor cantidad de datos posibles para poder predecir las conductas de las ankhmorporkianas y del Patricio en concreto y dar un golpe de estado y ponerse él como nuevo Patricio.\\E$"}
 {"rule":"MORFOLOGIK_RULE_ES","sentence":"^\\QQuizás ahora le siga la mala suerte o atraiga la mala suerte para los demás, o tal vez no pueda volver a usar la S y «zolo pueda comunicarze con la zeta».\\E$"}
 {"rule":"PRESENT","sentence":"^\\QHan interrumpido al mago al que tienen que hacerle la encuesta en mitad de un experimento en el que está trayendo versiones suyas del presente y del pasado.\\E$"}
+{"rule":"PRESENT","sentence":"^\\QEs posible que durante sus movimientos por la ciudad se encuentren con Lady Sybil Ramkin paseando a alguno de sus dragones de pantano, esas desgracias de la naturaleza que nadie saben como han conseguido llegar al presente sin extinguirse.\\E$"}
