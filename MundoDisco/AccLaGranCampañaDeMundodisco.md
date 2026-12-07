@@ -853,11 +853,16 @@ Así que va a tratar algo a la desesperada (olvidándose de qué sus estudios de
 
 Wilbuck llama a todas tus jugadoras a su oficina, parece intranquilo. Tus jugadoras no lo saben, pero si no hace algo radical todo su plan, en el que lleva años, se irá al garete. 
 
-Las encuestas no avanzan, así que hay que buscar otra manera de hacer las entrevistas censales o seguramente le cerrarán el departamento y dedicarán su subvención al Departamento de «Promoción del uso de la misma palabra cuando lanzas el contenido del orinal por la ventana».
+Las encuestas no avanzan, así que hay que buscar otra manera de hacer las entrevistas censales o seguramente le cerrarán el departamento y dedicarán su subvención al Departamento de «promoción del cohecho, la malversación, el tráfico de influencias y la prevaricación».
 
-> Aunque pueda parecer que sí, tirar el contenido de tu orinal por la ventana no es problema para las habitantes de Ankh-Morpork, el problema es solo cuando no puedes esquivarlo porque no has oído el aviso de «¡¡¡Pis va!!!». Como la ciudad es un crisol de culturas, cada habitante usa una palabra para lanzar sus micciones nocturnas. Esto obligó al Patricio a montar un Departamento que se encargará de buscar la palabra exacta multicultural, multiconfesional y multiracial que sirviera de aviso al resto de viandantes cuando tiras tus orines por la ventana. Puede parecer sencillo, pero, para empezar, piensa que en las calles de la ciudad se hablan 46 idiomas distintos. Además es que hay otros problemas que solucionar como cultos religiosos que no hablan para escuchar las palabras de su divinidad (pero que si mean por la noche), o los trolls que solo saben términos relacionados con la geología. Sin olvidarse de que los elfos no mean.
+> La corrupción política es un problema muy grave entre los políticos y altos funcionarios de la ciudad. La cuestión es que si todo el mundo es corrupto, la corrupción deja de ser un problema. Así que el Patricio ha decidido que es más fácil conseguir que todo el mundo el Ankh-Morpork sea corrupto que erradicar la corrupción política. El departamento promociona la corrupción entre los habitantes de ciudad con mensajes en vacas publicitarias, pregoneros que te ofrecen participar en pequeñas corruptelas con mensajes publicitarias de que la gente guay es corrupta u ofertas de 2x1 en las tabernas si presentas una factura del soborno que has aceptado. Realmente hay más gente corrupta que no corrupta con lo que la decisión del Patricio es ilógicamente lógica. Además la idea es cobrar impuestos por las corruptelas con lo que en realidad todos ganamos.
+
+
+Si tus jugadoras preguntan que ganan con ello, Wilbuck tiene preparada una gran mentira. Les explicará que con el censo hecho se puede conseguir el cambio social que Ankh-Morpork necesita.Podrían pasar de la democracia unipersonal del Patricio a una democracia multipersonal donde todos los habitantes de la ciudad tendrán derecho a voto. Para eso quiere el censo, para que los censados puedan votar.
 
 Adicionalmente, ofrece 875 dólares de Ankh-Morpork (DAM) y 17 chelines al que consiga un método para que la gente quiera rellenar las encuestas censales. 875 dólares y 17 chelines es lo que gana un porquero de 2ª categoría de la «Casa de la carne» durante un año, esta-listicamente hablando es el sueldo medio de la ciudad y ya sabéis lo que le gustan los medias y los porcentajes a Wilbuck.
+
+
 
 En este punto tus jugadoras pueden moverse por toda la ciudad tratando de encontrar una manera de llenar el censo. 
 
@@ -865,8 +870,6 @@ En este punto tus jugadoras pueden moverse por toda la ciudad tratando de encont
 * Consultar en bibliotecas.
 * Hablar con personas sabias o gurús.
 * Hacer pruebas de campo.
-
-
 
 En general dale un poco de manga ancha e incluso puede que encuentren otra solución, pero búscate una excusa para hacerla inviable. Porque lo que realmente va a funcionar es …
 
@@ -896,9 +899,9 @@ Ya hemos dicho varias veces que las jugadoras de tu mesa no son los lápices má
 
 Por último, si no lo pillan tras un par de intentos infructuosos de hacer una encuesta, la señora cotilla del piso de arriba que no os ha quitado el ojo de encima desde que entraron al edificio les invitará a su casa a té y rosquillas de los enanos y les contestará a todas las preguntas.
 
+
+
 > Si no eso, no lo pillan cierra el manual, guarda los trastos, diles que ya lo han conseguido, que han salvado a la ciudad. En serio, búscate otro grupo para jugar rol.
-
-
 
 ### Cómo mantenerlo en secreto
 
@@ -928,9 +931,9 @@ Una de las mañana al ir a la zona de cocina a desayunar, se encontrarán con Tr
 
 Si le pregunta que como es que no la han visto, les dirá que es muy discreta, pero que es la lleva haciendo el café todas las mañanas desde hace días o se creían que la jarra de café era mágica y se llenaba sola.
 
+
+
 Sea como sea, el tema es que debido al éxito del nuevo método de recogida de encuestas, Wilbuck ha alquilado otro almacén de datos y necesita tenerlos comunicados. Así que como le hablasteis de ella, la ha debido de buscar y la ha contratado para probar su sistema.
-
-
 
 [![Libro de magia](./images/762.jpg "Libro de magia")](https://www.magnific.com/free-vector/book-magic-spells-witchcraft_9947851.htm "Libro de magia")
 
@@ -948,13 +951,13 @@ Recuerdas «Las 12 Pruebas de Asterix», cuando tienen que pasar la casa de los 
 
 > Aunque pueda parecer complicado lo de tender tuberías bajo el agua, en el caso del Ankh es bastante sencillo. Simplemente, coges una pala y excavas en la semi-sólida agua del río y pones las tuberías mientras el agua se vuelve a deslizar lentamente dentro del agujero que acabas de hacer. Lo complicado es que no te roben las tuberías de plomo mientras haces las obras.
 
-El edificio del registro municipal, que es donde tienen que tramitar los permisos, parece que tiene 3 pisos y dos niveles de sótano donde guardan la documentación, aun así si se asoman al hueco de la escalera central, parece que hay muchos más pisos. La burocracia no es como la magia, pero suele afectar también a la física de los lugares.
-
-En principio debes llevarlos de una ventanilla a otra y pese a que pasen las tiradas siempre les enviarán a otro sitio a pedir un nuevo papel. 
+El edificio del registro municipal, que es donde tienen que tramitar los permisos, parece que tiene 3 pisos y dos niveles de sótano donde guardan la documentación, aun así si se asoman al hueco de la escalera central, parece que hay muchos más pisos. 
 
 
 
-Cada nueva ventanilla debería ser una nueva escena con una situación completamente diferente y su propia tirada para solucionar el problema que supone esta escena. 
+La burocracia no es como la magia, pero suele afectar también a la física de los lugares. 
+
+En principio debes llevarlos de una ventanilla a otra y pese a que pasen las tiradas siempre les enviarán a otro sitio a pedir un nuevo papel. Cada nueva ventanilla debería ser una nueva escena con una situación completamente diferente y su propia tirada para solucionar el problema que supone esta escena. 
 
 Aquí tienes unos ejemplos:
 
@@ -972,9 +975,11 @@ Las consecuencias burocráticas de fallar las tiradas pueden ser muy variadas,
 * A una burócrata le ha gustado una de tus jugadoras y se dedicará a seguirla por todo el registro haciéndose la encontradiza. El problema es que lo lía todo porque se quiere lucir delante de tu jugadora ayudándola con sus trámites y es bastante mala empleada y se equivoca siempre.
 * Al consultar los archivos, alguna jugadora tiene multas por recoger las caquitas de su montura, ahora tiene que pagar la multa o presentar un saco de caquitas de animales (una especie de trabajo social) para quitarse las multas. Mientras tenga multas no puede presentar nada en el Registro.
 
-Sí quieren mejorar sus tiradas pueden hacer lo clásico, sobornos o leerse el manual municipal de funcionamiento. Leerse las 888 páginas del manual exigiría en otros juegos una tirada extrema de cordura o de voluntad y acabarías como la escena final de la película 2001, cosas que no hay en este juego, así que tendrán que sobornar a todo el mundo.
+Sí quieren mejorar sus tiradas pueden hacer lo clásico, sobornos o leerse el manual municipal de funcionamiento. 
 
 
+
+Leerse las 888 páginas del manual exigiría en otros juegos una tirada extrema de cordura o de voluntad y acabarías como la escena final de la película 2001, cosas que no hay en este juego, así que tendrán que sobornar a todo el mundo.
 
 El verdadero truco para conseguir el permiso de obra es fallar las tiradas y que todas las jugadoras tengan consecuencias burocráticas muy malas de manera que el subdirector del Registro tenga que salir de su despacho a solucionar el problema. En ese momento firmará y sellará sus permisos y podrán irse. La burocracia es un poco el mundo al revés y hacerlo bien no soluciona tus problemas, sino que te trae nuevos problemas. Tienes que hacerlo todo terriblemente mal para que quieran deshacerte ti, dándote los papeles que necesitan.
 
@@ -1059,6 +1064,10 @@ Entre el capítulo 3 y 4 pasan unas semanas donde puedes meter tu aventura. Pero
 
 XXX
 
+Trazcuatro ya ha conectado los almacenes de datos de ambos lados del río Ankh y el sistema funciona perfectamente, así que Wilbuck ha conseguido otro almacén y Trazcuatro lo está conectando. Con lo que habrá 3 almacenes conectados entre sí haciendo porcentajes y sacando esta-listicas.
+
+XXX
+
 Wilbuck como rollo motivacional tiene un contador en la puerta de su oficina con las entrevistas hechas y dice que cuando tenga unas 5621 tendrá lo que en Esta-listica se llama muestra representativa. Se supone que es un número suficiente de personas que representan a un grupo mayor.
 
 XXX
@@ -1069,6 +1078,8 @@ XXX
 
 
 
+Todo buena revolución popular empieza con unos buenos disturbios y en Ankh-Morpork son de respetar las tradiciones. Tus jugadoras van a pasar por una serie de escena y en cada una de ellas, si consiguen superarlas, podrán conseguir pistas de lo que está sucediendo y quien es el responsable. 
+
 XXX
 
 
@@ -1078,6 +1089,8 @@ XXX
 ## … y saqueos
 
 
+
+Ahora que saben lo que
 
 XXX
 
@@ -1099,8 +1112,8 @@ XXX
 
 Pasan muchas cosas en este capítulo, así que las posibilidades de momentos estelares también son amplias y muy atractivas. Hablamos de escenas llenas de acción y heroísmo, así que si tus jugadoras son una panda de capullas, tendrás que buscarte otras escenas estelares.
 
-* Durante los saqueos, los desbocados caballos de una carreta por el fuego y el ruido van a atropellar a una dulce ancianita (encarnada por la _campaña_ claro) que está en mi mitad de la calle moviéndose lentamente sin saber qué hacer. Tu jugadora deberá detener la carreta y evitar que la señora sea atropellada. En realidad, este no es el momento estelar, el momento estelar es cuando aparezca la dueña del carro y se le ponga a gritar porque ha roto su carro. Déjale que le dé un puñetazo en la cara y le deje seco de un golpe. Ese es el momento estelar real. Si ves que no reacciona que empiece a gritarle a la anciana y que esta se ponga a llorar.
-* El horfanato de la ciudad está quemándose y los huérfanos han conseguido escapar de las llamas. Sin embargo, están gritando de terror, la pequeña Timotea se ha quedado dentro. La _campaña_ con forma de niña se acercará a tu jugadora y le dirá que Timoteo se ha quedado dentro del orfanato y alguien tiene que entrar a salvarlo mientras unas lagrimillas le caen de sus lastimeros ojillos. Timoteo es el perro mascota de los huérfanos, un pastor ejeño gigantesco y muy bobalicón. Tu jugadora tendrá que entrar dentro de un edificio en llamas y salvar a un perro que podría usar de montura. Cuando salga con el perro, este le lamerá la cara en agradecimiento y los niños lo abrazarán haciendo piña. Sí tu jugadora tiene el corazón negro como la pez y no se emociona, aparecerá alguien que le dará algún tipo de recompensa, más allá de saber que has hecho lo que debías y el agradecimiento de unas niñas y su gran can.
+* Durante los saqueos, los desbocados caballos de una carreta por el fuego y el ruido van a atropellar a una dulce ancianita (encarnada por la _campaña_, claro) que está en mi mitad de la calle moviéndose lentamente sin saber qué hacer. Tu jugadora deberá detener la carreta y evitar que la señora sea atropellada. En realidad, este no es el momento estelar, el momento estelar es cuando aparezca la dueña del carro y se le ponga a gritar porque ha roto su carro. Déjale que le dé un puñetazo en la cara y le deje seco de un golpe. Ese es el momento estelar real. Si ves que no reacciona que empiece a gritarle a la anciana y que esta se ponga a llorar.
+* El orfanato de la ciudad está quemándose y los huérfanos han conseguido escapar de las llamas. Sin embargo, están gritando de terror, la pequeña Timotea se ha quedado dentro. La _campaña_ con forma de niña se acercará a tu jugadora y le dirá que Timoteo se ha quedado dentro del orfanato y alguien tiene que entrar a salvarlo mientras unas lagrimillas le caen de sus lastimeros ojillos. Timoteo es el perro mascota de los huérfanos, un pastor ejeño gigantesco y muy bobalicón. Tu jugadora tendrá que entrar dentro de un edificio en llamas y salvar a un perro que podría usar de montura. Cuando salga con el perro, este le lamerá la cara en agradecimiento y los niños lo abrazarán haciendo piña. Sí tu jugadora tiene el corazón negro como la pez y no se emociona, aparecerá alguien que le dará algún tipo de recompensa, más allá de saber que has hecho lo que debías y el agradecimiento de unas niñas y su gran can.
 * Los hipopótamos sagrados de la iglesia de los vástagos del río azul se han escapado de su corral anfibio huyendo del fuego. Su cuidadora le dice a tu jugadora que si consigue montarse y cabalgar el alfa de la manada y llevarlo a un sitio seguro en el río, el resto le seguirán, podrán escapar del fuego y no mataran a ninguna ankhmorkporkiana en su huida.
 * Una pequeña tortuga huye de los disturbios e incendios. Está en mitad de la calle y se mueve extremadamente lenta. Si alguien no la protege, acabará aplastada, quemada o en un caldero de sopa. Puedes que sea una simple tortuga o un dios menor (guiño, guiño, patada, patada, no digas más).
 
@@ -1357,7 +1370,8 @@ Quiero dar las gracias a todas estas fantásticas personas queme han ayudado a e
 * A [Dani Moondark](https://mastorol.es/@danimoondark) por descubrirme a [HEX](https://discworld.fandom.com/wiki/Hex), el superordenador de la Universidad Invisible.
 * A [Ana I.](https://mastorol.es/@anai) y a [Seiðr](https://mastorol.es/@Illuminatus@mstdn.social) por descubrirme al [hombre pato](https://wiki.lspace.org/The_Duck_Man).
 * A las personas que contestaron a este [post](https://bsky.app/profile/gwannon.com/post/3n2tgs3ugcs2z) en Bluesky.
-* A [delCano](https://mastorol.es/@delcano) por sus correcciones sobre el no-ejercito de Ankh-Morpork.
+* A [delCano](https://mastorol.es/@delcano) por sus correcciones sobre el no-ejército de Ankh-Morpork.
++ A [Ana I.](https://mastorol.es/@anai) por sus correcciones sobre la recogida de orines de Ankh-Morpork.
 
 
 
@@ -1376,11 +1390,11 @@ Este documento ha sido desarrollado por [Gwannon (Jorge Monclús)](https://gwann
 Estoy usando imágenes con licencia CC y siguiendo la licencia paso a atribuirlas a sus respectivas propietarias.
 
 * [Sello de Pergeñado con Inteligencia humana](https://bsky.app/profile/angelgropero.bsky.social) por [Ángel G. Ropero](https://bsky.app/profile/angelgropero.bsky.social)
+
+
+
 * [El filete separador ornamentado](https://www.magnific.com/es/vector-gratis/coleccion-separadores-pagina-decorativos_924145.htm) por [kjpargeter](https://www.magnific.com/es/autor/kjpargeter)
 * [Escudo de armas de Ankh-Morpork](https://www.flickr.com/photos/steeljam/6478733475/) por [Steve James](https://www.flickr.com/photos/steeljam/)
-
-
-
 * [Cara de personajes](https://gatlingart.itch.io/100rpgfaces) por [GatlingArt](https://gatlingart.itch.io/)
 * [Rincewind](https://www.deviantart.com/marbolotte/art/Rincewind-530737566) por [GatlingArt](https://www.deviantart.com/marbolotte)
 * [Cohen The Barbarian](https://www.deviantart.com/genchis/art/Cohen-The-Barbarian-64472228) por [Genchis](https://www.deviantart.com/genchis)

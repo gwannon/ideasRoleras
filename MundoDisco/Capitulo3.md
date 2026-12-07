@@ -12,11 +12,16 @@ Así que va a tratar algo a la desesperada (olvidándose de qué sus estudios de
 
 Wilbuck llama a todas tus jugadoras a su oficina, parece intranquilo. Tus jugadoras no lo saben, pero si no hace algo radical todo su plan, en el que lleva años, se irá al garete. 
 
-Las encuestas no avanzan, así que hay que buscar otra manera de hacer las entrevistas censales o seguramente le cerrarán el departamento y dedicarán su subvención al Departamento de «Promoción del uso de la misma palabra cuando lanzas el contenido del orinal por la ventana».
+Las encuestas no avanzan, así que hay que buscar otra manera de hacer las entrevistas censales o seguramente le cerrarán el departamento y dedicarán su subvención al Departamento de «promoción del cohecho, la malversación, el tráfico de influencias y la prevaricación».
 
-> Aunque pueda parecer que sí, tirar el contenido de tu orinal por la ventana no es problema para las habitantes de Ankh-Morpork, el problema es solo cuando no puedes esquivarlo porque no has oído el aviso de «¡¡¡Pis va!!!». Como la ciudad es un crisol de culturas, cada habitante usa una palabra para lanzar sus micciones nocturnas. Esto obligó al Patricio a montar un Departamento que se encargará de buscar la palabra exacta multicultural, multiconfesional y multiracial que sirviera de aviso al resto de viandantes cuando tiras tus orines por la ventana. Puede parecer sencillo, pero, para empezar, piensa que en las calles de la ciudad se hablan 46 idiomas distintos. Además es que hay otros problemas que solucionar como cultos religiosos que no hablan para escuchar las palabras de su divinidad (pero que si mean por la noche), o los trolls que solo saben términos relacionados con la geología. Sin olvidarse de que los elfos no mean.
+> La corrupción política es un problema muy grave entre los políticos y altos funcionarios de la ciudad. La cuestión es que si todo el mundo es corrupto, la corrupción deja de ser un problema. Así que el Patricio ha decidido que es más fácil conseguir que todo el mundo el Ankh-Morpork sea corrupto que erradicar la corrupción política. El departamento promociona la corrupción entre los habitantes de ciudad con mensajes en vacas publicitarias, pregoneros que te ofrecen participar en pequeñas corruptelas con mensajes publicitarias de que la gente guay es corrupta u ofertas de 2x1 en las tabernas si presentas una factura del soborno que has aceptado. Realmente hay más gente corrupta que no corrupta con lo que la decisión del Patricio es ilógicamente lógica. Además la idea es cobrar impuestos por las corruptelas con lo que en realidad todos ganamos.
+
+
+Si tus jugadoras preguntan que ganan con ello, Wilbuck tiene preparada una gran mentira. Les explicará que con el censo hecho se puede conseguir el cambio social que Ankh-Morpork necesita.Podrían pasar de la democracia unipersonal del Patricio a una democracia multipersonal donde todos los habitantes de la ciudad tendrán derecho a voto. Para eso quiere el censo, para que los censados puedan votar.
 
 Adicionalmente, ofrece 875 dólares de Ankh-Morpork (DAM) y 17 chelines al que consiga un método para que la gente quiera rellenar las encuestas censales. 875 dólares y 17 chelines es lo que gana un porquero de 2ª categoría de la «Casa de la carne» durante un año, esta-listicamente hablando es el sueldo medio de la ciudad y ya sabéis lo que le gustan los medias y los porcentajes a Wilbuck.
+
+\sp
 
 En este punto tus jugadoras pueden moverse por toda la ciudad tratando de encontrar una manera de llenar el censo. 
 
@@ -24,8 +29,6 @@ En este punto tus jugadoras pueden moverse por toda la ciudad tratando de encont
 * Consultar en bibliotecas.
 * Hablar con personas sabias o gurús.
 * Hacer pruebas de campo.
-
-\sp
 
 En general dale un poco de manga ancha e incluso puede que encuentren otra solución, pero búscate una excusa para hacerla inviable. Porque lo que realmente va a funcionar es …
 
@@ -55,9 +58,9 @@ Ya hemos dicho varias veces que las jugadoras de tu mesa no son los lápices má
 
 Por último, si no lo pillan tras un par de intentos infructuosos de hacer una encuesta, la señora cotilla del piso de arriba que no os ha quitado el ojo de encima desde que entraron al edificio les invitará a su casa a té y rosquillas de los enanos y les contestará a todas las preguntas.
 
-> Si no eso, no lo pillan cierra el manual, guarda los trastos, diles que ya lo han conseguido, que han salvado a la ciudad. En serio, búscate otro grupo para jugar rol.
-
 \sp
+
+> Si no eso, no lo pillan cierra el manual, guarda los trastos, diles que ya lo han conseguido, que han salvado a la ciudad. En serio, búscate otro grupo para jugar rol.
 
 ### Cómo mantenerlo en secreto
 
@@ -87,9 +90,9 @@ Una de las mañana al ir a la zona de cocina a desayunar, se encontrarán con Tr
 
 Si le pregunta que como es que no la han visto, les dirá que es muy discreta, pero que es la lleva haciendo el café todas las mañanas desde hace días o se creían que la jarra de café era mágica y se llenaba sola.
 
-Sea como sea, el tema es que debido al éxito del nuevo método de recogida de encuestas, Wilbuck ha alquilado otro almacén de datos y necesita tenerlos comunicados. Así que como le hablasteis de ella, la ha debido de buscar y la ha contratado para probar su sistema.
-
 \sp
+
+Sea como sea, el tema es que debido al éxito del nuevo método de recogida de encuestas, Wilbuck ha alquilado otro almacén de datos y necesita tenerlos comunicados. Así que como le hablasteis de ella, la ha debido de buscar y la ha contratado para probar su sistema.
 
 [![Libro de magia](./images/762.jpg "Libro de magia")](https://www.magnific.com/free-vector/book-magic-spells-witchcraft_9947851.htm "Libro de magia")
 
@@ -107,13 +110,13 @@ Recuerdas «Las 12 Pruebas de Asterix», cuando tienen que pasar la casa de los 
 
 > Aunque pueda parecer complicado lo de tender tuberías bajo el agua, en el caso del Ankh es bastante sencillo. Simplemente, coges una pala y excavas en la semi-sólida agua del río y pones las tuberías mientras el agua se vuelve a deslizar lentamente dentro del agujero que acabas de hacer. Lo complicado es que no te roben las tuberías de plomo mientras haces las obras.
 
-El edificio del registro municipal, que es donde tienen que tramitar los permisos, parece que tiene 3 pisos y dos niveles de sótano donde guardan la documentación, aun así si se asoman al hueco de la escalera central, parece que hay muchos más pisos. La burocracia no es como la magia, pero suele afectar también a la física de los lugares.
-
-En principio debes llevarlos de una ventanilla a otra y pese a que pasen las tiradas siempre les enviarán a otro sitio a pedir un nuevo papel. 
+El edificio del registro municipal, que es donde tienen que tramitar los permisos, parece que tiene 3 pisos y dos niveles de sótano donde guardan la documentación, aun así si se asoman al hueco de la escalera central, parece que hay muchos más pisos. 
 
 \sp
 
-Cada nueva ventanilla debería ser una nueva escena con una situación completamente diferente y su propia tirada para solucionar el problema que supone esta escena. 
+La burocracia no es como la magia, pero suele afectar también a la física de los lugares. 
+
+En principio debes llevarlos de una ventanilla a otra y pese a que pasen las tiradas siempre les enviarán a otro sitio a pedir un nuevo papel. Cada nueva ventanilla debería ser una nueva escena con una situación completamente diferente y su propia tirada para solucionar el problema que supone esta escena. 
 
 Aquí tienes unos ejemplos:
 
@@ -131,9 +134,11 @@ Las consecuencias burocráticas de fallar las tiradas pueden ser muy variadas,
 * A una burócrata le ha gustado una de tus jugadoras y se dedicará a seguirla por todo el registro haciéndose la encontradiza. El problema es que lo lía todo porque se quiere lucir delante de tu jugadora ayudándola con sus trámites y es bastante mala empleada y se equivoca siempre.
 * Al consultar los archivos, alguna jugadora tiene multas por recoger las caquitas de su montura, ahora tiene que pagar la multa o presentar un saco de caquitas de animales (una especie de trabajo social) para quitarse las multas. Mientras tenga multas no puede presentar nada en el Registro.
 
-Sí quieren mejorar sus tiradas pueden hacer lo clásico, sobornos o leerse el manual municipal de funcionamiento. Leerse las 888 páginas del manual exigiría en otros juegos una tirada extrema de cordura o de voluntad y acabarías como la escena final de la película 2001, cosas que no hay en este juego, así que tendrán que sobornar a todo el mundo.
+Sí quieren mejorar sus tiradas pueden hacer lo clásico, sobornos o leerse el manual municipal de funcionamiento. 
 
 \sp
+
+Leerse las 888 páginas del manual exigiría en otros juegos una tirada extrema de cordura o de voluntad y acabarías como la escena final de la película 2001, cosas que no hay en este juego, así que tendrán que sobornar a todo el mundo.
 
 El verdadero truco para conseguir el permiso de obra es fallar las tiradas y que todas las jugadoras tengan consecuencias burocráticas muy malas de manera que el subdirector del Registro tenga que salir de su despacho a solucionar el problema. En ese momento firmará y sellará sus permisos y podrán irse. La burocracia es un poco el mundo al revés y hacerlo bien no soluciona tus problemas, sino que te trae nuevos problemas. Tienes que hacerlo todo terriblemente mal para que quieran deshacerte ti, dándote los papeles que necesitan.
 
