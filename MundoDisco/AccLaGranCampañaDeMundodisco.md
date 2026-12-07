@@ -853,9 +853,9 @@ Así que va a tratar algo a la desesperada (olvidándose de qué sus estudios de
 
 Wilbuck llama a todas tus jugadoras a su oficina, parece intranquilo. Tus jugadoras no lo saben, pero si no hace algo radical todo su plan, en el que lleva años, se irá al garete. 
 
-Las encuestas no avanzan, así que hay que buscar otra manera de hacer las entrevistas censales o seguramente le cerrarán el departamento y dedicarán su subvención al Departamento de Antipromoción del Turismo de la ciudad.
+Las encuestas no avanzan, así que hay que buscar otra manera de hacer las entrevistas censales o seguramente le cerrarán el departamento y dedicarán su subvención al Departamento de «Promoción del uso de la misma palabra cuando lanzas el contenido del orinal por la ventana».
 
-> Aunque pueda parecer sorprendente, el Departamento de Antipromoción del Turismo pertenece a la defensa de la ciudad. Este departamento se encarga de disuadir mediante el uso de la fuerza de que los anti-turistas (también conocidos como ejércitos enemigos) se acerquen a la ciudad y entren dentro de sus murallas y se queden con la riqueza (literalmente) gastronómica, cultural y económica de la ciudad. Fue la forma que a Lord Vetinari se le ocurrió para aumentar el gasto militar sin que nadie se diera cuenta. Las agentes de Antipromoción del turismo dejan panfletos sobre por qué no venir a Ankh-Morpork sobre los cadáveres de los anti-turistas que acaban de atravesar con su pica. 
+> Aunque pueda parecer que sí, tirar el contenido de tu orinal por la ventana no es problema para las habitantes de Ankh-Morpork, el problema es solo cuando no puedes esquivarlo porque no has oido el aviso de «¡¡¡Pis va!!!». Como la ciudad es un crisol de culturas, cada habitante usa una palabra para lanzar sus micciones nocturnas. Esto obligó al Patricio a montar un Departamento que se encargará de buscar la palabra exacta multicultural, multiconfesional y multiracial que sirviera de aviso al resto de viandantes cuando tiras tus orines por la ventana. Puede parecer sencillo, pero, para empezar, piensa que en las calles de la ciudad se hablan 46 idiomas distintos. Además es que hay otros problemas que solucionar como cultos religiosos que no hablan para escuchar las palabras de su divinidad (pero que si mean por la noche), o los trolls que solo saben términos relacionados con la geología. Sin olvidarse de que los elfos no mean.
 
 Adicionalmente, ofrece 875 dólares de Ankh-Morpork (DAM) y 17 chelines al que consiga un método para que la gente quiera rellenar las encuestas censales. 875 dólares y 17 chelines es lo que gana un porquero de 2ª categoría de la «Casa de la carne» durante un año, esta-listicamente hablando es el sueldo medio de la ciudad y ya sabéis lo que le gustan los medias y los porcentajes a Wilbuck.
 
@@ -866,9 +866,9 @@ En este punto tus jugadoras pueden moverse por toda la ciudad tratando de encont
 * Hablar con personas sabias o gurús.
 * Hacer pruebas de campo.
 
+
+
 En general dale un poco de manga ancha e incluso puede que encuentren otra solución, pero búscate una excusa para hacerla inviable. Porque lo que realmente va a funcionar es …
-
-
 
 
 
@@ -898,11 +898,11 @@ Por último, si no lo pillan tras un par de intentos infructuosos de hacer una e
 
 > Si no eso, no lo pillan cierra el manual, guarda los trastos, diles que ya lo han conseguido, que han salvado a la ciudad. En serio, búscate otro grupo para jugar rol.
 
+
+
 ### Cómo mantenerlo en secreto
 
 Ahora que el censo va viento en popa, Wilbuck necesita que sus progresos lleguen a oídos del Patricio, porque le pondría fin. 
-
-
 
 Para Vetinari, la chorrada de la conmutación de las penas cárceles y los censo como salvaguarda de que quiere ser más democrático están bien, pero si el censo y la encuesta de población se hacen reales podría buscarse problemas que no quiere.
 
@@ -930,11 +930,11 @@ Si le pregunta que como es que no la han visto, les dirá que es muy discreta, p
 
 Sea como sea, el tema es que debido al éxito del nuevo método de recogida de encuestas, Wilbuck ha alquilado otro almacén de datos y necesita tenerlos comunicados. Así que como le hablasteis de ella, la ha debido de buscar y la ha contratado para probar su sistema.
 
-Por ahora, solo está haciendo pruebas, pero cree que en unas semanas podrás conectar sin problemas los almacenes, pero para ello necesita pasar una tubería de un lado al otro del río. 
-
 
 
 [![Libro de magia](./images/762.jpg "Libro de magia")](https://www.magnific.com/free-vector/book-magic-spells-witchcraft_9947851.htm "Libro de magia")
+
+Por ahora, solo está haciendo pruebas, pero cree que en unas semanas podrás conectar sin problemas los almacenes, pero para ello necesita pasar una tubería de un lado al otro del río. 
 
 Y claramente, hay que sacar todos los permisos necesarios y de casualidad ella tiene todos los formularios rellenados y como no tiene tiempo, porque está atareada con sus cosas, les toca a tus jugadoras ir a entregar los papeles y conseguir el permiso de obras. 
 
@@ -950,9 +950,11 @@ Recuerdas «Las 12 Pruebas de Asterix», cuando tienen que pasar la casa de los 
 
 El edificio del registro municipal, que es donde tienen que tramitar los permisos, parece que tiene 3 pisos y dos niveles de sótano donde guardan la documentación, aun así si se asoman al hueco de la escalera central, parece que hay muchos más pisos. La burocracia no es como la magia, pero suele afectar también a la física de los lugares.
 
-En principio debes llevarlos de una ventanilla a otra y pese a que pasen las tiradas siempre les enviarán a otro sitio a pedir un nuevo papel. Cada nueva ventanilla debería ser una nueva escena con una situación completamente diferente y su propia tirada para solucionar el problema que supone esta escena. 
+En principio debes llevarlos de una ventanilla a otra y pese a que pasen las tiradas siempre les enviarán a otro sitio a pedir un nuevo papel. 
 
 
+
+Cada nueva ventanilla debería ser una nueva escena con una situación completamente diferente y su propia tirada para solucionar el problema que supone esta escena. 
 
 Aquí tienes unos ejemplos:
 
@@ -1095,11 +1097,14 @@ XXX
 
 
 
-Pasan muchas cosas en este capítulo, así que las posibilidades de momentos estelares también son amplias y muy atractivas.
+Pasan muchas cosas en este capítulo, así que las posibilidades de momentos estelares también son amplias y muy atractivas. Hablamos de escenas llenas de acción y heroísmo, así que si tus jugadoras son una panda de capullas, tendrás que buscarte otras escenas estelares.
 
 * Durante los saqueos, los desbocados caballos de una carreta por el fuego y el ruido van a atropellar a una dulce ancianita (encarnada por la _campaña_ claro) que está en mi mitad de la calle moviéndose lentamente sin saber qué hacer. Tu jugadora deberá detener la carreta y evitar que la señora sea atropellada. En realidad, este no es el momento estelar, el momento estelar es cuando aparezca la dueña del carro y se le ponga a gritar porque ha roto su carro. Déjale que le dé un puñetazo en la cara y le deje seco de un golpe. Ese es el momento estelar real. Si ves que no reacciona que empiece a gritarle a la anciana y que esta se ponga a llorar.
-* XXX
-* XXX
+* El horfanato de la ciudad está quemándose y los huérfanos han conseguido escapar de las llamas. Sin embargo, están gritando de terror, la pequeña Timotea se ha quedado dentro. La _campaña_ con forma de niña se acercará a tu jugadora y le dirá que Timoteo se ha quedado dentro del orfanato y alguien tiene que entrar a salvarlo mientras unas lagrimillas le caen de sus lastimeros ojillos. Timoteo es el perro mascota de los huérfanos, un pastor ejeño gigantesco y muy bobalicón. Tu jugadora tendrá que entrar dentro de un edificio en llamas y salvar a un perro que podría usar de montura. Cuando salga con el perro, este le lamerá la cara en agradecimiento y los niños lo abrazarán haciendo piña. Sí tu jugadora tiene el corazón negro como la pez y no se emociona, aparecerá alguien que le dará algún tipo de recompensa, más allá de saber que has hecho lo que debías y el agradecimiento de unas niñas y su gran can.
+* Los hipopótamos sagrados de la iglesia de los vástagos del río azul se han escapado de su corral anfibio huyendo del fuego. Su cuidadora le dice a tu jugadora que si consigue montarse y cabalgar el alfa de la manada y llevarlo a un sitio seguro en el río, el resto le seguirán, podrán escapar del fuego y no mataran a ninguna ankhmorkporkiana en su huida.
+* Una pequeña tortuga huye de los disturbios e incendios. Está en mitad de la calle y se mueve extremadamente lenta. Si alguien  no la protege, acabará aplastada, quemada o en un caldero de sopa. Puedes que sea una simple tortuga o un dios menor (guiño, guiño, patada, patada, no digas más).
+
+
 
 Si ves que la historia decae puede hacer unos cameos con:
 
@@ -1352,6 +1357,7 @@ Quiero dar las gracias a todas estas fantásticas personas queme han ayudado a e
 * A [Dani Moondark](https://mastorol.es/@danimoondark) por descubrirme a [HEX](https://discworld.fandom.com/wiki/Hex), el superordenador de la Universidad Invisible.
 * A [Ana I.](https://mastorol.es/@anai) y a [Seiðr](https://mastorol.es/@Illuminatus@mstdn.social) por descubrirme al [hombre pato](https://wiki.lspace.org/The_Duck_Man).
 * A las personas que contestaron a este [post](https://bsky.app/profile/gwannon.com/post/3n2tgs3ugcs2z) en Bluesky.
+* A [delCano](https://mastorol.es/@delcano) por sus correcciones sobre el no-ejercito de Ankh-Morpork.
 
 
 

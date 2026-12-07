@@ -12,9 +12,9 @@ Así que va a tratar algo a la desesperada (olvidándose de qué sus estudios de
 
 Wilbuck llama a todas tus jugadoras a su oficina, parece intranquilo. Tus jugadoras no lo saben, pero si no hace algo radical todo su plan, en el que lleva años, se irá al garete. 
 
-Las encuestas no avanzan, así que hay que buscar otra manera de hacer las entrevistas censales o seguramente le cerrarán el departamento y dedicarán su subvención al Departamento de Antipromoción del Turismo de la ciudad.
+Las encuestas no avanzan, así que hay que buscar otra manera de hacer las entrevistas censales o seguramente le cerrarán el departamento y dedicarán su subvención al Departamento de «Promoción del uso de la misma palabra cuando lanzas el contenido del orinal por la ventana».
 
-> Aunque pueda parecer sorprendente, el Departamento de Antipromoción del Turismo pertenece a la defensa de la ciudad. Este departamento se encarga de disuadir mediante el uso de la fuerza de que los anti-turistas (también conocidos como ejércitos enemigos) se acerquen a la ciudad y entren dentro de sus murallas y se queden con la riqueza (literalmente) gastronómica, cultural y económica de la ciudad. Fue la forma que a Lord Vetinari se le ocurrió para aumentar el gasto militar sin que nadie se diera cuenta. Las agentes de Antipromoción del turismo dejan panfletos sobre por qué no venir a Ankh-Morpork sobre los cadáveres de los anti-turistas que acaban de atravesar con su pica. 
+> Aunque pueda parecer que sí, tirar el contenido de tu orinal por la ventana no es problema para las habitantes de Ankh-Morpork, el problema es solo cuando no puedes esquivarlo porque no has oido el aviso de «¡¡¡Pis va!!!». Como la ciudad es un crisol de culturas, cada habitante usa una palabra para lanzar sus micciones nocturnas. Esto obligó al Patricio a montar un Departamento que se encargará de buscar la palabra exacta multicultural, multiconfesional y multiracial que sirviera de aviso al resto de viandantes cuando tiras tus orines por la ventana. Puede parecer sencillo, pero, para empezar, piensa que en las calles de la ciudad se hablan 46 idiomas distintos. Además es que hay otros problemas que solucionar como cultos religiosos que no hablan para escuchar las palabras de su divinidad (pero que si mean por la noche), o los trolls que solo saben términos relacionados con la geología. Sin olvidarse de que los elfos no mean.
 
 Adicionalmente, ofrece 875 dólares de Ankh-Morpork (DAM) y 17 chelines al que consiga un método para que la gente quiera rellenar las encuestas censales. 875 dólares y 17 chelines es lo que gana un porquero de 2ª categoría de la «Casa de la carne» durante un año, esta-listicamente hablando es el sueldo medio de la ciudad y ya sabéis lo que le gustan los medias y los porcentajes a Wilbuck.
 
@@ -25,9 +25,9 @@ En este punto tus jugadoras pueden moverse por toda la ciudad tratando de encont
 * Hablar con personas sabias o gurús.
 * Hacer pruebas de campo.
 
-En general dale un poco de manga ancha e incluso puede que encuentren otra solución, pero búscate una excusa para hacerla inviable. Porque lo que realmente va a funcionar es …
-
 \sp
+
+En general dale un poco de manga ancha e incluso puede que encuentren otra solución, pero búscate una excusa para hacerla inviable. Porque lo que realmente va a funcionar es …
 
 \sinc
 
@@ -57,11 +57,11 @@ Por último, si no lo pillan tras un par de intentos infructuosos de hacer una e
 
 > Si no eso, no lo pillan cierra el manual, guarda los trastos, diles que ya lo han conseguido, que han salvado a la ciudad. En serio, búscate otro grupo para jugar rol.
 
+\sp
+
 ### Cómo mantenerlo en secreto
 
 Ahora que el censo va viento en popa, Wilbuck necesita que sus progresos lleguen a oídos del Patricio, porque le pondría fin. 
-
-\sp
 
 Para Vetinari, la chorrada de la conmutación de las penas cárceles y los censo como salvaguarda de que quiere ser más democrático están bien, pero si el censo y la encuesta de población se hacen reales podría buscarse problemas que no quiere.
 
@@ -89,11 +89,11 @@ Si le pregunta que como es que no la han visto, les dirá que es muy discreta, p
 
 Sea como sea, el tema es que debido al éxito del nuevo método de recogida de encuestas, Wilbuck ha alquilado otro almacén de datos y necesita tenerlos comunicados. Así que como le hablasteis de ella, la ha debido de buscar y la ha contratado para probar su sistema.
 
-Por ahora, solo está haciendo pruebas, pero cree que en unas semanas podrás conectar sin problemas los almacenes, pero para ello necesita pasar una tubería de un lado al otro del río. 
-
 \sp
 
 [![Libro de magia](./images/762.jpg "Libro de magia")](https://www.magnific.com/free-vector/book-magic-spells-witchcraft_9947851.htm "Libro de magia")
+
+Por ahora, solo está haciendo pruebas, pero cree que en unas semanas podrás conectar sin problemas los almacenes, pero para ello necesita pasar una tubería de un lado al otro del río. 
 
 Y claramente, hay que sacar todos los permisos necesarios y de casualidad ella tiene todos los formularios rellenados y como no tiene tiempo, porque está atareada con sus cosas, les toca a tus jugadoras ir a entregar los papeles y conseguir el permiso de obras. 
 
@@ -109,9 +109,11 @@ Recuerdas «Las 12 Pruebas de Asterix», cuando tienen que pasar la casa de los 
 
 El edificio del registro municipal, que es donde tienen que tramitar los permisos, parece que tiene 3 pisos y dos niveles de sótano donde guardan la documentación, aun así si se asoman al hueco de la escalera central, parece que hay muchos más pisos. La burocracia no es como la magia, pero suele afectar también a la física de los lugares.
 
-En principio debes llevarlos de una ventanilla a otra y pese a que pasen las tiradas siempre les enviarán a otro sitio a pedir un nuevo papel. Cada nueva ventanilla debería ser una nueva escena con una situación completamente diferente y su propia tirada para solucionar el problema que supone esta escena. 
+En principio debes llevarlos de una ventanilla a otra y pese a que pasen las tiradas siempre les enviarán a otro sitio a pedir un nuevo papel. 
 
 \sp
+
+Cada nueva ventanilla debería ser una nueva escena con una situación completamente diferente y su propia tirada para solucionar el problema que supone esta escena. 
 
 Aquí tienes unos ejemplos:
 
