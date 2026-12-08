@@ -30,6 +30,8 @@ Wilbuck como rollo motivacional tiene un contador en la puerta de su oficina con
 
 XXX
 
+\sp
+
 \sinc
 
 ## Disturbios …
@@ -37,6 +39,22 @@ XXX
 \conc
 
 Todo buena revolución popular empieza con unos buenos disturbios y en Ankh-Morpork son de respetar las tradiciones. Tus jugadoras van a pasar por una serie de escena y en cada una de ellas, si consiguen superarlas, podrán conseguir pistas de lo que está sucediendo y quien es el responsable. 
+
+XXX
+
+### Escena XXX
+
+XXX
+
+### Escena XXX
+
+XXX
+
+### Escena XXX
+
+XXX
+
+### Escena XXX
 
 XXX
 
@@ -52,11 +70,45 @@ Ahora que saben lo que
 
 XXX
 
+### Escena XXX
+
+XXX
+
+### Escena XXX
+
+XXX
+
+### Escena XXX
+
+XXX
+
+### Escena XXX
+
+XXX
+
+\sp
+
 \sinc
 
 ## Caída del Patricio Vetinari y ascenso del Patricio Moreless
 
 \conc
+
+XXX
+
+### Escena XXX
+
+XXX
+
+### Escena XXX
+
+XXX
+
+### Havelock Vetinari desaparece
+
+XXX
+
+### El nuevo Patricio Moreless
 
 XXX
 

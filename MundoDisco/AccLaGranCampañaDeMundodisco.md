@@ -68,7 +68,15 @@ Con la cantidad de encuestas rellenadas, Wilbuck necesita más almacenes de dato
 
 ### Capítulo 4. La caída del Patricio
 
-XXX
+Las encuestas censales y con tres almacenes de datos conectados, el proyecto democrático de Wilbuck va viento en poca. En el momento que consigue 5621 encuestas rellenadas las lanza a su red almacenes conectados y consigue los porcentajes necesarios para poder montar una revuelta popular que deponga al Patricio Vetinari y le nombren a él como nuevo Patricio de la ciudad.
+
+Tus jugadoras tendrán que enfrentarse a todo tipo de pillaje, disturbios, incendios por toda la ciudad hasta acabar en el palacio del Patricio y descubrir que Moreless está detrás de las revueltas y ver como Moreless se convierte en el nuevo Patricio, tras la huida del Patricio Vetinari.
+
+Wilbuck se ha quitado la máscara y enseñado sus cartas. Todo el tiempo quería hacerse el nuevo dirigente de la ciudad. Tus jugadoras han sido engañadas y, pensando que ayudaban a la ciudad y la hacían más libre y democrática multipersonal (ya es unipersonal), se darán cuenta de que han ayudado a que un nuevo tirano se quede con la ciudad.
+
+Si algo tenía bueno Vetinari, es que era un dictador, pero estaba cuerdo y hacía que las cosas funcionarán. Moreless está completamente ido y parece que simplemente quiere mandar como sea y no le importa si la ciudad se hunde en la miseria o se destruye. 
+
+
 
 ### Capítulo 5. La Résistance
 
@@ -82,8 +90,6 @@ Cuando hayan descubierto todo el plan de Wilbuck, debería ser demasiado tarde p
 
 XXX
 
-
-
 La única manera de derrotarle es acabar con su fuente de poder, los edificios donde se guardan las encuestas y las estadísticas, o como Wilbuck llama, los almacenes de datos.
 
 XXX
@@ -91,6 +97,8 @@ XXX
 ### Capítulo 6. El regreso del Patricio
 
 XXX
+
+
 
 
 
@@ -1074,11 +1082,29 @@ XXX
 
 
 
+
+
 ## Disturbios …
 
 
 
 Todo buena revolución popular empieza con unos buenos disturbios y en Ankh-Morpork son de respetar las tradiciones. Tus jugadoras van a pasar por una serie de escena y en cada una de ellas, si consiguen superarlas, podrán conseguir pistas de lo que está sucediendo y quien es el responsable. 
+
+XXX
+
+### Escena XXX
+
+XXX
+
+### Escena XXX
+
+XXX
+
+### Escena XXX
+
+XXX
+
+### Escena XXX
 
 XXX
 
@@ -1094,11 +1120,45 @@ Ahora que saben lo que
 
 XXX
 
+### Escena XXX
+
+XXX
+
+### Escena XXX
+
+XXX
+
+### Escena XXX
+
+XXX
+
+### Escena XXX
+
+XXX
+
+
+
 
 
 ## Caída del Patricio Vetinari y ascenso del Patricio Moreless
 
 
+
+XXX
+
+### Escena XXX
+
+XXX
+
+### Escena XXX
+
+XXX
+
+### Havelock Vetinari desaparece
+
+XXX
+
+### El nuevo Patricio Moreless
 
 XXX
 
