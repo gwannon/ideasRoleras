@@ -616,3 +616,4 @@
 {"rule":"MORFOLOGIK_RULE_ES","sentence":"^\\QEs posible que durante sus movimientos por la ciudad se encuentren con Lady Sybil Ramkin paseando a alguno de sus dragones de pantano, esas desgracias de la naturaleza que nadie saben como han conseguido llegar al presente sin extinguirse.\\E$"}
 {"rule":"MORFOLOGIK_RULE_ES","sentence":"^\\QLady Sybil Ramkin:\\E$"}
 {"rule":"AGREEMENT_POSTPONED_ADJ","sentence":"^\\QEl problema es que el encargado del almacén no entrega formularios en papel nuevos sin el formulario adecuado totalmente rellenado.\\E$"}
+{"rule":"UPPERCASE_SENTENCE_START","sentence":"^\\Qdejémoslo que vuelvo a entrar en bucle y no acabo.\\E$"}
