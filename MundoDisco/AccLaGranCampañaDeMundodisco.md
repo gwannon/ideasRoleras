@@ -1225,7 +1225,7 @@ XXX
 
 Como habrás leído este capítulo ya tienes bastantes momentos estelares en los que van a brillar tus jugadoras, Piénsalo bien, son la resistencia, son pocas, mal equipadas y bastante torpes, contra un enemigo mejor preparado y más numeroso. Cada victoria, por pequeña que sea, será una gran victoria.
 
-> Sí, efectivamente, las victorias no es que no siguen las leyes de la física, es que no siguen ni las extrañas leyes de física que rigen Mundodisco. Aquí las pequeñas victorias son grandes victorias, a no ser que hayas sido la parte derrotada en cuyo no es que sean pequeñas, es que son minúsculas. Pero claro si eres el ganador, aunque parezcan grandes, siempre tienes que decir que no son nadas, que queda mucha guerra y que es una victoria más, aunque claro, muchas victorias pequeñas (que en realidad son grandes) hacen una gran victoria, igual de grande que la victoria grande que tú dices que es pequeña. Total que todo lo que aprendiste en Barrio Sésamo de «grande, más grande y la más grande de todas» no vale un comino. Aunque como especia, un comino en Mundo disco es bastante valiosa por su rareza, pero claro solo tienes un comino, que no sirve para echar a la comida, ... dejémoslo que vuelvo a entrar en bucle y no acabo.
+> Sí, efectivamente, las victorias no es que no sigan las leyes de la física, es que no siguen ni las extrañas leyes de física que rigen Mundodisco. Aquí las pequeñas victorias son grandes victorias, a no ser que hayas sido la parte derrotada en cuyo no es que sean pequeñas, es que son minúsculas. Pero claro si eres el ganador, aunque parezcan grandes, siempre tienes que decir que no son nada, que queda mucha guerra y que es una victoria más, aunque claro, muchas victorias pequeñas (que en realidad son grandes) hacen una gran victoria, igual de grande que la victoria grande que tú dices que es pequeña. Total que todo lo que aprendiste en Barrio Sésamo de «grande, más grande y la más grande de todas» no vale un comino. Aunque como especia, un comino en Mundo disco es bastante valiosa por su rareza, pero claro, solo tienes un comino, que no sirve para echar a la comida, ... dejémoslo que vuelvo a entrar en bucle y no acabo.
 
 En principio, tus jugadoras son luchadoras por la libertad y los derechos humanos, enanos, gnomos, trolls y un largo etcétera y eso mola mucho, con sus escenas heroicas, sus misiones suicidas, sus sacrificios por el bien común o para salvar a sus compañeros, etc. Con lo que no creo que vayas a necesitar muchos momentos estelares, pero es una tradición y vamos a respetarla. 
 
@@ -1502,7 +1502,7 @@ Pues, esto es muy sencillo. Después de leerte toda la campaña y ver de qué tr
 
 «La gran campaña de Mundodisco» es una campaña NO OFICIAL creado por [Gwannon](https://gwannon.com) para «Terry Pratchett’s Discworld: Adventures in Ankh-Morpork» de la editorial Modiphius. Está preparada para una directora de juego y de 1 a 4 jugadoras con personajes recién creados o muy poca experiencia.
 
-La campaña trae en sus 62 páginas reglas de específicas de creación de personajes, una nueva forma de magia, la Esta-Listica, una campaña estructurada en 6 capítulos con sus PNJ y cameos, muchísimos cameos.
+La campaña trae en sus 69 páginas reglas de específicas de creación de personajes, una nueva forma de magia, la Esta-Listica, una campaña estructurada en 6 capítulos con sus PNJ y cameos, muchísimos cameos.
 
 La campaña se entrega sin haber sido testeada para nada. Como autor, si testeara lo que escribo, sería de esos que testea sus juegos.
 
