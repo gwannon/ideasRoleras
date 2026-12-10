@@ -46,6 +46,6 @@ En principio, tus jugadoras son luchadoras por la libertad y los derechos humano
 
 Como agentes clandestinos que van a ser durante este capítulo, los cameos no pueden ser de personajes populares de la saga, sino de figuras más oscuras y fuera de la ley. Así que entre los cameos que pueden aparecer tenemos:
 
-* **XXX:** XXX
+* **Lord Downey:** Lord Downey es la cabeza del Gremio de asesinos. El Patricio Wilbuck lleva solo unas semanas en el cargo y ya lo está volviendo loco. Wilbuck es el único que se ha leído a fondo los estatus del Gremio y les tiene haciendo informes de todas sus actividades «asesinísticas». Los estatutos definían que el gremio debía pasar un informe semanal detallado de sus actividades. A Vetinari le valía con una lista de asesinados y de futuras víctimas, con eso ya hacia sus cosas de Patricio, como ampliar el cementerio, comprar más madera para incineraciones y saber que no era una futura víctima de asesinato. Pero para Wilbuck detallado es un poco complicado, en definitiva, que matan menos y rellenan más formularios. A Lord Downey no le importará ayudar a tus jugadoras y salir de entre las sombras como buen asesino, para darles información importante que les ayude en sus sabotajes y les quite al Patricio Wilbuck del medio (al que no se puede matar por una astuta artimaña legal del Vetinari).
 * **Canting Crew:** XXX
 * **Cohen el bárbaro:** Si tienen monturas u otro medio de transporte, seguramente aparecerá y se lo robará.
