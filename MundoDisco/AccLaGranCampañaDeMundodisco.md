@@ -391,6 +391,11 @@ Cada vez que suene esa melodía, no importa lo que pase aparecerá Cohen el bár
 
 Cohen matará a alguien, robará a alguien, escapará de alguien o simplemente estaba dando un agradable paseo y les ofrecerá caramelos de los enanos, la versión en Mundodisco de los caramelos de la Pilarica.
 
+```
+¿Cuáles son las grandes cosas que un hombre puede encontrar en la vida? Agua caliente, buenoz dientez y papel higiénico zuave.
+```
+**Cohen el barbaro, barbaro**
+
 
 
 
@@ -1283,7 +1288,7 @@ XXX
 
 
 
-En mi opinión (repito en mi opinión de no experto en Terry Pratchett), lo peor de Terry Pratchett son sus finales. Son repentinos, raros, sin mucha lógica (dentro de la ilógica de Mundodisco) y personalmente muy insatisfactorios, parece que va a ser una cosa grandísima y de repente es un pequeño bluff, vuelven por el camino largo donde ven elefantes y FIN. Así que he metido la opción de un final alternativo de cómo creo que el hombre del sombrero hubiera acabado esta historia. 
+En mi opinión (repito en mi opinión de no experto en Terry Pratchett), lo peor de Terry Pratchett son sus finales. Son repentinos, raros, sin mucha lógica (dentro de la ilógica de Mundodisco) y personalmente muy insatisfactorios, parece que va a ser una cosa grandísima y de repente es un pequeño bluff, vuelven dando un rodeo, ven al elefante y FIN. Así que he metido la opción de un final alternativo de cómo creo que el hombre del sombrero hubiera acabado esta historia. 
 
 > He pasado el test de «Terry Pratchett espacio-temporal» con nota así que puedo hacer esto, chincha rabiña.
 
@@ -1304,6 +1309,11 @@ Es el capítulo final así que los cameos que puedes meter deben ser espectacula
 * **La MUERTE:** A ver, seamos sinceros, en este capítulo debería poder haber muertes y si hay muertes, tiene que venir la propia MUERTE, la original, la que habla en mayúsculas, no la copia falsa que salió al principio que hablaba en cursiva. Las apariciones de MUERTE deben ser parte momento de asombro total (¡Ohhh, dios mío! Es la gran segadora que viene a por mi alma) con un pequeño detalle totalmente ridículo, como una bolsa de rafia con «Bonjour, Paris» serigrafiado y lleno de baguettes y cruasanes que ha comprado para su club de lectura que se reúne esta tarde en su dominio. Hazme caso, si eres fan de Mundodisco, morir y que te venga a buscar la MUERTE, hace que tu muerte sea la más molona de tu mesa.
 * **Dosflores:** El primer turista de Mundodisco no puede faltar. Se ha hecho una escapada de fin de semana a Ankh-Morpork y justamente estaba con su cámara de imágenes en acción casera por la zona y ha sacado imágenes en acción de todo lo que ha pasado. Querrá saludaros, invitaros a alguna delicia callejera e intentará llevarse algún recuerdo de este momento. Recuérdaselo a tus jugadoras, van a ser famosas para una pequeña familia del Continente Contrapeso a la que Dosflores va a aburrir con las estúpidas imágenes en acción caseras de su último viaje. Aunque en realidad el cameo interesante y con quien tus jugadoras querrán sacarse imágenes en acción va a ser el baúl de peral sabio que siempre le acompaña. 
 * **Cohen el bárbaro:** Quien no quiere una épica batalla final con un auténtico héroe de leyenda a su lado. Pues mala suerte Cohen ya está mayor para estos temas. XXX. Tienes suerte esta vez no va a robar vuestros caballos, seguramente se haya ya pasado por los establos del palacio del Patricio y se haya llevado los mejores ejemplares de equinos. Seguramente ya ha aprendido la lección y os haya robado en algún capítulo anterior una montura y se habrá dado cuenta de que era un error, comen mucho y corren lento.
+
+```
+Pero volvieron dando un rodeo. Y vieron al elefante.
+```
+**Bruja de viaje, última frase**
 
 
 
