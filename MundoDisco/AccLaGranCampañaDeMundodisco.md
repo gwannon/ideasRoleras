@@ -1288,7 +1288,7 @@ XXX
 
 
 
-En mi opinión (repito en mi opinión de no experto en Terry Pratchett), lo peor de Terry Pratchett son sus finales. Son repentinos, raros, sin mucha lógica (dentro de la ilógica de Mundodisco) y personalmente muy insatisfactorios, parece que va a ser una cosa grandísima y de repente es un pequeño bluff, vuelven dando un rodeo, ven al elefante y FIN. Así que he metido la opción de un final alternativo de cómo creo que el hombre del sombrero hubiera acabado esta historia. 
+En mi opinión, repito, en mi opinión de no experto en Terry Pratchett, lo peor de las novelas de Terry Pratchett son sus finales. Son repentinos, raros, sin mucha lógica (dentro de la ilógica de Mundodisco) y personalmente muy insatisfactorios. Parece que va a ser una cosa grandísima y de repente es un pequeño bluff, vuelven dando un rodeo, ven al elefante y FIN. Así que he metido la opción de un final alternativo de cómo creo que el hombre del sombrero hubiera acabado esta historia. 
 
 > He pasado el test de «Terry Pratchett espacio-temporal» con nota así que puedo hacer esto, chincha rabiña.
 
@@ -1428,6 +1428,54 @@ Tiene la teoría de que el sistema de clacs puede mejorarse usando tuberías y a
 Trazcuatro pasa casi invisible entre la gente, nadie se fija en ella. Ha sido tantas cosas en su corta que la narración no se ha fijado y endurecido alrededor suyo. Por eso no es importante para la historia y nadie se fija en ella, es casi como un personaje del fondo de una máquina recreativa antigua
 
 > Digamos que si fuera una PNJ, su ficha la han borrado tantas veces que ya no se lee nada. El problema es que a medida que se interesa en ser una pirata de clacs, la narración empieza a fijarse y es más destacable y visible.
+
+
+
+## La Résistance
+
+
+
+Esta panda de escoria social son las únicas aliadas que van a conseguir tus jugadoras para luchar contra el Patricio Moreless, sus almacenes de datos y sus probabilidades. No vamos a decir que hemos tenido que rascar el fondo de barril, porque el barril en el que íbamos a rascar era mágico y no tenía fondo. Así que al final hemos tenido que rascar en el no-fondo del barril, exactamente en el espacio vacío de un pliegue entre dos dimensiones perdidas todo recto hacia el mañana.
+
+### XXX
+
+**XXX**
+
+* XXX
+* XXX
+* XXX
+
+XXX
+
+### XXX
+
+**XXX**
+
+* XXX
+* XXX
+* XXX
+
+XXX
+
+
+
+### Barrupete
+
+**Urraca parlante**
+
+* Obsesionada con los objetos brillantes. De hecho, es una excelente ladrona por la práctica de llevarse todo lo que reluce.
+* Puede hacerse pasar por otras aves como cuervos, grajos, cornejas y chovas. En realidad no puede, lo que pasa es que, quitando a las ornitólogas, nadie sabe distinguir entre aves de plumaje principalmente negro y dicen nombres al azar. 
+* Puede volar, pero prefiere moverse dando saltitos porque queda más dramático.
+
+Durante los primeros días de la invención de las imágenes en acción gran cantidad de animales obtuvieron conciencia y el don del habla y uno de esos animales fue Barrupete, la urraca. 
+
+Ya de antes podía imitar el habla humana y decir frases, pero es que ahora habla con una dicción perfecta y un vocabulario bastante pedante. 
+
+> Es tan pedante que carraspea poniendo su puño sobre su boca cuando quiere interrumpir a alguien, cosa que es anatómicamente imposible para un ave.    
+
+De normal nadie se fija en los animales parlantes, solo mentes muy despiertas o realmente muy idas son capaces de darse cuenta de que hablan, pero como los humanos saben que los cuervos pueden hablar como los loros, no les parece extraño verla hablar, aunque no la toman muy en serio.
+
+La razón por la que quiere ver caer al Patricio Moreless es que cortaron el árbol donde tenía su nido lleno de cositas brillantes. Según ella, le han robado su tesoro y quiere vengarse.
 
 
 
