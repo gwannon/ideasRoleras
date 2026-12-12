@@ -19,3 +19,19 @@ XXX
 * XXX
 * XXX
 * XXX
+
+---
+
+# Personajes
+
+## La Résistance
+
+### XXX
+
+**XXX**
+
+* XXX
+* XXX
+* XXX
+
+XXX
