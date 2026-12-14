@@ -92,7 +92,11 @@ Mucha gente no sabe ni leer y menos que sería un agente censal, pero se parecen
 
 La placa les va a dar ciertas capacidades, buenas unas y malas otras.
 
-[* ESPERAR A LAS REGLAS TRADUCIDAS *]
+XXX [* ESPERAR A LAS REGLAS TRADUCIDAS *]
+
+Las consecuencias de usar la placa y que te salga mal pueden ser muy variadas.
+
+* XXX
 
 \sinc
 
