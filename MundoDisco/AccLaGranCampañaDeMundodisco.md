@@ -1546,6 +1546,7 @@ Quiero dar las gracias a todas estas fantásticas personas queme han ayudado a e
 * A [delCano](https://mastorol.es/@delcano) por sus correcciones sobre el no-ejército de Ankh-Morpork.
 * A [Ana I.](https://mastorol.es/@anai) por sus correcciones sobre la recogida de orines de Ankh-Morpork.
 * A [danieldoppelganger](https://bsky.app/profile/danieldoppelganger.bsky.social) por darme a conocer al dios Nuggan.
+* A [Dr Heriberto Oeste](https://bsky.app/profile/kinderwebo.eurosky.social) por sus correcciones de texto.
 
 
 
