@@ -1202,7 +1202,7 @@ Si ves que la historia decae puede hacer unos cameos con:
 
 
 
-XXX
+Lo normal tras los sucesos del capítulo anterior es que tus jugadoras hayan escapado y se hayan escondido esperando el momento oportuno para atacar y derrocar al nuevo Patricio. Y aquí es cuando se crea «La Résistance», los luchadores por la libertad que buscan acabar con sus almacenes de datos y derrocar al Patricio Moreless.
 
 ---
 
@@ -1217,6 +1217,10 @@ XXX
 Tus jugadoras recordarán de cuando pidieron un permiso de obra para conectar dos almacenes de datos mediante una tubería, pues otra forma de sabotearlos es hacer una misión subacuática en el río Ankh y cortar esas tuberías. Sabotear las tuberías no es complicado, lo complicado es sumergirte en sus «poco-líquidas-tirando-a-sólidas» aguas. Además, aquí si tienes que «nadar y guardar la ropa», porque como te descuides te la roban de verdad.
 
 > En realidad nadie se sumerge en el Ankh, solo cavan hasta llegar al fondo, pero si les repites muchas veces lo de sumergirse seguramente no pensarán fuera de la caja y se buscarán la manera de bucear hasta el fondo. Seguro que las locuras que se les ocurran son mucho más divertidas que coger una pala y hacer un hoyo. Si las ves muy desesperadas, ríete de ellas y diles que se pongan a cavar.
+
+XXX
+
+## Si no se han rebelado
 
 XXX
 
@@ -1264,7 +1268,7 @@ Como agentes clandestinos que van a ser durante este capítulo, los cameos no pu
 
 
 
-XXX
+Los almacenes de datos de Wilbuck han caído, pero esto no es un efecto domino y con esto caerá el Patricio Wilbuck. Los datos que ha obtenido el Patricio le dan poder durante meses, si no años. Así que hay que ir al palacio, liberar a Vetinari y derrocar definitivamente a Moreless.
 
 ---
 
@@ -1303,6 +1307,10 @@ XXX
 
 
 XXX
+
+* XXX
+* XXX
+* XXX
 
 Es el capítulo final así que los cameos que puedes meter deben ser espectaculares:
 

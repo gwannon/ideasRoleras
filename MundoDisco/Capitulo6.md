@@ -1,6 +1,6 @@
 \sinc
 
-XXX
+Los almacenes de datos de Wilbuck han caído, pero esto no es un efecto domino y con esto caerá el Patricio Wilbuck. Los datos que ha obtenido el Patricio le dan poder durante meses, si no años. Así que hay que ir al palacio, liberar a Vetinari y derrocar definitivamente a Moreless.
 
 ---
 
@@ -39,6 +39,10 @@ XXX
 \conc
 
 XXX
+
+* XXX
+* XXX
+* XXX
 
 Es el capítulo final así que los cameos que puedes meter deben ser espectaculares:
 

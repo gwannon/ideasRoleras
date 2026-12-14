@@ -1,6 +1,6 @@
 \sinc
 
-XXX
+Lo normal tras los sucesos del capítulo anterior es que tus jugadoras hayan escapado y se hayan escondido esperando el momento oportuno para atacar y derrocar al nuevo Patricio. Y aquí es cuando se crea «La Résistance», los luchadores por la libertad que buscan acabar con sus almacenes de datos y derrocar al Patricio Moreless.
 
 ---
 
@@ -18,6 +18,10 @@ Tus jugadoras recordarán de cuando pidieron un permiso de obra para conectar do
 
 XXX
 
+## Si no se han rebelado
+
+XXX
+
 \sp
 
 \sinc
@@ -32,7 +36,7 @@ Como habrás leído este capítulo ya tienes bastantes momentos estelares en los
 
 En principio, tus jugadoras son luchadoras por la libertad y los derechos humanos, enanos, gnomos, trolls y un largo etcétera y eso mola mucho, con sus escenas heroicas, sus misiones suicidas, sus sacrificios por el bien común o para salvar a sus compañeros, etc. Con lo que no creo que vayas a necesitar muchos momentos estelares, pero es una tradición y vamos a respetarla. 
 
-> También puede pasar que tu mesa sea una panda de nazis, en vez de luchadores por la libertad y los derechos. En ese caso mejor coges tus bártulos y te largas. La _campaña_ no se va a enfadar porque dejes a una panda de nazis con su historia a medías. Es egocéntrica, pero es compresiva y tiene sus ideas y sus creencias muy claras.
+> También puede pasar que tu mesa sea una panda de nazis, en vez de luchadores por la libertad y los derechos. En ese caso mejor coges tus bártulos y te largas. La _campaña_ no se va a enfadar porque dejes a una panda de nazis con su historia a medias. Es egocéntrica, pero es compresiva y tiene sus ideas y sus creencias muy claras.
 
 * XXX
 * XXX
