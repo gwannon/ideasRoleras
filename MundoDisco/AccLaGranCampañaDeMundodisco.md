@@ -1435,21 +1435,39 @@ Trazcuatro pasa casi invisible entre la gente, nadie se fija en ella. Ha sido ta
 
 
 
-Esta panda de escoria social son las únicas aliadas que van a conseguir tus jugadoras para luchar contra el Patricio Moreless, sus almacenes de datos y sus probabilidades. No vamos a decir que hemos tenido que rascar el fondo de barril, porque el barril en el que íbamos a rascar era mágico y no tenía fondo. Así que al final hemos tenido que rascar en el no-fondo del barril, exactamente en el espacio vacío de un pliegue entre dos dimensiones perdidas todo recto hacia el mañana.
+Esta panda de escoria social son las únicas aliadas que van a conseguir tus jugadoras para luchar contra el Patricio Moreless, sus almacenes de datos y sus probabilidades. 
 
-### XXX
+No vamos a decir que hemos tenido que rascar el fondo de barril, porque el barril en el que íbamos a rascar era mágico y no tenía fondo. Así que al final hemos tenido que rascar en el no-fondo del barril, exactamente en el espacio vacío de un pliegue entre dos dimensiones perdidas todo recto hacia el mañana.
 
-**XXX**
+### Deutérica (ELLA)
 
-* XXX
-* XXX
-* XXX
+**Trol rural obsesionada con la madera y la vida vegetal**
 
-XXX
+* Grandes conocimientos sobre plantas.
+* Pirómana, tanto para bien como para mal.
+* Forma vegetal
+
+Deutérica vivía sola tranquilamente en un bosque cercano a Ankh Morpork, pero cuando empezaron a talar su bosque las empresas papeleras, se ha visto en la obligación de ir a la ciudad y tratar de averiguar qué está pasando y buscar la manera de evitar la destrucción de su bosque.
 
 
 
-### Victor Vigorobia
+Para ser trol, es bastante inteligente y una gran pensadora. Ello se debe a que su cerebro no es de silicio, sino que está hecho de madera fosilizada, lo que hace que funcione de otra manera.
+
+Su cerebro no se sobrecalienta tanto como los de silicio y estar siempre en un bosque denso ha hecho que pueda funcionar de día al estar a la sombra de los árboles. Eso ha hecho que disponga de 24 horas al día para pensar y hacer sus cosas. 
+
+El hecho de tener un cerebro mitad madera, mitad piedra ha hecho que esté en sintonía con el mundo vegetal, no solo del mineral como el resto de trolls, y se ha convertido en una auténtica experta en el mundo vegetal. De hecho se pasa el día haciendo pruebas y experimentos con plantas y ha conseguido crear guisantes con rayas verdes y amarillas a base de mezclar semillas de diferentes matas.
+
+El éxito de estos experimentos ha dado alas a su ingenio y su idea es poder algún día implantar trozos de madera en el cuerpo de un trol para reemplazar partes perdidas, que ella llama «leñomplantes».
+
+A diferencia de otros trolls, lleva años dejándose crecer musgo, enredaderas, flores en su cuerpo de roca. Pasa bastantes horas cuidando toda la flora de su cuerpo y si se queda quieta puede pasar perfectamente por un mini parterre.
+
+> Te ahorramos mirar el Diccionario de la RAE. Parterre: Del fr. parterre. m. Jardín o parte de él con césped, flores y anchos paseos.
+
+La fascinación por la madera también le ha traído la fascinación por el mayor enemigo de la madera, el fuego. Así que ha desarrollado una cierta piromanía. Lo tiene bajo control, pero si un plan tiene un incendio de por medio, mucho mejor para ella y si no lo tiene, pues tratará de meterlo.
+
+La razón de querer unirse al grupo de luchadores por la libertad de tus jugadoras, es que la gran cantidad de informes y encuestas en papel que mueven los almacenes de datos del Patricio Moreless están haciendo que cortar árboles para hacer papel sea un gran negocio y el bosque donde vive esté siendo deforestado. Tiene que buscar la forma de acabar con los almacenes de datos, para volver a su biosque a disfrutar de las plantas.
+
+### Victor Vigorobia (ELLE)
 
 **Vampiro tradicional amante de la música de acordeón**
 
@@ -1458,6 +1476,8 @@ XXX
 * Lleva muchos años en Ankh-Morpork y se conoce muy las calles. Le han echado de montones de garitos y le han apalizado en casi todos los callejones de Ankh-Morpork por tocar su música. 
 
 Victor Vigorobia lleva viviendo décadas en Ankh-Morpork, desde que se trasladó desde su Borogravia natal. Es un gran amante del acordeón, de hecho siempre lleva a Sophie, su acordeón. 
+
+
 
 Su problema es que en su Borogravia natal la religión principal es el culto a Nuggan que considera abominaciones a los que tocan el acordeón. Así que tuvo que huir del país, porque el amor por el dulce sonido del acordeón era más importante que su hogar, su familia y sus amigos.
 
@@ -1475,9 +1495,7 @@ Mientras que antes podía moverse por toda la ciudad (sobre todo a la tienda de 
 
 Así que estará dispuesto a ayudar a quien quiera acabar con los almacenes de datos del Patricio Moreless.
 
-
-
-### Barrupete
+### Barrupete (ELLA)
 
 **Urraca parlante**
 
@@ -1486,6 +1504,8 @@ Así que estará dispuesto a ayudar a quien quiera acabar con los almacenes de d
 * Puede volar, pero prefiere moverse dando saltitos porque queda más dramático.
 
 Durante los primeros días de la invención de las imágenes en acción gran cantidad de animales obtuvieron conciencia y el don del habla y uno de esos animales fue Barrupete, la urraca. 
+
+
 
 Ya de antes podía imitar el habla humana y decir frases, pero es que ahora habla con una dicción perfecta y un vocabulario bastante pedante. 
 
@@ -1579,7 +1599,7 @@ Pues, esto es muy sencillo. Después de leerte toda la campaña y ver de qué tr
 
 «La gran campaña de Mundodisco» es una campaña NO OFICIAL creado por [Gwannon](https://gwannon.com) para «Terry Pratchett’s Discworld: Adventures in Ankh-Morpork» de la editorial Modiphius. Está preparada para una directora de juego y de 1 a 4 jugadoras con personajes recién creados o muy poca experiencia.
 
-La campaña trae en sus 69 páginas reglas de específicas de creación de personajes, una nueva forma de magia, la Esta-Listica, una campaña estructurada en 6 capítulos con sus PNJ y cameos, muchísimos cameos.
+La campaña trae en sus 72 páginas reglas de específicas de creación de personajes, una nueva forma de magia, la Esta-Listica, una campaña estructurada en 6 capítulos con sus PNJ y cameos, muchísimos cameos.
 
 La campaña se entrega sin haber sido testeada para nada. Como autor, si testeara lo que escribo, sería de esos que testea sus juegos.
 
