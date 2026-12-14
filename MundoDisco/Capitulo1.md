@@ -97,6 +97,8 @@ XXX [* ESPERAR A LAS REGLAS TRADUCIDAS *]
 Las consecuencias de usar la placa y que te salga mal pueden ser muy variadas.
 
 * XXX
+* XXX
+* Que pierda la placa de alguna manera y no pueda volver a usarla hasta que Wilbuck le de otra.
 
 \sinc
 
