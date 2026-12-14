@@ -33,14 +33,13 @@ Este contenido y su autor no tiene ningún tipo de relación con Modiphius. Adem
 
 Este documento ha sido desarrollado por [Gwannon (Jorge Monclús)](https://gwannon.com/) bajo la licencia [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.es), vamos que puedes usar esto como quieras, mientras no sea de forma comercial y me nombres como autor original.
 
+\sp
+
 ### Imágenes
 
 Estoy usando imágenes con licencia CC y siguiendo la licencia paso a atribuirlas a sus respectivas propietarias.
 
 * [Sello de Pergeñado con Inteligencia humana](https://bsky.app/profile/angelgropero.bsky.social) por [Ángel G. Ropero](https://bsky.app/profile/angelgropero.bsky.social)
-
-\sp
-
 * [El filete separador ornamentado](https://www.magnific.com/es/vector-gratis/coleccion-separadores-pagina-decorativos_924145.htm) por [kjpargeter](https://www.magnific.com/es/autor/kjpargeter)
 * [Escudo de armas de Ankh-Morpork](https://www.flickr.com/photos/steeljam/6478733475/) por [Steve James](https://www.flickr.com/photos/steeljam/)
 * [Cara de personajes](https://gatlingart.itch.io/100rpgfaces) por [GatlingArt](https://gatlingart.itch.io/)
