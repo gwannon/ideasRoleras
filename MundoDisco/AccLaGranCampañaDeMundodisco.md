@@ -1453,23 +1453,23 @@ XXX
 
 **Vampiro tradicional amante de la música de acordeón**
 
-* Haria cualquier cosa por Sophie, su acordeón.
-* Voluntad inquebrantable, debido a los año de humillaciones por tocar el acordeón.
-* Lleva muchoas años en Ankh-Morpork y se conoce muy las calles, de las echado de montones de sitios y le han apalizado en casi todos los callejones de Ankh-Morpork. 
+* Haría cualquier cosa por Sophie, su acordeón.
+* Voluntad inquebrantable, debido a los años de humillaciones por tocar el acordeón.
+* Lleva muchos años en Ankh-Morpork y se conoce muy las calles. Le han echado de montones de garitos y le han apalizado en casi todos los callejones de Ankh-Morpork por tocar su música. 
 
-Victor Vigorobia lleva viviendo décadas en Ankh-Morpork, desde que se traslado desde su Borogravia natal. Es un gran amante del acordeón, de hecho siempre lleva a Sophie, su acordeon. 
+Victor Vigorobia lleva viviendo décadas en Ankh-Morpork, desde que se trasladó desde su Borogravia natal. Es un gran amante del acordeón, de hecho siempre lleva a Sophie, su acordeón. 
 
-Su problema es que en su Borogravia natal la religión principal es el culto a Nuggan que considera abominaciones a los que tocan el acordeon. Así que tuvo que huir del país, porque el amor por el dulce sonido del acordeón era más importante que su hogar, su familia y sus amigos.
+Su problema es que en su Borogravia natal la religión principal es el culto a Nuggan que considera abominaciones a los que tocan el acordeón. Así que tuvo que huir del país, porque el amor por el dulce sonido del acordeón era más importante que su hogar, su familia y sus amigos.
 
 > También son abominaciones los gatos, los enanos, el color azul o el queso, así que el dios de los clips, el papeleo innecesario y el orden en los juegos de escritorio, no parece tener mucho criterio. Tampoco te diré que se equivoque con lo del acordeón.
 
 Así que tuvo que huir de su Borogravia al vecino Überwald, donde fue convertido en vampiro. El problema es que a los vampiros tampoco les gusta el acordeón y tuvo que volver a huir por su amada Sophie.
 
-Termino en Ankh-Morpork, tierra de libertades, donde se dedica a tocar por las noches su acordeón en oscuros tugurios y sucios callejones a cambio de unas monedas (que en realidad no necesita, pero que le empoderán como artista sufridor). La verdad que no se podŕia decir si da más miedo acechándote en las sombras para chuparte la sangre o para interpretarte todo su repertorio de polcas.
+Termino en Ankh-Morpork, tierra de libertades, donde se dedica a tocar por las noches su acordeón en oscuros tugurios y sucios callejones a cambio de unas monedas (que en realidad no necesita, pero que le empoderan como artista sufridor). La verdad que no se podría decir si da más miedo acechándote en las sombras para chuparte la sangre o para interpretarte todo su repertorio de polcas.
 
-Tiene una voluntad inquebrantable, hagan lo que le hagan no pierde su pasión por acordeón y eso le haecho inmune a las críticas, a las amenazas, los abucheros, etc. Todo lo que le puedan hacer ya se lo ha hecho su público antes.
+Tiene una voluntad inquebrantable, hagan lo que le hagan no pierde su pasión por acordeón y eso le ha hecho inmune a las críticas, a las amenazas, los abucheos, etc. Todo lo que le puedan hacer ya se lo ha hecho su público antes.
 
-Vigor vivía tranquilamente en la ciudad, pero con la llegada de los almacenes de datos y sus purines de demonio el río Ankh se está diluyendo y ha pasado de una masa de agua parada a una masa de agua corriente y los vampiros no pueden cruzar masas de agua corriente con lo que moverse por la ciudad se ha complicada bastante.
+Vigor vivía tranquilamente en la ciudad, pero con la llegada de los almacenes de datos y sus purines de demonio el río Ankh se está diluyendo y ha pasado de una masa de agua parada a una masa de agua corriente y los vampiros no pueden cruzar masas de agua corriente con lo que moverse por la ciudad se ha complicado bastante.
 
 Mientras que antes podía moverse por toda la ciudad (sobre todo a la tienda de su luthier preferido), ahora debería ir hasta las fuentes del Ankh y volver para poder cruzar al otro lado el río. El tema es que nadie sabe dónde están las fuentes del Ankh y Vigor no tiene ninguna gana de descubrirlo.
 
@@ -1524,7 +1524,8 @@ Quiero dar las gracias a todas estas fantásticas personas queme han ayudado a e
 * A [Ana I.](https://mastorol.es/@anai) y a [Seiðr](https://mastorol.es/@Illuminatus@mstdn.social) por descubrirme al [hombre pato](https://wiki.lspace.org/The_Duck_Man).
 * A las personas que contestaron a este [post](https://bsky.app/profile/gwannon.com/post/3n2tgs3ugcs2z) en Bluesky.
 * A [delCano](https://mastorol.es/@delcano) por sus correcciones sobre el no-ejército de Ankh-Morpork.
-+ A [Ana I.](https://mastorol.es/@anai) por sus correcciones sobre la recogida de orines de Ankh-Morpork.
+* A [Ana I.](https://mastorol.es/@anai) por sus correcciones sobre la recogida de orines de Ankh-Morpork.
+* A [danieldoppelganger](https://bsky.app/profile/danieldoppelganger.bsky.social) por darme a conocer al dios Nuggan.
 
 
 

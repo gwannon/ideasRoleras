@@ -17,7 +17,8 @@ Quiero dar las gracias a todas estas fantásticas personas queme han ayudado a e
 * A [Ana I.](https://mastorol.es/@anai) y a [Seiðr](https://mastorol.es/@Illuminatus@mstdn.social) por descubrirme al [hombre pato](https://wiki.lspace.org/The_Duck_Man).
 * A las personas que contestaron a este [post](https://bsky.app/profile/gwannon.com/post/3n2tgs3ugcs2z) en Bluesky.
 * A [delCano](https://mastorol.es/@delcano) por sus correcciones sobre el no-ejército de Ankh-Morpork.
-+ A [Ana I.](https://mastorol.es/@anai) por sus correcciones sobre la recogida de orines de Ankh-Morpork.
+* A [Ana I.](https://mastorol.es/@anai) por sus correcciones sobre la recogida de orines de Ankh-Morpork.
+* A [danieldoppelganger](https://bsky.app/profile/danieldoppelganger.bsky.social) por darme a conocer al dios Nuggan.
 
 \sinc
 
