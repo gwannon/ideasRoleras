@@ -97,6 +97,8 @@ Habría barcos con motores FTL y velas solares capaces de surcar el espacio. Com
 
 La inspiración principal sería El planeta del tesoro trataría de ampliar ese mundillo. Se acerca mucho a Space 1888, pero la estética sería con barcos que parecen de madera, piratas y planetas selváticos.
 
+[Modern World](https://gwannon.com/ladyblackbird/)
+
 ### Fábulas de Bill Willingham
 
 Descripción completa del mundo de [Fábulas](https://es.m.wikipedia.org/wiki/F%C3%A1bulas_(c%C3%B3mic)) en la Wikipedia.
@@ -125,11 +127,14 @@ Podemos jugar con varias opciones:
 
 Animales de la selva que hablan a lo Libro de la selva pero sin estar antropomorfizado. Uno llevaría un oso y otro una musaraña, el problema sería compensar las especies y que en las aventuras todos sean importantes.
 
+[Salvando a Mowgli](https://github.com/gwannon/ideasRoleras/blob/main/LibroSelva/LibroSelva.md)
+
 ### Mitología polinesia/hawaiana
 
 Fantasía medieval, pero rollo polinesio, [viajes en catamarán](https://mapasmilhaud.com/mapas-historicos/la-colonizacion-de-la-polinesia-2008/) e islas misteriosas inexploradas.
 
 [Maustiki](https://maustiki.gwannon.com/) es una ambientación para Mausritter en las islas del Pacífico.
+[Makai Mauka](https://ryuutama.gwannon.com/) es una ambientación para Ryuutama en un mundo de fantasía parecido a las islas del Pacífico.
 
 ### Mundo de papel
 
@@ -148,8 +153,8 @@ Capitán Nemo contra Cthulhu. Nemo deberá encontrar R’lyeh
 ### Old ones RPG 
 
 Siempre he visto a los antiguos muy parecidos mental, cultural y socialmente a los humanos. Son la raza menos alien de las razas estelares de los Mitos.
-
 Sería interesante jugar con personajes antiguos en alguna época interesante como la guerra contra las semillas estelares de Cthulhu o la rebelión de shoggoths.
+
 También como si fueran investigadores que tienen que evitar que un primigenio se levante, pero en vez de humanos, son antiguos.
 
 ### Pokedados
@@ -170,6 +175,8 @@ Los d20 se podrían usar como Pokedados legendarios y habría que meter en la bo
 
 Además, cada entrenador deberá cuidar sus Pokedados y llevárselos en su bolsa de dados y das salida a esos dados que no quieres.
 
+[¡Dadómones!](https://dadomon.gwannon.com/)
+
 ### El rey Arturo y sus caballeros de la mesa no-euclidiana
 
 No puede ser mala idea mezclar dos ambientaciones que empiezan igual los Mitos de Cthulhu y los Mitos artúricos.
@@ -181,6 +188,7 @@ Entiendo que los cultos profanos, la magia oscura y las maldiciones pegan con el
 Y si hay que vencer a un dragón, pues que mejor que la forma física de un lloigor.
 
 Idea a partir de basado en un bluit de [El Osgo](https://bsky.app/profile/elosgo.bsky.social/post/3lht2nx2mms2w)
+
 ### Ruta de la seda
 
 Expedición rollo Marco Polo donde los monstruos/críptidos y leyendas por donde pasas son reales.
@@ -208,8 +216,8 @@ La Odisea en plan los Mitos de Cthulhu. En vez de Poseidón es Cthulhu y los ser
 ### El viento en los sauces VS. Cthulhu 
 
 Hablamos de animales antropomórficos en una era victoriana tardía con los Mitos de Cthulhu.
-
 El ambiente sería muy rural rollo el horror de Dunwich
+
 Los profundos son ranas y sapos y los primigenios oscuras deidades de lo profundo del bosque. 
 
 Esta idea no es mía, pero es tan tremendamente buena que no la podía desperdiciar. Es creación de [@miguelporto.bsky.social](https://bsky.app/profile/did:plc:cqh7wynlkkvudgelmkzwuscy)
@@ -244,6 +252,8 @@ Tendrás que limpiar el inmueble, hornear galletas para el día de visita y evit
 Subirías de dinero en plan OSR, en función de la comisión de ventas que consigas y cuanto mayor es el nivel, más complicada de vender serían las casas y mayor comisión te darán.
 
 Como guiño a Los Simpsons y al capítulo en que Marge se hace agente inmobiliario, metería una regla llamada. - Existe la verdad y «la verdad», Marge.
+
+[Fincas & Inmuebles](https://fincasinmuebles.gwannon.com/)
 
 ### Anarquistas
 
@@ -344,11 +354,15 @@ Un _indie_ donde jugar con tu propio Don Draper y tener que diseñar campañas y
 
 Debes entregar un paquete y esquivar los equipos de mercenarios enviados por mega-corporaciones enemigas.
 
+[Entrega el paquete](https://deliver.gwannon.com/EntregaElPaquete.html)
+
 ### Momias a la fuga
 
 Algún becario del departamento de egiptología del British Museum ha desempolvado el Libro de Amon-Ra (el de La Momia) y ha leído un pasaje al azar. 
 
 En ese momento un grupo de momias se despiertan en el ala de egiptología del museo. Deberán averiguar dónde están, por qué están allí y conseguir el libro y escapar del museo, evitando sistemas de seguridad y a los vigilantes.
+
+[Bandageless, revive, maldice, escapa](https://bandageless.gwannon.com/BandagelessES.html)
 
 ### Los Nabucodonosorcitos RPG
 
@@ -357,6 +371,8 @@ Los Nabucodonosorcitos son una familia de bichos que viven en la maceta de la ve
 Tienen aventuras realmente estúpidas como la vez que no sabían cómo salir de casa y la hija dijo que en el colegio les dijeron que usarán la puerta, así que arrancaron la puerta y la usaron de ariete para tirar la pared.
 
 Serían partidas muy cortas con pequeñas tramas totalmente alocadas, donde las formas diferentes y más complicadas de solucionar el problema tendrían bonos y las simples y efectivas tendrían negativos.
+
+[Hay nabucodonosorcitos en mi macetero](https://gwannon.com/nabucos/)
 
 ### Ninjas Cutres
 
@@ -465,6 +481,8 @@ Sería un juego de rol en que llevas un personaje de una aventura gráfica con s
 En vez de clases/profesiones elegirías la aventura gráfica de la que provienes y el SCUMM de esa aventura serían tus verbos/habilidades [(o unas reglas sobre las que basarte para generar esos verbos)](https://mastorol.es/@eldadoinquieto). Los SCUMM son muy parecidos, pero hay algunas diferencias según la aventura gráfica así que habría cosas que tu personaje hace mejor que las del resto.
 
 El sistema sería algo como [Verbo + Objeto](https://mastorol.es/@eldadoinquieto) contra dificultad. Por ejemplo, el pollo de goma con polea dentro del Monkey te daría -5 y la pala de The Dig te daría +5.
+
+[Point and click RPG](https://pointnclick.gwannon.com/)
 
 ### SockQuest
 
