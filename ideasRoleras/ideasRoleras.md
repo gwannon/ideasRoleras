@@ -410,9 +410,9 @@ Sería un juego indie donde juegas con ninjas pero cutres. Las historias serían
 
 Los ninjas usarían trucos, herramientas y armas muy cutres. En vez de un kimono negro tendrías un chándal negro de mercadillo, en vez de un ninjato tendrían un cuchillo de cocina, en vez de tetsubishis (abrojos) piezas de lego, en vez de nunchakus 2 salamis unidos por una cuerda, etc.
 
-Se reunirían en el Telepizza para hablar de sus cosas del clan mientras llenan de manchas de salsa de tomate su chándal y se entrenarían con tutoriales de Internet.
-
 \sp
+
+Se reunirían en el Telepizza para hablar de sus cosas del clan mientras llenan de manchas de salsa de tomate su chándal y se entrenarían con tutoriales de Internet.
 
 Habría clanes de ninjas buenos y clanes de malos y peleas entre ellos por sus territorios.
 
@@ -439,6 +439,8 @@ Cada clase de robots tendrá sus flaquezas y sus fortalezas, cosas que pueden ha
 Flatland es un libro sobre un mundo bidimensional en el que viven, forma geométricas en dos dimensiones como cuadrados, triángulos, etc. 
 
 Es una sátira de la época victoriana, pero la parte matemática está muy bien pensada y podría dar ideas muy interesantes, sobre todo al pensar en 2d tanto para crear y descubrir el mundo como para moverse e interactuar con él.
+
+\sc
 
 ### Los plastilinos
 
@@ -472,11 +474,11 @@ Partida para un DJ y dos jugadores, pero solo un jugador al mismo. En un modo co
 
 Esta idea es carne de indie. Sería un juego en solitario de un radioaficionado en un mundo postapocalíptico.
 
+\sp
+
 Vas buscando frecuencias y encontrando a otros radioaficionados. Tendrás que tratar con ellos y averiguar que hacían antes y que problemas tienen. 
 
 La idea es que unos oráculos te digan quién es, qué hacía y algunos rasgos de personalidad y además generen un problema que puede acabar con su supervivencia. Quizás está enfermo, quizás una plaga se come su cosecha o simplemente está solo o no habla ti idioma.
-
-\sp
 
 Para solucionar su problema tendrás que buscar a otros radioaficionados que igual saben la solución o buscar en libros de bibliotecas y librerías físicas de tu localidad la solución al problema. Recuerda que es postapocalíptico y no hay internet, solo viejos libros abandonados.
 
@@ -528,13 +530,13 @@ Un grupo de gnomos urbanos tipo David el gnomo, pero de ciudad y con tattoos y c
 
 Crear una ambientación para jugar aventuras en el mundo de Top Secret. Un mundo estancado en los 60 donde la resistencia francesa lucha en una Alemania del este muy nazi. Los cantantes rollo Elvis triunfan con sus canciones playeras, las armas automáticas se cargan por el cañón y los disfraces de vaca son muy buenos.
 
+\sp
+
 Puedes forzar una escena de cámara hacia atrás y en vez de abrir la puerta de la celda y encerrarte dentro, abren la puerta y te sacan.
 
 ### Reunión de vecinos
 
 Estaríamos hablando de un JdR indie de humor que simularía una reunión de vecinos rollo Aquí no hay quien viva. Cada jugador sería un vecino y el DJ sería el administrador de fincas.
-
-\sp
 
 Cada vecino sería el típico arquetipo de vecino, rollo el moroso, el cotilla, el escaqueado, el ruidoso, … y cada sesión sería un problema en la comunidad que hay que resolver.
 
