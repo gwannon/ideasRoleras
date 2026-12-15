@@ -26,7 +26,7 @@ Parte de las aventuras consistirá en descubrir esa debilidad personal, para pod
 
 Todo vampiro tiene una guarida. Quizás viva en el faro de la isla o en la antigua mansión Pistachè. Normalmente, serán sitios alejados y algo abandonados, pero, vamos, que si tiene un camión de comida y vende perritos de morcilla en la Plaza Mayor es también es perfecto.
 
-XXX [Por qué hay vampiros en la isla]
+Si te preguntas que se les ha perdido a los vampiros en esta isla, la respuesta es muy sencilla. Los vampiros que vienen a la isla son vampiros muy edulcorados y el resto del mundo es muy peligroso para ellos, con cazavampiros tratando de cazarlos todo el rato. Así que en cuanto oyen hablar de Isla Anacardo ven que es un lugar perfecto para ellos y en nada están haciendo las maletas y mudándose. Además, tienen un chat donde se cuentan las maravillas de la isla, lo que crea efecto de llamada.
 
 ## Cazavampiros
 
@@ -38,7 +38,7 @@ Olvídate de complejas armas antivampiros, en la isla no hay armas, así que deb
 
 Al enfrentarnos a situación con posibilidades de fallar, debes hacer una tirada de 1d6 y consultar el resultado en esta tabla.
 
-|Tirada|Resultado|
+|Resultado|Efecto|
 |---|---|
 |<= 0|Fallo + etiqueta negativa permanente|
 |1-2|Fallo + etiqueta negativa temporal|
@@ -87,7 +87,7 @@ La guarida será otra etiqueta que podrás usar contra o a favor los jugadores, 
 
 ---
 
-## Mejoras que creo se pueden implementar para les siguientes creadores :)
+## Ideas para les siguientes creadores :)
 
 * Apartado sobre cómo crear aventuras con tablas y semillas de aventuras
 * Pequeña aventura introductoria
