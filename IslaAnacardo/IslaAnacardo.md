@@ -1,6 +1,6 @@
 # Anocheciendo en Isla Anacardo
 
-Anocheciendo en Isla Anacardo es un juego de rol _cozy_ en el que jugaras personas normales que deben convertirse en con cazavampiros en una isla con las _vibras_ de Stardew Valley o Animal Crossing.
+Anocheciendo en Isla Anacardo es un juego de rol _cozy_ o acogedor en el que jugaras personas normales que deben convertirse en con cazavampiros en una isla con las _vibras_ de Stardew Valley o Animal Crossing.
 
 Para jugar a este juego solo necesitas papel, lápiz, 1 dado de 8 caras y algo que sirva como toquen.
 
@@ -20,7 +20,13 @@ Los vampiros siempre tienen **una debilidad personal de la que puedes aprovechar
 
 Parte de la aventura consistirá en descubrir esa debilidad personal, para poder usarla en su contra.
 
+### Por qué hay vampiros en la isla
+
+XXX
+
 ## Cazavampiros
+
+Tus PJ no empiezan siendo cazavampiros. Algo hará que descubran a los vampiros y tengan que combatirlos.
 
 XXX
 
@@ -40,11 +46,15 @@ Los puntos XXX te permiten quitar todos las etiquetas negativas de una tirada o 
 
 No hay combates como tal, no puedes enfrentarte a un vampiro y ganarle a tortazos. Tendrás que pillarle durmiendo en su ataúd o tenderle una trampa para acercarte y clavarle una estaca.
 
-Los puntos XXX te permiten XXX
+Los puntos XXX te permiten quitar todos los negativos de una tirada antes de hacerla o repetirla después de haberla hecho. Puedes gastar tantos puntos en una tirada como quieras. O sea, que puedes quitar negativos y luego repetir la tirada sin negativos 2 veces, gastando en este caso 3 puntos.
 
-La muerte no existe en un juego _cozy_, solo el vampirismo. No puedes morir. Si te caes de lo alto del faro, caerás al agua y aparecerás en una playa cercana empapado y cansado. Si te golpean con un palo, te despertarás un rato después con un dolor de cabeza terrible. Seguramente adquirirás algún tipo de etiqueta temporal negativa.
+Empiezas cada sesión con 5 puntos XXX y solo los recuperas en partida, si te muerde un vampiro.
 
-Solo pierdes a tu personaje, si es convertido en vampiro y eso solo pasa cuando te muerde un vampiro tres veces. Lo bueno es que si te muerde un vampiro recuperas todos tus puntos XXX.
+La muerte no existe en un juego acogedor, solo el vampirismo. No puedes morir. Si te caes de lo alto del faro, caerás al agua y aparecerás empapado y cansado en una playa cercana. Si te golpean con un palo, te despertarás un rato después con un dolor de cabeza terrible. Seguramente adquirirás algún tipo de etiqueta temporal negativa.
+
+Solo pierdes a tu personaje, si es convertido en vampiro y eso solo pasa cuando te muerde un mismo vampiro tres veces.
+
+Al final de cada aventura el DJ puede darte una etiqueta permanente que represente lo más importante que has hecho en la aventura. Por ejemplo, buen conductor, seductore infalible, escaladora experta, etc. 
 
 ## Creación de personajes
 
@@ -60,9 +70,16 @@ Todos estos elementos son etiquetas que puedes usar cuando hagas tiradas.
 
 Para crear a un vampiro debes seguir los siguientes pasos. Dale un nombre y su profesión será siempre el|la|le vampire. Solo tiene una afición, un solo un interés romántico y un PNJ sicario (rollo Renfield de Drácula). Por último define una debilidad personal.  
 
-La etiqueta vampiro define todos sus poderes y debilidades de vampiro como volar, hipnotismo, convertirse en murciélago, sed de sangre, luz solar, etc. 
+Tras definir al vampiro, debes definir cuál es su guarida. Quizás viva en el faro de la isla o en la antigua mansión Pistachè. Normalmente, serán sitios alejados y algo abandonados, pero vamos que si tiene un camión de comida y vende perritos de morcilla en la Plaza Mayor es también es perfecto.
 
-## Cómo crear aventuras
+Todos estos elementos son etiquetas que puedes usar cuando hagas tiradas. La etiqueta vampiro define todos sus poderes y debilidades de vampiro como volar, hipnotismo, convertirse en murciélago, sed de sangre, luz solar, etc.
 
-XXX
+---
 
+## Mejoras que creo se pueden implementar
+
+* Apartado sobre cómo crear aventuras con tablas y semillas de aventuras
+* Pequeña aventura introductoria
+* Localizaciones de Villa Anacardo
+* Ejemplos de PNJ
+* Ejemplos de vampiros
