@@ -4,11 +4,13 @@ Anocheciendo en Isla Anacardo es un juego de rol _cozy_ o acogedor en el que jug
 
 Para jugar a este juego solo necesitas papel, lápiz, 1 dado de 8 caras y algo que sirva como token.
 
+> Escrito por [Gwannon](https://gwannon.com/) para la jam [3 Tristes Autores](https://itch.io/jam/tres-tristes-autores-fase-1), bajo la licencia [Creative Commons BY-SA](https://creativecommons.org/licenses/by-sa/3.0/es/deed.es).
+
 ## Vida en Isla Anacardo
 
-Isla Anacardo se llama así porque su descubridor, Emmanuel Pistachè, dijo que tenía forma de anacardo. Casi toda la costa son playas de arena. Hay varios riachuelos que bajan desde monte Pistachè que se encuentra en el centro de la isla. Monte Pistachè es el punto más alto de la isla y tiene nieve todo el año con lo que es perfecto para practicar deportes de invierno.
+Isla Anacardo se llama así porque su descubridor, Emmanuel Pistachè, que dijo que tenía forma de anacardo. Casi toda la costa son playas de arena y hay varios riachuelos que bajan desde monte Pistachè que se encuentra en el centro de la isla. Monte Pistachè es el punto más alto de la isla y tiene nieve todo el año con lo que es perfecto para practicar deportes de invierno.
 
-Su principal producción es el maíz para hacer palomitas, con lo que cuenta con extensos maizales. Es por ello que el plato típico de la isla son las palomitas de maíz. 
+Su principal producción es el maíz para hacer palomitas, con lo que cuenta con extensos maizales. Es por ello que el plato típico de la isla son las palomitas de maíz. Y lo que no son campos de cultivos son bosques y praderas.
 
 Cada día, mañana y tarde, llega un ferry desde el continente con visitantes y suministros. Quitando el ferry y barcos de pesca privados, no hay otras vías de salir de la isla. Pero si hay un helipuerto para que puedan aterrizar los helicópteros de emergencia.  
 
