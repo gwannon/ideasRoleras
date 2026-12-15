@@ -1,6 +1,6 @@
 # Anocheciendo en Isla Anacardo
 
-Anocheciendo en Isla Anacardo es un juego de rol _cozy_ o acogedor en el que jugaras personas normales que deben convertirse en con cazavampiros en una isla con las _vibras_ de Stardew Valley o Animal Crossing.
+Anocheciendo en Isla Anacardo es un juego de rol _cozy_ o acogedor en el que jugarás personas normales que deben convertirse en con cazavampiros en una isla con las _vibras_ de Stardew Valley o Animal Crossing.
 
 Para jugar a este juego solo necesitas papel, lápiz, 1 dado de 8 caras y algo que sirva como toquen.
 
@@ -11,6 +11,8 @@ Isla Anacardo se llama así porque su descubridor, Emmanuel Pistachè, dijo que 
 Su principal producción son las coles, con lo que cuenta con extensos campos de coles.
 
 XXX
+
+En la isla hay varias tiendas, desde la tienda tradicional «De todo un poco» hasta el supermercado de cadena «MegaVenta». En principio se pueden conseguir en ellas, dentro de un horario de apertura normal, lo que necesites.
 
 ## Vampiros
 
@@ -34,27 +36,31 @@ XXX
 
 Al enfrentarnos a situación con posibilidades de fallar, debes hacer una tirada de 1d6 y consultar el resultado en esta tabla.
 
-XXX
+|Tirada|Resultado|
+|---|---|
+|0 o menos|Fallas y obtienes una etiqueta negativa permanente|
+|1-3|Fallas y obtienes una etiqueta negativa temporal|
+|4|Tienes éxito, pero obtienes una etiqueta negativa temporal|
+|5-6|Tienes éxito|
+|7 o más|Tienes éxito y consigues una etiqueta positiva temporal|
 
-Puedes conseguir bonos de diferentes etiquetas que tenga tu personaje (como su profesión o sus aficiones) que tengan cierto sentido que le otorgarán +1 a la tirada y el DJ puede aplicar también etiquetas extras que le otorgen más positivos y etiquetas que den bonos negativos de -1 como por ejemplo, cansado o 
+Puedes conseguir bonos de diferentes etiquetas que tenga tu personaje (como su profesión o sus aficiones) que tengan cierto sentido que le otorgarán +1 a la tirada y el DJ puede aplicar también etiquetas extras que le otorguen más positivos y etiquetas que den bonos negativos de -1 como por ejemplo, cansado o atado.
 
-Las etiquetas graves duran hasta final de la aventura y las leves solo hasta final de sesión de juego. Por ejemplo, un esguince es una etiqueta negativa leve y una pierna escayolada es una grave.
+El DJ puede darte etiquetas positivas temporales a través de tus acciones. Por ejemplo, si vas al «MegaVenta», compras ajos y te llenas los bolsillos con ellos. Qué igual también es negativo, si intentas acercarte a tu interés romántico.  
 
-Sí tus compañeros te ayudan, pueden aplicar sus propias etiquetas positivas y negativas, pero XXX
+Las etiquetas permanentes duran hasta final de la aventura y las temporales solo hasta final de sesión de juego. Por ejemplo, un esguince es una etiqueta negativa temporal y una pierna escayolada es una permanente.
 
-Los puntos XXX te permiten quitar todos las etiquetas negativas de una tirada o repetir una tirada.
+Sí tus compañeros te ayudan, pueden aplicarse como si fueran etiquetas positivas si tiene sentido que te ayuden.
 
 No hay combates como tal, no puedes enfrentarte a un vampiro y ganarle a tortazos. Tendrás que pillarle durmiendo en su ataúd o tenderle una trampa para acercarte y clavarle una estaca.
 
-Los puntos XXX te permiten quitar todos los negativos de una tirada antes de hacerla o repetirla después de haberla hecho. Puedes gastar tantos puntos en una tirada como quieras. O sea, que puedes quitar negativos y luego repetir la tirada sin negativos 2 veces, gastando en este caso 3 puntos.
+Las estrellas (que pueden llevar usando los tóquenes) te permiten quitar todos los negativos de una tirada antes de hacerla o repetirla después de haberla hecho. Puedes gastar tantas estrellas en una tirada como quieras. O sea, que puedes quitar negativos y luego repetir la tirada sin negativos 2 veces, gastando en este caso 3 estrellas.
 
-Empiezas cada sesión con 5 puntos XXX y solo los recuperas en partida, si te muerde un vampiro.
+Empiezas cada sesión con 5 estrellas y solo las recuperas en partida, si te muerde un vampiro.
 
 La muerte no existe en un juego acogedor, solo el vampirismo. No puedes morir. Si te caes de lo alto del faro, caerás al agua y aparecerás empapado y cansado en una playa cercana. Si te golpean con un palo, te despertarás un rato después con un dolor de cabeza terrible. Seguramente adquirirás algún tipo de etiqueta temporal negativa.
 
 Solo pierdes a tu personaje, si es convertido en vampiro y eso solo pasa cuando te muerde un mismo vampiro tres veces.
-
-Al final de cada aventura el DJ puede darte una etiqueta permanente que represente lo más importante que has hecho en la aventura. Por ejemplo, buen conductor, seductore infalible, escaladora experta, etc. 
 
 ## Creación de personajes
 
@@ -65,6 +71,8 @@ Luego debes **definir 2 aficiones**, puede ser, por ejemplo, que te guste el sur
 Por último, **define un PJ o un PNJ del que sea muy amigo, otro que no soportes y otro que sea tu interés romántico**. Sí es un PNJ deberás crearle la ficha siguiendo los pasos anteriores.
 
 Todos estos elementos son etiquetas que puedes usar cuando hagas tiradas.
+
+Al final de cada aventura el DJ puede darte una etiqueta permanente que represente lo más importante que has hecho en la aventura. Por ejemplo, seductore infalible, buen conductor, escaladora experta, etc. 
 
 ## Creación de vampiros
 
