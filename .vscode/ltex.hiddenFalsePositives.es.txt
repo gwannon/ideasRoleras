@@ -617,3 +617,6 @@
 {"rule":"MORFOLOGIK_RULE_ES","sentence":"^\\QLady Sybil Ramkin:\\E$"}
 {"rule":"AGREEMENT_POSTPONED_ADJ","sentence":"^\\QEl problema es que el encargado del almacén no entrega formularios en papel nuevos sin el formulario adecuado totalmente rellenado.\\E$"}
 {"rule":"UPPERCASE_SENTENCE_START","sentence":"^\\Qdejémoslo que vuelvo a entrar en bucle y no acabo.\\E$"}
+{"rule":"ARROWS","sentence":"^\\Q<= 0 Fallo + etiqueta - permanente\n1-2 Fallo + etiqueta - temporal\n3 Fallo\n4 Éxito + etiqueta - temporal\n5-6 Éxito\n>= 7 Éxito + etiqueta + temporal\\E$"}
+{"rule":"FORM","sentence":"^\\QOlvídate de modernas armas antivampiros, en la isla no hay armas, así que deberán buscarse la forma de fabricarlas ellos mismos, con los típicos aperos de labranza o de jardín.\\E$"}
+{"rule":"FORM","sentence":"^\\QQuitando el ferry y barcos de pesca privados, no hay más formas de salir de la isla, pero hay un helipuerto para que puedan aterrizar helicópteros de emergencia.\\E$"}
