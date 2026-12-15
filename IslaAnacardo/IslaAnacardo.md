@@ -12,7 +12,7 @@ Su principal producción son las coles, con lo que cuenta con extensos campos de
 
 XXX
 
-En la isla hay varias tiendas, desde la tienda tradicional «De todo un poco» hasta el supermercado de cadena «MegaVenta». En principio se pueden conseguir en ellas, dentro de un horario de apertura normal, lo que necesites.
+En la isla hay varias tiendas, desde la tienda tradicional «De todo un poco» hasta el supermercado de cadena «MegaVenta». En principio se pueden conseguir en ellas, dentro de un horario de apertura normal y respetando los festivos, lo que necesites.
 
 ## Vampiros
 
@@ -39,32 +39,33 @@ Al enfrentarnos a situación con posibilidades de fallar, debes hacer una tirada
 |Tirada|Resultado|
 |---|---|
 |0 o menos|Fallas y obtienes una etiqueta negativa permanente|
-|1-3|Fallas y obtienes una etiqueta negativa temporal|
+|1-2|Fallas y obtienes una etiqueta negativa temporal|
+|3|Fallas|
 |4|Tienes éxito, pero obtienes una etiqueta negativa temporal|
 |5-6|Tienes éxito|
 |7 o más|Tienes éxito y consigues una etiqueta positiva temporal|
 
-Puedes conseguir bonos de diferentes etiquetas que tenga tu personaje (como su profesión o sus aficiones) que tengan cierto sentido que le otorgarán +1 a la tirada y el DJ puede aplicar también etiquetas extras que le otorguen más positivos y etiquetas que den bonos negativos de -1 como por ejemplo, cansado o atado.
+Puedes conseguir bonos de aplicando las diferentes etiquetas que tenga tu personaje, como su profesión o sus aficiones. Deben tener sentido en la situación en la que este, otorgándole cada etiqueta +1 a la tirada. El DJ puede aplicar también etiquetas extras que le otorguen más positivos y etiquetas que den bonos negativos de -1 como por ejemplo, cansado o atado.
 
-El DJ puede darte etiquetas positivas temporales a través de tus acciones. Por ejemplo, si vas al «MegaVenta», compras ajos y te llenas los bolsillos con ellos. Qué igual también es negativo, si intentas acercarte a tu interés romántico.  
+Además de como resultado de una tirada, el DJ puede darte etiquetas positivas temporales a través de tus acciones. Por ejemplo, si vas al «MegaVenta», compras ajos y te llenas los bolsillos con ellos. Qué igual también es negativo, si intentas acercarte a tu interés romántico.  
 
 Las etiquetas permanentes duran hasta final de la aventura y las temporales solo hasta final de sesión de juego. Por ejemplo, un esguince es una etiqueta negativa temporal y una pierna escayolada es una permanente.
 
-Sí tus compañeros te ayudan, pueden aplicarse como si fueran etiquetas positivas si tiene sentido que te ayuden.
+Sí tus compañeros te ayudan, pueden aplicarse como si fueran etiquetas positivas si tiene sentido que te ayuden mirando sus etiquetas.
 
 No hay combates como tal, no puedes enfrentarte a un vampiro y ganarle a tortazos. Tendrás que pillarle durmiendo en su ataúd o tenderle una trampa para acercarte y clavarle una estaca.
 
-Las estrellas (que pueden llevar usando los tóquenes) te permiten quitar todos los negativos de una tirada antes de hacerla o repetirla después de haberla hecho. Puedes gastar tantas estrellas en una tirada como quieras. O sea, que puedes quitar negativos y luego repetir la tirada sin negativos 2 veces, gastando en este caso 3 estrellas.
+Las estrellas (que pueden contabilizar usando los tóquenes) te permiten quitar todos los negativos de una tirada antes de hacerla o repetirla después de haberla hecho. Puedes gastar tantas estrellas en una tirada como quieras. O sea, que puedes quitar negativos y luego repetir la tirada sin negativos 2 veces, gastando en este caso 3 estrellas.
 
 Empiezas cada sesión con 5 estrellas y solo las recuperas en partida, si te muerde un vampiro.
 
-La muerte no existe en un juego acogedor, solo el vampirismo. No puedes morir. Si te caes de lo alto del faro, caerás al agua y aparecerás empapado y cansado en una playa cercana. Si te golpean con un palo, te despertarás un rato después con un dolor de cabeza terrible. Seguramente adquirirás algún tipo de etiqueta temporal negativa.
+La muerte no existe en un juego acogedor, solo el vampirismo cuqui. Si te caes de lo alto del faro, caerás al agua y aparecerás empapado y cansado en una playa cercana. Si te golpean con un palo, te despertarás un rato después con un dolor de cabeza terrible. Seguramente adquirirás algún tipo de etiqueta temporal negativa.
 
 Solo pierdes a tu personaje, si es convertido en vampiro y eso solo pasa cuando te muerde un mismo vampiro tres veces.
 
 ## Creación de personajes
 
-Para empezar define **tu nombre y tu profesión** y así serás llamado por el resto de habitantes de la isla. Por ejemplo, Marta la farera, Daniel el panadero o Luka le granjere. Si te has dado cuenta, así aprovechas a **definir tus pronombres**.
+Para empezar define **tu nombre y tu profesión** y así serás llamado por el resto de habitantes de la isla. Por ejemplo, Marta la farera, Daniel el panadero o Luka le granjere. Si no te has dado cuenta, así aprovechas a **definir tus pronombres**.
 
 Luego debes **definir 2 aficiones**, puede ser, por ejemplo, que te guste el surf o seas radioaficionado.
 
@@ -78,7 +79,7 @@ Al final de cada aventura el DJ puede darte una etiqueta permanente que represen
 
 Para crear a un vampiro debes seguir los siguientes pasos. Dale un nombre y su profesión será siempre el|la|le vampire. Solo tiene una afición, un solo un interés romántico y un PNJ sicario (rollo Renfield de Drácula). Por último define una debilidad personal.  
 
-Tras definir al vampiro, debes definir cuál es su guarida. Quizás viva en el faro de la isla o en la antigua mansión Pistachè. Normalmente, serán sitios alejados y algo abandonados, pero vamos que si tiene un camión de comida y vende perritos de morcilla en la Plaza Mayor es también es perfecto.
+Tras definir al vampiro, debes definir cuál es su guarida. Quizás viva en el faro de la isla o en la antigua mansión Pistachè. La guarida será otra etiqueta que podrás usar contra o a favor los jugadores si están en ella. Normalmente, serán sitios alejados y algo abandonados, pero, vamos, que si tiene un camión de comida y vende perritos de morcilla en la Plaza Mayor es también es perfecto.
 
 Todos estos elementos son etiquetas que puedes usar cuando hagas tiradas. La etiqueta vampiro define todos sus poderes y debilidades de vampiro como volar, hipnotismo, convertirse en murciélago, sed de sangre, luz solar, etc.
 
