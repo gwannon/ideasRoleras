@@ -24,6 +24,8 @@ Los vampiros siempre tienen **una debilidad personal de la que puedes aprovechar
 
 Parte de las aventuras consistirá en descubrir esa debilidad personal, para poder usarla en su contra.
 
+Todo vampiro tiene una guarida. Quizás viva en el faro de la isla o en la antigua mansión Pistachè. Normalmente, serán sitios alejados y algo abandonados, pero, vamos, que si tiene un camión de comida y vende perritos de morcilla en la Plaza Mayor es también es perfecto.
+
 XXX [Por qué hay vampiros en la isla]
 
 ## Cazavampiros
@@ -77,11 +79,11 @@ Al final de cada aventura el DJ puede darte una etiqueta permanente que represen
 
 ## Creación de vampiros
 
-Para crear a un vampiro debes seguir los siguientes pasos. Dale **un nombre y su profesión será siempre el|la|le vampire**. Solo tiene **una afición, un solo un interés romántico y un PNJ Renfield** que le asista. Por último define una **debilidad personal**.  
+Para crear a un vampiro debes seguir los siguientes pasos. Dale **un nombre y su profesión será siempre el|la|le vampire**. Solo tiene **una afición, un solo un interés romántico y un PNJ Renfield** que le asista. Por último define una **debilidad personal**. Tras definir al vampiro, debes **definir cuál es su guarida**. 
 
-Tras definir al vampiro, debes **definir cuál es su guarida**. Quizás viva en el faro de la isla o en la antigua mansión Pistachè. La guarida será otra etiqueta que podrás usar contra o a favor los jugadores si están en ella. Normalmente, serán sitios alejados y algo abandonados, pero, vamos, que si tiene un camión de comida y vende perritos de morcilla en la Plaza Mayor es también es perfecto.
+Todos estos elementos son etiquetas que puedes usar cuando tus jugadores hagan tiradas contra el vampiro. La etiqueta vampiro define todos sus poderes y debilidades de vampiro como volar, hipnotismo, convertirse en murciélago, sed de sangre, luz solar, etc.
 
-Todos estos elementos son etiquetas negativas que puedes usar cuando tus jugadores hagan tiradas. La etiqueta vampiro define todos sus poderes y debilidades de vampiro como volar, hipnotismo, convertirse en murciélago, sed de sangre, luz solar, etc.
+La guarida será otra etiqueta que podrás usar contra o a favor los jugadores, si están en ella. 
 
 ---
 
