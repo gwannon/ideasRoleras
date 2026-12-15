@@ -1,6 +1,6 @@
 # Anocheciendo en Isla Anacardo
 
-Anocheciendo en Isla Anacardo es un juego de rol _cozy_ o acogedor en el que jugarás personas normales que deben convertirse en con cazavampiros en una isla con las _vibras_ de Stardew Valley o Animal Crossing.
+Anocheciendo en Isla Anacardo es un juego de rol _cozy_ o acogedor en el que jugarás con personas normales que deben convertirse en cazavampiros en una isla con las _vibras_ de Stardew Valley o Animal Crossing.
 
 Para jugar a este juego solo necesitas papel, lápiz, 1 dado de 8 caras y algo que sirva como toquen.
 
@@ -8,7 +8,7 @@ Para jugar a este juego solo necesitas papel, lápiz, 1 dado de 8 caras y algo q
 
 Isla Anacardo se llama así porque su descubridor, Emmanuel Pistachè, dijo que tenía forma de anacardo. Casi toda la costa son playas de arena. Hay varios riachuelos que bajan desde monte Pistachè que se encuentra en el centro de la isla. Monte Pistachè es el punto más alto de la isla y tiene nieve todo el año con lo que es perfecto para practicar deportes de invierno.
 
-Su principal producción es el maíz para hacer palomitas, con lo que cuenta con extensos maizales. Es por ello que el plato tçipico de la isla son las palomitas de maíz. 
+Su principal producción es el maíz para hacer palomitas, con lo que cuenta con extensos maizales. Es por ello que el plato típico de la isla son las palomitas de maíz. 
 
 XXX
 
