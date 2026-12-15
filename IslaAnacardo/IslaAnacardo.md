@@ -6,9 +6,9 @@ Para jugar a este juego solo necesitas papel, lápiz, 1 dado de 8 caras y algo q
 
 ## Vida en Isla Anacardo
 
-Isla Anacardo se llama así porque su descubridor, Emmanuel Pistachè, dijo que tenía forma de anacardo.
+Isla Anacardo se llama así porque su descubridor, Emmanuel Pistachè, dijo que tenía forma de anacardo. Casi toda la costa son playas de arena. Hay varios riachuelos que bajan desde monte Pistachè que se encuentra en el centro de la isla. Monte Pistachè es el punto más alto de la isla y tiene nieve todo el año con lo que es perfecto para practicar deportes de invierno.
 
-Su principal producción son las coles, con lo que cuenta con extensos campos de coles.
+Su principal producción es el maíz para hacer palomitas, con lo que cuenta con extensos maizales. Es por ello que el plato tçipico de la isla son las palomitas de maíz. 
 
 XXX
 
@@ -16,7 +16,7 @@ En la isla hay varias tiendas, desde la tienda tradicional «De todo un poco» h
 
 ## Vampiros
 
-XXX
+Los vampiros de este juego, como no podía ser de otra manera, son cuquis. XXX
 
 Los vampiros siempre tienen **una debilidad personal de la que puedes aprovecharte**. Tal vez sean adictos a la moda o las redes sociales o les encante hacer entradas espectaculares y si no pueden hacerlas no aparecen.
 
