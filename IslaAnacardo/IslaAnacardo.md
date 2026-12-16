@@ -32,7 +32,7 @@ Si te preguntas que se les ha perdido a los vampiros en la isla, la respuesta es
 
 Tus PJ no empiezan siendo cazavampiros. Algo hará que descubran a los vampiros y tengan que combatirlos. 
 
-Olvídate de modernas armas antivampiros, en la isla no hay armas, así que deberán buscarse la forma de fabricarlas ellos mismos, con los típicos aperos de labranza o de jardín.
+Olvídate de modernas armas anti-vampiros, en la isla no hay armas, así que deberán buscarse la forma de fabricarlas ellos mismos, con los típicos aperos de labranza o de jardín.
 
 ## Reglas
 
@@ -106,3 +106,4 @@ La guarida será otra etiqueta que podrás usar contra o a favor los jugadores, 
 ## Imágenes usadas
 
 * [Castillo](https://www.magnific.com/es/vector-gratis/castillo-cuentos-hadas-colina-sobre-mar-noche-tormentosa_152129994.htm) de [upklyak](https://www.magnific.com/es/autor/upklyak)
++ [Calle](https://www.magnific.com/free-vector/night-medieval-germany-town-street-cartoon-vector-old-european-ancient-bavaria-cityscape-landscape-background-with-road-car-german-fantasy-history-village-with-vintage-stone-mansion-center_68031703.htm) de [upklyak](https://www.magnific.com/es/autor/upklyak)
