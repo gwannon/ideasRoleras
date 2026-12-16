@@ -97,6 +97,12 @@ La guarida será otra etiqueta que podrás usar contra o a favor los jugadores, 
 
 ---
 
+### Semillas de aventuras
+
+* El nuevo alcalde es un poco raro, pero sus proyectos son interesantes. El día de la morcilla poco hecha es una curiosa iniciativa y su programa para incentivar las donaciones de sangre está muy bien, pero hay cosas raras.
+
+---
+
 ## Imágenes usadas
 
 * [Castillo](https://www.magnific.com/es/vector-gratis/castillo-cuentos-hadas-colina-sobre-mar-noche-tormentosa_152129994.htm) de [upklyak](https://www.magnific.com/es/autor/upklyak)
