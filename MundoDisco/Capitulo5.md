@@ -38,7 +38,7 @@ En principio, tus jugadoras son luchadoras por la libertad y los derechos humano
 
 > También puede pasar que tu mesa sea una panda de nazis, en vez de luchadores por la libertad y los derechos. En ese caso mejor coges tus bártulos y te largas. La _campaña_ no se va a enfadar porque dejes a una panda de nazis con su historia a medias. Es egocéntrica, pero es compresiva y tiene sus ideas y sus creencias muy claras.
 
-* Si en algún momento tu jugadora está a punto de ser atrapada, puedes hacerle lo que yo llamo un Spiderman 2. El Spiderman 2 consiste en que la gente sabe que tu jugadora se la ha estado jugando por ella y su bienestar y deciden actuar para salvarla. Empiezan a abuchear a los guardias, a tirar basuras y piedras y, de repente, une niñe sale de entre la gente y hace algo supertierno, como interponerse para proteger a tu jugadora o darle una patadita a un agresor. Esto desemboca en que la gente se lanza en tropel, salvan a tu jugadora de los guardias y se lo llevan a hombros y la esconden.  
+* Si en algún momento tu jugadora está a punto de ser atrapada, puedes hacerle lo que yo llamo un Spiderman 2. El Spiderman 2 consiste en que la gente sabe que tu jugadora se la ha estado jugando por ellas y su bienestar y deciden actuar para salvarla. Empiezan a abuchear a los guardias, a tirar basuras y piedras y, de repente, une niñe sale de entre la gente y hace algo supertierno, como interponerse para proteger a tu jugadora o darle una patadita a un agresor. Esto desemboca en que la gente se lanza en tropel, salvan a tu jugadora de los guardias y se la llevan a hombros y la esconden.  
 
 \sp
 

@@ -505,8 +505,7 @@ XXX
 Las consecuencias de usar la placa y que te salga mal pueden ser muy variadas.
 
 * XXX
-* XXX
-* Que pierda la placa de alguna manera y no pueda volver a usarla hasta que Wilbuck le de otra.
+* Que pierda la placa de alguna manera y no pueda volver a usarla hasta que Wilbuck le dé otra.
 
 
 
@@ -532,10 +531,9 @@ Wilbuck les da algunos consejos para las encuestas, cosas que ha aprendido con l
 
 Además de nombre, profesión, fecha de nacimiento (Wilbuck sabe por experiencia que es mejor que preguntar la edad porque mucha gente no sabe que ambos datos tienen una relación matemática) y otros datos demográficos normales, les tocará hacer algunas de estas preguntas.
 
+
+
 * **¿Perros o gatos?** Las personas gato y las personas perro son muy diferentes.
-
-
-
 * **¿Ketchup o mostaza?** El Patricio no cree en la mayonesa como salsa para los perritos calientes ni para las patatas fritas.
 * **¿Es usted terraesferista?** ¿Cree que el mundo es una esfera que vaga sola por el espacio sideral?
 * **¿A qué diosas no rezas?** Es más rápido así.
@@ -1246,7 +1244,7 @@ En principio, tus jugadoras son luchadoras por la libertad y los derechos humano
 
 > También puede pasar que tu mesa sea una panda de nazis, en vez de luchadores por la libertad y los derechos. En ese caso mejor coges tus bártulos y te largas. La _campaña_ no se va a enfadar porque dejes a una panda de nazis con su historia a medias. Es egocéntrica, pero es compresiva y tiene sus ideas y sus creencias muy claras.
 
-* Si en algún momento tu jugadora está a punto de ser atrapada, puedes hacerle lo que yo llamo un Spiderman 2. El Spiderman 2 consiste en que la gente sabe que tu jugadora se la ha estado jugando por ella y su bienestar y deciden actuar para salvarla. Empiezan a abuchear a los guardias, a tirar basuras y piedras y, de repente, une niñe sale de entre la gente y hace algo supertierno, como interponerse para proteger a tu jugadora o darle una patadita a un agresor. Esto desemboca en que la gente se lanza en tropel, salvan a tu jugadora de los guardias y se lo llevan a hombros y la esconden.  
+* Si en algún momento tu jugadora está a punto de ser atrapada, puedes hacerle lo que yo llamo un Spiderman 2. El Spiderman 2 consiste en que la gente sabe que tu jugadora se la ha estado jugando por ellas y su bienestar y deciden actuar para salvarla. Empiezan a abuchear a los guardias, a tirar basuras y piedras y, de repente, une niñe sale de entre la gente y hace algo supertierno, como interponerse para proteger a tu jugadora o darle una patadita a un agresor. Esto desemboca en que la gente se lanza en tropel, salvan a tu jugadora de los guardias y se la llevan a hombros y la esconden.  
 
 
 
@@ -1611,6 +1609,10 @@ Si hay algún error o se me ha colado alguna imagen hecha con IA generativa, hac
 Pues, esto es muy sencillo. Después de leerte toda la campaña y ver de qué trata ¿crees que he usado en algún sitio IA Generativa?
 
 [![Sello de Pergeñado con Inteligencia humana por Ángel G. Ropero](./images/pergenado.png 'Sello de Pergeñado con Inteligencia humana por Ángel G. Ropero')](https://bsky.app/profile/angelgropero.bsky.social 'Sello de Pergeñado con Inteligencia humana por Ángel G. Ropero')
+
+
+
+
 
 
 

@@ -97,8 +97,7 @@ XXX [* ESPERAR A LAS REGLAS TRADUCIDAS *]
 Las consecuencias de usar la placa y que te salga mal pueden ser muy variadas.
 
 * XXX
-* XXX
-* Que pierda la placa de alguna manera y no pueda volver a usarla hasta que Wilbuck le de otra.
+* Que pierda la placa de alguna manera y no pueda volver a usarla hasta que Wilbuck le dé otra.
 
 \sinc
 
@@ -124,10 +123,9 @@ Wilbuck les da algunos consejos para las encuestas, cosas que ha aprendido con l
 
 Además de nombre, profesión, fecha de nacimiento (Wilbuck sabe por experiencia que es mejor que preguntar la edad porque mucha gente no sabe que ambos datos tienen una relación matemática) y otros datos demográficos normales, les tocará hacer algunas de estas preguntas.
 
-* **¿Perros o gatos?** Las personas gato y las personas perro son muy diferentes.
-
 \sp
 
+* **¿Perros o gatos?** Las personas gato y las personas perro son muy diferentes.
 * **¿Ketchup o mostaza?** El Patricio no cree en la mayonesa como salsa para los perritos calientes ni para las patatas fritas.
 * **¿Es usted terraesferista?** ¿Cree que el mundo es una esfera que vaga sola por el espacio sideral?
 * **¿A qué diosas no rezas?** Es más rápido así.
