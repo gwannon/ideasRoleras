@@ -4,7 +4,7 @@ Anocheciendo en Isla Anacardo es un juego de rol _cozy_ o acogedor en el que jug
 
 Para jugar a este juego solo necesitas papel, lápiz, un dado de 8 y algo tokens.
 
-> Escrito por [Gwannon](https://gwannon.com/) para la jam [3 Tristes Autores](https://itch.io/jam/tres-tristes-autores-fase-1), bajo la licencia [Creative Commons BY-SA](https://creativecommons.org/licenses/by-sa/3.0/es/deed.es).
+> Escrito por [Gwannon](https://gwannon.com/) para la JAM [3 Tristes Autores](https://itch.io/jam/tres-tristes-autores-fase-1), bajo la licencia [Creative Commons BY-SA](https://creativecommons.org/licenses/by-sa/3.0/es/deed.es).
 
 ## Vida en Isla Anacardo
 
@@ -91,6 +91,6 @@ La guarida será otra etiqueta que podrás usar contra o a favor los jugadores, 
 * Pequeña aventura introductoria.
 * Dándole el sabor de juegos Stardew Valley o Animal Crossing
     * Localizaciones de Isla Anacardo. Sería interesante que cada localización tuviera una regla especial que te dé alguna ventaja.
-    * PNJ interesantes de la ciudad y sus relaciones. Como en el punto anterior cada PNJ podría tener alguna regla especial que te de alguna ventaja. 
-    * Reglas de «crafteo» para crear refugios anti-vampiros y armas y trampas para caza vampiros.
+    * PNJ interesantes de la ciudad y sus relaciones. Como en el punto anterior cada PNJ podría tener alguna regla especial que te dé alguna ventaja. 
+    * Reglas de «crafteo» para crear refugios anti-vampiros y armas y trampas para cazar vampiros.
 * Ejemplos de vampiros con semillas de aventuras

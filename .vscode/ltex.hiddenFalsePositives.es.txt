@@ -620,3 +620,14 @@
 {"rule":"ARROWS","sentence":"^\\Q<= 0 Fallo + etiqueta - permanente\n1-2 Fallo + etiqueta - temporal\n3 Fallo\n4 Éxito + etiqueta - temporal\n5-6 Éxito\n>= 7 Éxito + etiqueta + temporal\\E$"}
 {"rule":"FORM","sentence":"^\\QOlvídate de modernas armas antivampiros, en la isla no hay armas, así que deberán buscarse la forma de fabricarlas ellos mismos, con los típicos aperos de labranza o de jardín.\\E$"}
 {"rule":"FORM","sentence":"^\\QQuitando el ferry y barcos de pesca privados, no hay más formas de salir de la isla, pero hay un helipuerto para que puedan aterrizar helicópteros de emergencia.\\E$"}
+{"rule":"MORFOLOGIK_RULE_ES","sentence":"^\\QMonte Amande es el punto más alto de la isla y siempre está nevado con lo que es perfecto para practicar deportes de nieve.\\E$"}
+{"rule":"MORFOLOGIK_RULE_ES","sentence":"^\\QCasi toda la costa son playas de arena y hay varios riachuelos que bajan desde monte Amande que se encuentra en el centro de la isla.\\E$"}
+{"rule":"MORFOLOGIK_RULE_ES","sentence":"^\\QAnocheciendo en Isla Anacardo es un juego de rol cozy o acogedor en el que jugarás con personas normales que deben luchar contra vampiros en una isla con las vibras de Stardew Valley o Animal Crossing.\\E$"}
+{"rule":"PREP_VERB","sentence":"^\\QAnocheciendo en Isla Anacardo es un juego de rol cozy o acogedor en el que jugarás con personas normales que deben luchar contra vampiros en una isla con las vibras de Stardew Valley o Animal Crossing.\\E$"}
+{"rule":"MORFOLOGIK_RULE_ES","sentence":"^\\QPor ejemplo, seductore infalible, buen conductor, escaladora experta, etc.\\E$"}
+{"rule":"MORFOLOGIK_RULE_ES","sentence":"^\\QDándole el sabor de juegos Stardew Valley o Animal Crossing\nLocalizaciones de Isla Anacardo.\\E$"}
+{"rule":"MORFOLOGIK_RULE_ES","sentence":"^\\QQuizás viva en el viejo faro o en la antigua mansión Noisette.\\E$"}
+{"rule":"MORFOLOGIK_RULE_ES","sentence":"^\\QReglas de «crafteo» para crear refugios anti-vampiros y armas y trampas para cazar vampiros.\\E$"}
+{"rule":"MORFOLOGIK_RULE_ES","sentence":"^\\QPor ejemplo, Ana la farera, Luis el panadero o Luka le granjere.\\E$"}
+{"rule":"MORFOLOGIK_RULE_ES","sentence":"^\\QSolo tiene una afición, un solo interés romántico y un PNJ Renfield que le asista.\\E$"}
+{"rule":"MORFOLOGIK_RULE_ES","sentence":"^\\QOlvídate de modernas armas antivampiros, en la isla no hay armas, así que deberán buscarse la forma de fabricarlas ellos mismos, con los típicos aperos de labranza o de jardín.\\E$"}
