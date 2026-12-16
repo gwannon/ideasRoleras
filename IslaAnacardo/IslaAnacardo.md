@@ -106,4 +106,4 @@ La guarida será otra etiqueta que podrás usar contra o a favor los jugadores, 
 ## Imágenes usadas
 
 * [Castillo](https://www.magnific.com/es/vector-gratis/castillo-cuentos-hadas-colina-sobre-mar-noche-tormentosa_152129994.htm) de [upklyak](https://www.magnific.com/es/autor/upklyak)
-+ [Calle](https://www.magnific.com/free-vector/night-medieval-germany-town-street-cartoon-vector-old-european-ancient-bavaria-cityscape-landscape-background-with-road-car-german-fantasy-history-village-with-vintage-stone-mansion-center_68031703.htm) de [upklyak](https://www.magnific.com/es/autor/upklyak)
++ [Pueblo](https://www.magnific.com/free-vector/landscape-with-sea-city-island-wooden-bridge_27472627.htm) de [upklyak](https://www.magnific.com/es/autor/upklyak)
