@@ -85,16 +85,12 @@ La guarida será otra etiqueta que podrás usar contra o a favor los jugadores, 
 
 ---
 
-## Ideas para les siguientes creadores :)
+## Ideas de mejoras
 
 * Apartado sobre cómo crear aventuras con tablas y semillas de aventuras
-* Pequeña aventura introductoria
-* Localizaciones de Isla Anacardo
-* Ejemplos de PNJ
-* Ejemplos de vampiros
-
---- 
-
-## Imágenes que se pueden usar
-
-* 
+* Pequeña aventura introductoria.
+* Dándole el sabor de juegos Stardew Valley o Animal Crossing
+    * Localizaciones de Isla Anacardo. Sería interesante que cada localización tuviera una regla especial que te dé alguna ventaja.
+    * PNJ interesantes de la ciudad y sus relaciones. Como en el punto anterior cada PNJ podría tener alguna regla especial que te de alguna ventaja. 
+    * Reglas de «crafteo» para crear refugios anti-vampiros y armas y trampas para caza vampiros.
+* Ejemplos de vampiros con semillas de aventuras
