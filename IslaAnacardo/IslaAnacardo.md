@@ -94,3 +94,9 @@ La guarida será otra etiqueta que podrás usar contra o a favor los jugadores, 
     * PNJ interesantes de la ciudad y sus relaciones. Como en el punto anterior cada PNJ podría tener alguna regla especial que te dé alguna ventaja. 
     * Reglas de «crafteo» para crear refugios anti-vampiros y armas y trampas para cazar vampiros.
 * Ejemplos de vampiros con semillas de aventuras
+
+---
+
+## Imágenes usadas
+
+* [Castillo](https://www.magnific.com/es/vector-gratis/castillo-cuentos-hadas-colina-sobre-mar-noche-tormentosa_152129994.htm) de [upklyak](https://www.magnific.com/es/autor/upklyak)
