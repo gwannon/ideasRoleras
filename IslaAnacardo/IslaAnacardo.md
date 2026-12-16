@@ -8,7 +8,7 @@ Para jugar a este juego solo necesitas papel, lápiz, un dado de 8 y algo tokens
 
 ## Vida en Isla Anacardo
 
-Isla Anacardo se llama así porque su descubridor, Emmanuel Pistachè, que dijo que tenía forma de anacardo. Casi toda la costa son playas de arena y hay varios riachuelos que bajan desde monte Pistachè que se encuentra en el centro de la isla. Monte Pistachè es el punto más alto de la isla y siempre está nevado con lo que es perfecto para practicar deportes de nieve.
+Isla Anacardo se llama así porque su descubridor, Emmanuel Pistachè, que dijo que tenía forma de anacardo. Casi toda la costa son playas de arena y hay varios riachuelos que bajan desde monte Amande que se encuentra en el centro de la isla. Monte Amande es el punto más alto de la isla y siempre está nevado con lo que es perfecto para practicar deportes de nieve.
 
 Su principal producción es el maíz para hacer palomitas, con lo que cuenta con extensos maizales. Así que el plato típico de la isla son las palomitas de maíz. Y lo que no son campos de cultivos son bosques y praderas.
 
@@ -24,7 +24,7 @@ Los vampiros de la isla, como no podía ser de otra manera, son cuquis y no dan 
 
 Los vampiros siempre tienen **una debilidad personal de la que puedes aprovecharte**. Tal vez sea adicto a la moda o las RRSS o le encante vestir muy llamativo o sea alérgico a los gatos. Parte de las aventuras consistirán en descubrir esa debilidad personal, para poder usarla en su contra.
 
-Todo vampiro tiene una guarida. Quizás viva en el viejo faro o en la antigua mansión Pistachè. Normalmente, serán sitios alejados y abandonados, pero también puede ser un foodtruck aparcada en la Plaza Mayor donde vende perritos de morcilla.
+Todo vampiro tiene una guarida. Quizás viva en el viejo faro o en la antigua mansión Noisette. Normalmente, serán sitios alejados y abandonados, pero también puede ser un foodtruck aparcada en la Plaza Mayor donde vende perritos de morcilla.
 
 Si te preguntas que se les ha perdido a los vampiros en la isla, la respuesta es muy sencilla. Los vampiros que vienen a la isla son vampiros muy edulcorados para los que el resto del mundo es muy peligroso, con cazavampiros tratando siempre de matarlos. Así que en cuanto oyen hablar de Isla Anacardo ven que es un lugar perfecto para ellos y en nada están haciendo las maletas y mudándose. Además, tienen un chat donde se cuentan las maravillas de la isla, lo que crea efecto de llamada.
 
@@ -92,3 +92,9 @@ La guarida será otra etiqueta que podrás usar contra o a favor los jugadores, 
 * Localizaciones de Isla Anacardo
 * Ejemplos de PNJ
 * Ejemplos de vampiros
+
+--- 
+
+## Imágenes que se pueden usar
+
+* 
