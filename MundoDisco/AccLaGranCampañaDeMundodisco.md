@@ -1265,9 +1265,11 @@ En principio, tus jugadoras son luchadoras por la libertad y los derechos humano
 
 **La gente te quiere:** Si en algún momento tu jugadora está a punto de ser atrapada, puedes hacerle lo que yo llamo un Spiderman 2. El Spiderman 2 consiste en que la gente sabe que tu jugadora se la ha estado jugando por ellas y su bienestar y deciden actuar para salvarla. Empiezan a abuchear a los guardias, a tirar basuras y piedras y, de repente, une niñe sale de entre la gente y hace algo supertierno, como interponerse para proteger a tu jugadora o darle una patadita a un agresor. Esto desemboca en que la gente se lanza en tropel, salvan a tu jugadora de los guardias y se la llevan a hombros y la esconden.  
 
-**XXX:** XXX
+**Cara de mala, vista al frente y explosiones por detrás:** Este esquema copiado hasta la saciedad en los pósteres de las películas de acción siempre funciona. 
 
 
+
+Así que cuando terminen algún acto de sabotaje, mientras escapan el lugar donde habían hecho el sabotaje empezará a explotar, mientras tus jugadoras miran a cámara con pintas de malotas. Y tú dirás «Igual no usan explosivos o productos inflamables», pero sabes que no se les va a ocurrir ninguna una otra forma de hacer sus sabotajes. Solo saben de fuego y destrucción.
 
 **Quedarse atrás:** Dejarse atrapar o quedarse atrás para dar más tiempo a tus compañeras ya es un gran momento estelar, pero puedes redondearlo con una escena en que a pesar de las torturas, no delata a sus jugadoras. Asegúrate de que tu jugadora es de fiar y no va a vender a sus compañeras con solo mostrarle un corta-uñas oxidado.
 
@@ -1279,9 +1281,11 @@ Como agentes clandestinos que van a ser durante este capítulo, los cameos no pu
 
 **Lord Downey:** Lord Downey es la cabeza del Gremio de asesinos. El Patricio Wilbuck lleva solo unas semanas en el cargo y ya lo está volviendo loco. Wilbuck es el único que se ha leído a fondo los estatus del Gremio y les tiene haciendo informes de todas sus actividades «asesinísticas». Los estatutos definían que el gremio debía pasar un informe semanal detallado de sus actividades. A Vetinari le valía con una lista de asesinados y de futuras víctimas, con eso ya hacia sus cosas de Patricio, como ampliar el cementerio, comprar más madera para incineraciones y saber que no era una futura víctima de asesinato. Pero para Wilbuck detallado es un poco complicado, en definitiva, que matan menos y rellenan más formularios. A Lord Downey no le importará ayudar a tus jugadoras y salir de entre las sombras como buen asesino, para darles información importante que les ayude en sus sabotajes y les quite al Patricio Wilbuck del medio (al que no se puede matar por una astuta artimaña legal del Vetinari).
 
-**Y-Voy-A-La-Ruina Escurridizo:** Puede que ya lo hayas sacado, pero Escurridizo es una parte muy importante de los bajos fondos de la ciudad y seguro que entre su primera aparición y este nuevo cameo haya cambiado de negocio. Quizás venda informes esta-listicos de estraperlo o te ofrezca datos de personajes de la ciudad sacados de la red de oscuridad, que es como llama a callejones oscuros hace sus chanchullos. Sea como sea, busca hacer dinero y si tus jugadoras tienen dinero o algo que se pueda convertir en dinero estará encantado de hablar con ellas y de quitarles ese dinero.
+**Y-Voy-A-La-Ruina Escurridizo:** Puede que ya lo hayas sacado, pero Escurridizo es una parte muy importante de los bajos fondos de la ciudad y seguro que entre su primera aparición y este nuevo cameo haya cambiado de negocio. Quizás venda informes esta-listicos de estraperlo o te ofrezca datos de personajes de la ciudad sacados de la red de oscuridad, que es como llama a callejones oscuros hace sus chanchullos.
 
 
+
+Sea como sea, busca hacer dinero y si tus jugadoras tienen dinero o algo que se pueda convertir en dinero estará encantado de hablar con ellas y de quitarles ese dinero.
 
 **Cohen el bárbaro:** A ver, es un bárbaro saqueador que ha saqueado ruinas por todo el disco, y claro, hay que vender esos objetos robados, así que no es de extrañar que frecuente a peristas y chacineros. También podrían encontrarlo en teterías comprando infusiones relajantes o comida blandita en los colmados con el dinero de los saqueos, pero me da que tus jugadoras no son de esas personas. Y no nos olvidemos de un clásico, si tienen monturas u otro medio de transporte, seguramente aparecerá y se lo robará.
 
