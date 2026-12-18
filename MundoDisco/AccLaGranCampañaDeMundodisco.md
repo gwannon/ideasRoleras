@@ -1346,23 +1346,25 @@ Pero volvieron dando un rodeo. Y vieron al elefante.
 
 Ya has llegado al final, no la jodas y que se pare campaña a las puertas del final. Así que la _campaña_ ha dejado los mejores momentos estelares para el final.
 
-**Genkidama:** Pues eso, excepcionalmente y sin que sirva de precedente, podrás dejar a tus jugadoras que entreguen a una de ellas todos los puntos de suerte que quieran para que esta haga una última y desesperada acción que les dé la victoria o les haga caer en la más miserable derrota. Por cierto, esta opción escógela si no has elegido el final que habría hecho Terry Pratchett, no tiene pinta de que fuera muy fan del anime (aunque nunca se sabe).
+**Genkidama de suerte:** Las reglas específicas de los suplementos tiene mayor jerarquía que las reglas del libro básico, así que la _campaña_ se ha aprovechado de este truco legal para montarse una regla especial llamada Genkidama de suerte. Así que, excepcionalmente y sin que sirva de precedente, podrás dejar a tus jugadoras que entreguen a una de ellas todos los puntos de suerte que quieran para que esta haga una última y desesperada acción que les dé la victoria o les haga caer en la más miserable derrota. Por cierto, esta opción escógela si no has elegido el final que habría hecho Terry Pratchett, no tiene pinta de que fuera muy fan del anime (aunque nunca se sabe).
 
 **XXX:** XXX
 
 **XXX:** XXX
 
-Y por si acaso, la _campaña_ se ha reservado un par de momentos estelares, muy chorras, pero espero que muy divertidos, para que tu mesa hable de ellos durante años. Recuerda que mientras se recuerde la _campaña_ seguirá viva, aunque la hayan acabado y eso lo que busca, la inmortalidad que otorgan las batallitas roleras en el bar tras unas cervezas.
+Y por si acaso, la _campaña_ se ha reservado un par de momentos estelares, muy chorras, pero espero que muy divertidos, para que tu mesa hable de ellos durante años. Recuerda que mientras se recuerde la _campaña_ seguirá viva, aunque la hayan acabado, y eso es lo que busca, la inmortalidad que otorgan las batallitas roleras en el bar tras unas cervezas.
 
 **Shawarmas:** Cuando haya terminado todo, el polvo se asiente, el humo desaparezca y la lluvia se lleve la sangre de vuestros enemigos, aparecerá un pequeño restaurante detrás suyo (y si están en mitad de la nada también) donde hacen shawarmas. Podrán entrar descansar y disfrutar de un delicioso shawarma mientras comentan el final de la ~~aventura~~ campaña. Si no pillas la referencia mala suerte, pero ten en cuenta que a partir de ahora los shawarmas son canon en tus aventuras en Mundodisco.
 
-**XXX:** XXX
+**Las llaves de la ciudad:** El Patricio en agradecimiento les otorgará las llaves de la ciudad en una ceremonia con música, comida y bebida (la comida y la bebida hay que pagarlo, vamos avisando, por si tus jugadoras quieren chuzarse gratis). Parece una gran ayuda, pero es una mierda muy grande. Les darán una caja de madera muy grande con, literalmente, todas las llaves de la ciudad. Ahora si alguien de la ciudad pierde unas llaves, podrá ir a buscarles y pedirles la copia que les dejo. Eso supone, por ejemplo, borrachos llamando a tu casa de noche buscando sus llaves. 
+
+> Si os preguntáis si el gremio de ladrones intentará robar la caja, ya tienen su propia caja de llaves. La mayoría de la gente, como robarles les van a robar igual, se las entrega al gremio para que no les estropeen sus cerraduras al forzarlas.
+
+
 
 Es el capítulo final así que los cameos que puedes meter deben ser espectaculares:
 
 **La MUERTE:** A ver, seamos sinceros, en este capítulo debería poder haber muertes y si hay muertes, tiene que venir la propia MUERTE, la original, la que habla en mayúsculas, no la copia falsa que salió al principio que hablaba en cursiva. Las apariciones de MUERTE deben ser parte momento de asombro total (¡Ohhh, dios mío! Es la gran segadora que viene a por mi alma) con un pequeño detalle totalmente ridículo, como una bolsa de rafia con «Bonjour, Paris» serigrafiado y lleno de baguettes y cruasanes que ha comprado para su club de lectura que se reúne esta tarde en su dominio. Hazme caso, si eres fan de Mundodisco, morir y que te venga a buscar la MUERTE, hace que tu muerte sea la más molona de tu mesa.
-
-
 
 **Dosflores:** El primer turista de Mundodisco no puede faltar. Se ha hecho una escapada de fin de semana a Ankh-Morpork y justamente estaba con su cámara de imágenes en acción casera por la zona y ha sacado imágenes en acción de todo lo que ha pasado. Querrá saludaros, invitaros a alguna delicia callejera e intentará llevarse algún recuerdo de este momento. Recuérdaselo a tus jugadoras, van a ser famosas para una pequeña familia del Continente Contrapeso a la que Dosflores va a aburrir con las estúpidas imágenes en acción caseras de su último viaje. Aunque en realidad el cameo interesante y con quien tus jugadoras querrán sacarse imágenes en acción va a ser el baúl de peral sabio que siempre le acompaña. 
 
