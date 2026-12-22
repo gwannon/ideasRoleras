@@ -738,6 +738,10 @@ Podrían tratarse cosas como el espionaje industrial, fugas de talento, sabotaje
 
 También tendría su punto, enmarcarlo en algo de fantasía rollo «Agentes de la noche», con Drácula controlando el mundo con los ordenadores o de sectarios/tecnócratas que quieren levantar a los primigenios en la red.
 
+### Snow Patrol vs Dracula
+
+Han instalado una estación de sky en la montaña donde Dracula tiene su castillo y la patrulla de la rescatadores de esquiadores perdidos (Snow Patrol) esta viendo que pasan cosas raras. Descubrirán quien está detrás de los sucesos raros.
+
 ### Volcanes
 
 Puede que me equivoque, pero no me suena ninguna campaña o aventura donde la trama principal trate de escapar de un volcán.
