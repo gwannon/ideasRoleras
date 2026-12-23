@@ -504,8 +504,11 @@ XXX
 
 Las consecuencias de usar la placa y que te salga mal pueden ser muy variadas.
 
-* XXX
-* Que pierda la placa de alguna manera y no pueda volver a usarla hasta que Wilbuck le dé otra.
+* Que alguien se dé cuenta de que no es de la guardia de la ciudad y se empiecen todos reírse.
+* Que pierda la placa de alguna manera y no pueda volver a usarla hasta que Wilbuck le dé otra. Puede ser peor si alguien empieza a usarla por toda la ciudad para conseguir comida o bebida gratis o colarse en las colas de alguna pastelería enana. 
+* Hay personas que se sienten atraídas por los uniformes y otros símbolos de poder como las placas, quizas tu jugadora reciba insinuaciones sexuales no del todo deseadas. Aun así, recuerda que el Patricio impuso la ley del «Solo Sí es Sí» y el este caso, al contrario de su democracia unipersonal, no era solo su Sí, sino el de todes.
+
+> A ver, el Sí del Patricio es como el del resto de habitantes de la ciudad. Lo que debe preocuparte es su No, que normalmente viene acompañado de tortura, encarcelamiento o separación temporal (en este caso temporal es para siempre) de tu cabeza y el resto de cuerpo.
 
 
 
@@ -523,6 +526,8 @@ Debe hacer lo que sea para conseguir las respuestas haciendo hincapié en como s
 
 Wilbuck está entusiasmado con sus nuevos agentes. Está convencido de que el proyecto va a avanzar mucho con ellos
 
+
+
 De hecho, está excesivamente contento, cualquier otro empleado público de Ankh-Morpork, le valdría con trabajar lo mínimo y cobrar a fin de mes, pero Wilbuck parece muy contento. Parece casi casi como si disfrutara de su trabajo. Eso solo le pasa al Patricio y a los asesinos en serie que siempre saludan. Los que no saludan tampoco disfrutan de su trabajo.
 
 Wilbuck les da algunos consejos para las encuestas, cosas que ha aprendido con los años y tras perder muchas encuestadoras.
@@ -530,8 +535,6 @@ Wilbuck les da algunos consejos para las encuestas, cosas que ha aprendido con l
 – Chicas esto que se os olvide. No les dejéis nada, no volveréis a verlo. Vigilad vuestras espaldas, siempre van por la espalda. Y por último, vuestras vidas son más importantes que los datos censales, pero vamos que son cuatro papeles garabateados, meterlos en los bolsillos y salid corriendo.
 
 Además de nombre, profesión, fecha de nacimiento (Wilbuck sabe por experiencia que es mejor que preguntar la edad porque mucha gente no sabe que ambos datos tienen una relación matemática) y otros datos demográficos normales, les tocará hacer algunas de estas preguntas.
-
-
 
 * **¿Perros o gatos?** Las personas gato y las personas perro son muy diferentes.
 * **¿Ketchup o mostaza?** El Patricio no cree en la mayonesa como salsa para los perritos calientes ni para las patatas fritas.
@@ -551,6 +554,8 @@ Con todo esto, les abrirá la puerta de su oficina y los mandará a la calle.
 
 Esta parte del capítulo es bastante sencilla de hacer, pero te va a exigir un gran trabajo, ya que vas a tener que ser graciosa tú sola. No va a haber nadie escribiéndote los chistes como hasta ahora. Siguiendo con las analogías, te vamos a quitar las ruedecitas de la bici y sí, te vas a meter una ostia monumental cuando tus jugadoras no se rían de tus gracietas, pero solo se aprende así, por las malas y mejor ahora que al final de la campaña.
 
+
+
 Para cada jugadora, deberás preparar una vecina de un edificio ruinoso de Las Sombras, el barrio más antiguos, sucio y peligroso de Ankh-Morpork, y enfrentarles a ellos. No somos tan malos, así que te vamos a dar 3 ideas de persona a la que vayan a encuestar. Para la cuarta jugadora tienes que inventártela tú.
 
 * Un troll muy grande, más grande que la puerta, con su gran ombligo lleno de pelusilla a la altura de la cara de tu jugadora, de manera que parece que está entrevistando a su tripa.
@@ -560,9 +565,6 @@ Para cada jugadora, deberás preparar una vecina de un edificio ruinoso de Las S
 Y te vamos a poner otras 3 cosas graciosas que añadir a esos personajes pueden pasar.
 
 * La persona que aparece en la puerta no conoce el idioma y **solo sabe responder «¿Y tú?»**. Puede parece que no, pero es importante que siempre lo digas en tono de pregunta.
-
-
-
 * Quien abre la puerta es **un hombre-orquesta** que iba a salir de su casa y se empeña en acompañar con música (si se le puede llamar música a eso) todas sus respuestas. Así que coge un par de lápices y golpea la mesa con ellos como si fuera una batería, haz sonidos de bocinas con la boca o mueve las llaves de casa como si fueran cascabeles. Y si te ves con ganas, responde como medio cantando las respuestas.
 * En realidad es **Wilbuck disfrazado**. Está tratando de ver cómo hacen su trabajo tus jugadoras, al fin y al cabo son expresidiarias, no son de fiar. Es el peor disfraz del mundo una mezcla entre tirolesa y monje budista. Se le caerá el bigote o la peluca falsa, las ropas le quedan grandes o pequeñas, cambiará de acento cada poco, corregirá a la encuestadora, etc.
 
@@ -571,6 +573,8 @@ No vamos a ser malos, hay una idea que puede ser tremendamente divertida de por 
 Otra opción de muchas risas es que Wilbuck, haya puesto la dirección postal de una jugadora entre las entrevistadas y cuando la encuestadora vaya a llamar a la puerta, se encuentre con otra jugadora que había aprovechado a ir al baño en su casa, porque estaba cerca y es una mujer de un solo trono. La jugadora encuestada no debería querer contestar, pero es su elección, si luego cogen esos datos y los usan contra ella es su problema.
 
 > Por mucho que tus jugadoras se lo curren cualquier intento de hacer alguna encuesta es de un d4 aunque se les ocurre alguna idea tremendamente buena. El d6 será para el que hagan las preguntas más divertidas en caso de que quieran hacerlo.
+
+
 
 Tras un día duro de trabajo pueden volver al almacén de la Agencia Central del Censo a entregar las encuestas. Simplemente es dejar las encuestas rellenas en una caja que pone «Entrada» que antes de que caiga en el fondo ya las ha cogido un diablillo y se las ha llevado.
 
@@ -584,8 +588,6 @@ Tus jugadoras se merecen un buen descanso y quizás unas cervezas enanas o vino 
 
 Aunque todavía no deberías necesitar momentos estelares, porque el primer momento estelar es la _campaña_ fingiendo ser la MUERTE y porque acabas de empezar y la gente debería estar deseando jugar, lo prometido es deuda. Aquí van algunos momentos estelares:
 
-
-
 **Anda, come más:** Una señora mayor algo ciega y sorda confunde a tu jugadora con su nieta. Tras decirle que está muy flaca, empieza darle tarteras con estofado, pasteles, sopa, caldo, etc. Puede compartirlo con sus compañeras y quedárselo para ella sola, pero desde luego va a ser la envidia de la oficina. Recuerda la máxima de Y-Voy-A-La-Ruina Escurridizo: La comida rica, si es gratis, esta más rica y si es robada, mucho más rica. ¡Buen provecho! 
 
 **Mano seductora:** Al llamar a una puerta, una mano (al final de un brazo que sale de detrás de la puerta, si no, sería raro ver una mano flotando sola, bueno no tan raro, digamos que peculiar), sexualmente atractiva para tu jugadora, hace un gesto con los dedos de que entre. Si acepta, hay fundido a negro y en rato volverá a su tarea con el pelo despeinado, la ropa arrugada y bastante en las nubes.
@@ -596,7 +598,11 @@ Entre los cameos que meter en tu historia tenemos:
 
 **Y-Voy-A-La-Ruina Escurridizo:** Y-Voy-A-La-Ruina Escurridizo es el hombre de negocios más emprendedoramente fracasado de Ankh-Morpork. Puede estar en cualquier parte haciendo lo que sea, pero seguro que tratando de estafar a alguien. Si quieres sacarlo como alguna de las personas encuestadas o incluso vendiendo sus salchichas entre la gente del tribunal al principio del capítulo.
 
-**Capitán Zanahoria:** Alto, de pelo rojizo y con una constitución de hierro, obtenida gracias a sus largos años de trabajo en las minas enanas de sus padres. Este miembro de la guardia de la noche, puede estar simplemente de patrulla o desbaratando algún complot que busca sembrar el caos en la ciudad. Seguramente aparecerá, si tus jugadoras tienen algún problema con sus encuestadas, y tratará de solucionarlo de alguna manera tranquila y dialogante, lo cual nunca funciona.
+**Capitán Zanahoria:** Alto, de pelo rojizo y con una constitución de hierro, obtenida gracias a sus largos años de trabajo en las minas enanas de sus padres. Este miembro de la guardia de la noche, puede estar simplemente de patrulla o desbaratando algún complot que busca sembrar el caos en la ciudad. 
+
+
+
+Seguramente aparecerá, si tus jugadoras tienen algún problema con sus encuestadas, y tratará de solucionarlo de alguna manera tranquila y dialogante, lo cual nunca funciona.
 
 **Cohen el bárbaro:** El caos, el pillaje y la destrucción siempre acompañan a este bárbaro ejeño, pero es uno de los atractivos turísticos de la ciudad y los visitantes siempre tratan de sacarse unas iconografías con él o que les robe algo. Si tienes monturas u otro medio de transporte, seguramente te lo robará.
 
