@@ -631,3 +631,4 @@
 {"rule":"MORFOLOGIK_RULE_ES","sentence":"^\\QPor ejemplo, Ana la farera, Luis el panadero o Luka le granjere.\\E$"}
 {"rule":"MORFOLOGIK_RULE_ES","sentence":"^\\QSolo tiene una afición, un solo interés romántico y un PNJ Renfield que le asista.\\E$"}
 {"rule":"MORFOLOGIK_RULE_ES","sentence":"^\\QOlvídate de modernas armas antivampiros, en la isla no hay armas, así que deberán buscarse la forma de fabricarlas ellos mismos, con los típicos aperos de labranza o de jardín.\\E$"}
+{"rule":"CARPET","sentence":"^\\QSe sabe que ha pasado por los tres almacenes porque la carpeta tiene manchas de mayonesa, mostaza y restos de pepinillos en vinagre.\\E$"}
