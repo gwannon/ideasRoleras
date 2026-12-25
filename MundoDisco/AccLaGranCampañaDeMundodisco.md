@@ -180,7 +180,7 @@ Por último, un practicante de la Esta-Listica puede demostrar que una situació
 
 > Nota importante, las practicantes de la Esta-Listica no son magos y, por tanto, la MUERTE no está obligada a ir a buscar su alma cuando muera. Lo cual no quiere decir que no vaya, pero solo si ella quiera. Quizás quiera que la esta-lista revise los datos y los porcentajes del informe trimestral de productividad que tiene que presentar la semana que viene.  
 
-XXX 
+
 
 ### Reglas de los almacenes de datos
 
@@ -188,7 +188,7 @@ Los almacenes de datos son el arma suprema de Wilbuck y en juego los almacenes d
 
 Los almacenes pueden comunicarse entre ellos (multiplicando su poder de procesar datos) mediante la red de tuberías de agua diseñada por la pirata de los clacs de Trazcuatro. La comunicación por tuberías se basa en las torres de clacs (un sistema de comunicación que manda mensajes mediante destellos de luces desde altas torres). De esta forma, poder cruzar los datos de varios almacenes de forma muy rápida puede darle mucho más poder aún, excepto los de sequía y cortes de agua. Esos días la comunicación se para, porque no hay agua para mandar mensajes por las tuberías.
 
-XXX 
+
 
 
 
@@ -361,7 +361,7 @@ Y el pecado, joven, es cuando tratas a la gente como cosas. Incluyéndote a ti m
 
 
 
-XXX 
+
 
 
 
@@ -500,7 +500,7 @@ Mucha gente no sabe ni leer y menos que sería un agente censal, pero se parecen
 
 La placa les va a dar ciertas capacidades, buenas unas y malas otras.
 
-XXX 
+
 
 Las consecuencias de usar la placa y que te salga mal pueden ser muy variadas.
 
@@ -508,7 +508,7 @@ Las consecuencias de usar la placa y que te salga mal pueden ser muy variadas.
 * Que pierda la placa de alguna manera y no pueda volver a usarla hasta que Wilbuck le dé otra. Puede ser peor si alguien empieza a usarla por toda la ciudad para conseguir comida o bebida gratis o colarse en las colas de alguna pastelería enana. 
 * Hay personas que se sienten atraídas por los uniformes y otros símbolos de poder como las placas, quizas tu jugadora reciba insinuaciones sexuales no del todo deseadas. Aun así, recuerda que el Patricio impuso la ley del «Solo Sí es Sí» y el este caso, al contrario de su democracia unipersonal, no era solo su Sí, sino el de todes.
 
-> A ver, el Sí del Patricio es como el del resto de habitantes de la ciudad. Lo que debe preocuparte es su No, que normalmente viene acompañado de tortura, encarcelamiento o separación temporal (en este caso temporal es para siempre) de tu cabeza y el resto de cuerpo.
+> A ver, el Sí del Patricio es como el del resto de habitantes de la ciudad. Lo que debe preocuparte es su No, que normalmente viene acompañado de tortura encarcelamiento o separación temporal (en este caso temporal es para siempre) de tu cabeza y el resto de cuerpo.
 
 
 
