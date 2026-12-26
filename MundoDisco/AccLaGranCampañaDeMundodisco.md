@@ -1117,7 +1117,12 @@ Ya tienes un grupo creado y que seguramente ha entregado lazos, tienen contactos
 
 Trazcuatro terminó de conectar hace semanas los almacenes de datos de ambos lados del río Ankh y el sistema funciona perfectamente, así que Wilbuck ha conseguido otro almacén y Trazcuatro lo está conectando. Con lo que hay 3 almacenes conectados entre sí haciendo porcentajes y sacando esta-listicas.
 
-Mientras tus jugadoras han seguido trabajando el cotilleo, Willbuck ha seguido procesando los datos y ha descubierto la forma de hacer que la población de Ankh-Morpork se rebele contra el Patricio y le escoja a él como su nuevo Patricio.
+```
+A mí no me vengas con eso del progreso. El progreso sólo significa que las cosas malas suceden más deprisa. ¿Tenéis otra horquilla? Ésta no sirve.
+```
+**Yaya Ceravieja, bruja con más sentido común que poderes mágicos**
+
+Mientras tus jugadoras han seguido trabajando el cotilleo, Wilbuck ha seguido procesando los datos y ha descubierto la forma de hacer que la población de Ankh-Morpork se rebele contra el Patricio y le escoja a él como su nuevo Patricio.
 
 Es lo que él llama el «Efecto mosca de la fruta». Se basa en la teoría del desorden caótico, por la cual una mosca de fruta mueve las alas en Lancre y un dinosaurio se come a un contable que defecaba en una letrina en el Imperio Ágata.
 
@@ -1125,15 +1130,23 @@ Es lo que él llama el «Efecto mosca de la fruta». Se basa en la teoría del d
 
 Wilbuck como rollo motivacional tiene un contador en la puerta de su oficina con las entrevistas hechas y dice que cuando tenga unas 5621 tendrá lo que en Esta-listica se llama muestra representativa. Se supone que es un número suficiente de personas que representan a un grupo mayor.
 
-El contador está en 5610 y haz que cada jugadora, al azar, tire 1d6. Ese son el número de encuestas entregadas. Cuando una de tus jugadoras llegue a 5621, Willbuck saldrá todo emocionado de su despacho.
+El contador está en 5610 y haz que cada jugadora, al azar, tire 1d6. Ese son el número de encuestas entregadas. Cuando una de tus jugadoras llegue a 5621, Wilbuck saldrá todo emocionado de su despacho.
 
-Está contentísimo, han llegado al objetivo del contador y ya tiene su muestra representiva. Les dará unos dólares para que lo celebren en su nombre, les felicitará, les prometerá que esto es algo muy grande y que la historia les nombrarán como unas de las madres de la democracia.
+Está contentísimo, han llegado al objetivo del contador y ya tiene su muestra representativa. Les dará unos dólares para que lo celebren en su nombre, les felicitará, les prometerá que esto es algo muy grande y que la historia les nombrarán como unas de las madres de la democracia.
 
-Mientras salen, entrará Trazcuatro con un informe recién escrito por los demonios. Se sabe que ha pasado por los tres almacenes porque la carpeta tiene manchas de mayonesa, mostaza y restos de pepinillos en vinagre. Son las típicas manchas que dejan las operadoras de las tuberías de comunicación al comerse su bocadillo de almuerzo.
-
-XXX
+Cuando ellas salgan, entrará Trazcuatro con un informe recién escrito por los demonios. Se sabe que ha pasado por los tres almacenes porque la carpeta tiene manchas de mayonesa, mostaza y restos de pepinillos en vinagre. 
 
 
+
+Son las típicas manchas que dejan las operadoras de las tuberías de comunicación al comerse su bocadillo de almuerzo.
+
+Mientras están fuera de la oficina de Wilbuck haciendo sus cosas de encuestadoras, oirán como Wilbuck grita a pleno pulmón a la calle desde su ventana.
+
+— ¡¡¡El Patricio va a poner un nuevo impuesto del 5 dólares a los pepinillos en vinagre de las salchichas en bollo!!!
+
+En seguida se oirán gritos, pitidos, golpes, orcas alzándose, antorchas encendiéndose, hachas afilándose y más sonidos que claramente señalan que se van a montar unos buenos disturbios.
+
+> Sabemos que la luz se ve afectada por los campos mágicos y va mucho más lento, pues el sonido también se ve afectado por el campo mágico dejando pasar solo aquellos sonidos más dramáticos. Por ejemplo, imagínate un duelo entre dos pistoleros. Seguramente que no se oiría nada con las conversaciones de los mirones y los gritos de la gente apostando y sin embargo, se puede ir perfectamente el tic-tac del reloj de la iglesia. 
 
 
 
@@ -1143,7 +1156,17 @@ XXX
 
 Todo buena revolución popular empieza con unos buenos disturbios y en Ankh-Morpork son de respetar las tradiciones. Tus jugadoras van a pasar por una serie de escena y en cada una de ellas, si consiguen superarlas, podrán conseguir pistas de lo que está sucediendo y quien es el responsable. 
 
-XXX
+En cuanto tus jugadoras pueden salir a la calle o asomarse a alguna ventana verán que una turba enfurecida ha salido a la calle con orcas, antorchas encendidas, gritando contra el Patricio y su nuevo impuesto a los pepinillos de las salchichas en bollo.
+
+Lo curioso de las gentes de Ankh-Morpork es que es muy imaginativa cuando se montan los tumultos y los altercados callejeros. En este caso han aprovechado las horca para pinchar salchichas y las antorchas para asarlas y tostar los bollos. Recuerda que los saqueos dan hambre.
+
+> Si a lo largo de este capítulo a alguna de tus jugadoras se le ocurre una consigna chula y la grita para que la plebe la escucha, desde luego no a apaciguarlos, pero dale algunos puntos de suerte por su creatividad. 
+
+Entre los manifestantes podrán ver a Wilbuck dirigiéndolo. Parece que le han escogido como su líder y cada vez que gritar algo la masa enfurecida grita con él enardecidos.
+
+Si no sospechaban algo, ahora debería quedarle claro a tu mesa, que no la democracia multipersonal, no era el objetivo de Wilbuck, sino saber como piensa la masa y usarlo para derrocar al Patricio y asumir el poder.
+
+
 
 ### Escena XXX
 
