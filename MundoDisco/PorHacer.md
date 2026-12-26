@@ -1,11 +1,3 @@
-Está contentísimo, han llegado al objetivo del contador y ya tiene su muestra representativa. Les dará unos dólares para que lo celebren en su nombre, les felicitará, les prometerá que esto es algo muy grande y que la historia les nombrarán como unas de las madres de la democracia.
-
-Mientras salen, entrará Trazcuatro con un informe recién escrito por los demonios. Se sabe que ha pasado por los tres almacenes porque la carpeta tiene manchas de mayonesa, mostaza y restos de pepinillos en vinagre. Son las típicas manchas que dejan las operadoras de las tuberías de comunicación al comerse su bocadillo de almuerzo.
-
-XXX
-
-\sp
-
 \sinc
 
 ## Disturbios …
@@ -14,7 +6,17 @@ XXX
 
 Todo buena revolución popular empieza con unos buenos disturbios y en Ankh-Morpork son de respetar las tradiciones. Tus jugadoras van a pasar por una serie de escena y en cada una de ellas, si consiguen superarlas, podrán conseguir pistas de lo que está sucediendo y quien es el responsable. 
 
-XXX
+En cuanto tus jugadoras pueden salir a la calle o asomarse a alguna ventana verán que una turba enfurecida ha salido a la calle con orcas, antorchas encendidas, gritando contra el Patricio y su nuevo impuesto a los pepinillos de las salchichas en bollo.
+
+Lo curioso de las gentes de Ankh-Morpork es que es muy imaginativa cuando se montan los tumultos y los altercados callejeros. En este caso han aprovechado las horca para pinchar salchichas y las antorchas para asarlas y tostar los bollos. Recuerda que los saqueos dan hambre.
+
+> Si a lo largo de este capítulo a alguna de tus jugadoras se le ocurre una consigna chula y la grita para que la plebe la escucha, desde luego no a apaciguarlos, pero dale algunos puntos de suerte por su creatividad. 
+
+Entre los manifestantes podrán ver a Wilbuck dirigiéndolo. Parece que le han escogido como su líder y cada vez que gritar algo la masa enfurecida grita con él enardecidos.
+
+Si no sospechaban algo, ahora debería quedarle claro a tu mesa, que no la democracia multipersonal, no era el objetivo de Wilbuck, sino saber como piensa la masa y usarlo para derrocar al Patricio y asumir el poder.
+
+\sp
 
 ### Escena XXX
 
