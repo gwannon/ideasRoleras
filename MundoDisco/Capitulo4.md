@@ -90,6 +90,14 @@ Si no sospechaban algo, ahora debería quedarle claro a tu mesa, que no la democ
 
 \sp
 
+\sinc
+
+![Tumultos](./images/tumultos.jpg)
+
+&nbsp;
+
+\conc
+
 ### Escena XXX
 
 XXX
@@ -113,8 +121,6 @@ XXX
 ## … y saqueos
 
 \conc
-
-Ahora que saben lo que
 
 XXX
 

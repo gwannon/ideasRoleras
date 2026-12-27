@@ -53,8 +53,11 @@ Estoy usando imágenes con licencia CC y siguiendo la licencia paso a atribuirla
 * [Clase de magia](https://www.magnific.com/free-vector/potion-boiling-witch-cauldron-castle-room_328347931.htm) por [upklyak](https://www.magnific.com/author/upklyak)
 + [Manos mágicas](https://www.magnific.com/free-vector/hand-holding-magic-crystal-ball-fortune-teller-skull-water-sphere-open-globe-icon-gypsy-predict-future-retro-circle-fortuneteller-woman-hands-paranormal-witchcraft-prophet_86378636.htm) por [upklyak](https://www.magnific.com/author/upklyak)
 * [Ventanales con vidrieras](https://www.magnific.com/es/vector-gratis/ilustracion-salon-baile-o-palacio-sala-gotica-real-noche-vidrieras_3090746.htm) por [vectorpouch](https://www.magnific.com/es/autor/vectorpouch)
-* [Libro de magia](https://www.magnific.com/free-vector/book-magic-spells-witchcraft_9947851.htm) de [Valadzionak_volha](https://www.magnific.com/author/valadzionak-volha)
- * [Havelock Vetinari](https://www.deviantart.com/azany/art/Havelock-Vetinari-471135049) de [](https://www.deviantart.com/azany/)
+* [Libro de magia](https://www.magnific.com/free-vector/book-magic-spells-witchcraft_9947851.htm) por [Valadzionak_volha](https://www.magnific.com/author/valadzionak-volha)
+* [Havelock Vetinari](https://www.deviantart.com/azany/art/Havelock-Vetinari-471135049) por [Azany](https://www.deviantart.com/azany/)
+* [Antorchas](https://www.magnific.com/free-vector/hands-holding-medieval-torches_395245795.htm) por [upklyak](https://www.magnific.com/author/upklyak) 
+* [Horca](https://www.magnific.com/free-vector/garden-farm-worker-tools-set_419127791.htm) por [upklyak](https://www.magnific.com/author/upklyak) 
+* [Fuego](https://www.magnific.com/free-vector/fire-sparks-flying-black-background_402878551.htm) por [upklyak](https://www.magnific.com/author/upklyak) 
 
 Si hay algún error o se me ha colado alguna imagen hecha con IA generativa, hacédmelo saber para corregirlo.
 
