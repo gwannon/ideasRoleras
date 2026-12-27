@@ -70,27 +70,21 @@ Con la cantidad de encuestas rellenadas, Wilbuck necesita más almacenes de dato
 
 Las encuestas censales y con tres almacenes de datos conectados, el proyecto democrático de Wilbuck va viento en poca. En el momento que consigue 5621 encuestas rellenadas las lanza a su red almacenes conectados y consigue los porcentajes necesarios para poder montar una revuelta popular que deponga al Patricio Vetinari y le nombren a él como nuevo Patricio de la ciudad.
 
-Tus jugadoras tendrán que enfrentarse a todo tipo de pillaje, disturbios, incendios por toda la ciudad hasta acabar en el palacio del Patricio y descubrir que Moreless está detrás de las revueltas y ver como Moreless se convierte en el nuevo Patricio, tras la huida del Patricio Vetinari.
+Cuando descubran todo el plan de Wilbuck, debería ser demasiado tarde para pararlo y tus jugadoras tendrán que enfrentarse a todo tipo de pillaje, disturbios, incendios por toda la ciudad hasta acabar en el palacio del Patricio.Allí verán como Moreless se convierte en el nuevo Patricio, tras la fuga del Patricio Vetinari.
 
 Wilbuck se ha quitado la máscara y enseñado sus cartas. Todo el tiempo quería hacerse el nuevo dirigente de la ciudad. Tus jugadoras han sido engañadas y, pensando que ayudaban a la ciudad y la hacían más libre y democrática multipersonal (ya es unipersonal), se darán cuenta de que han ayudado a que un nuevo tirano se quede con la ciudad.
 
-Si algo tenía bueno Vetinari, es que era un dictador, pero estaba cuerdo y hacía que las cosas funcionarán. Moreless está completamente ido y parece que simplemente quiere mandar como sea y no le importa si la ciudad se hunde en la miseria o se destruye. 
+Si algo tenía bueno Vetinari, es que era un dictador, pero estaba cuerdo y hacía que las cosas funcionarán. 
 
 
+
+Moreless está completamente ido y parece que simplemente quiere mandar como sea y no le importa si la ciudad se hunde en la miseria o se destruye. 
 
 ### Capítulo 5. La Résistance
 
-XXX
+La gestión del nuevo Patricio es un auténtico caos. Moreless tenía los datos suficientes para lanzar una revuelta, algo normal en Ankh-Morpork, pero no tiene los suficientes para gestionarla adecuadamente y todo le está fallando.
 
-Los almacenes de datos están gestionados por millones geniecillos ultrarrápidos que buscan los datos que Wilbuck requiere en segundos. Estos diablillos gastan muchísima agua para beber y asearse y eso está secando los manantiales de la ciudad. Además, comen muchísimos y defecan mucho más y sus purines acaban en el Ankh. Eso hace que en el Ankh huela aún peor y ya no se pueda ni pescar con un arpón andando sobre la superficie.
-
-XXX
-
-Cuando hayan descubierto todo el plan de Wilbuck, debería ser demasiado tarde para pararlo. Wilbuck sabe tanto que puede predecir cualquier cosa y con sus agentes censales, derrocará al Patricio y se autoproclamará el nuevo Patricio.
-
-XXX
-
-La única manera de derrotarle es acabar con su fuente de poder, los edificios donde se guardan las encuestas y las estadísticas, o como Wilbuck llama, los almacenes de datos.
+> En realidad el Patricio Vetinari, se toma estas revueltas como sus vacaciones. Sabe que nadie, excepto él, puede controla la caótica y loca ciudad de Ankh-Morpork. Mientras Moreless está tirándose de los pelos en el palacio patricial, él está en el continente contrapeso tomándose una bebida alcohólica con sombrillita y degustando una pata de cerdo salvaje asada, todo muy alejado de su acostumbrado trozo de pan con agua.
 
 XXX
 
@@ -1292,6 +1286,22 @@ Lo normal tras los sucesos del capítulo anterior es que tus jugadoras hayan esc
 
 
 XXX
+
+## Cómo está la ciudad
+
+XXX
+
+Los almacenes de datos están gestionados por millones geniecillos ultrarrápidos que buscan los datos que Wilbuck requiere en segundos. Estos diablillos gastan muchísima agua para beber y asearse y eso está secando los manantiales de la ciudad. Además, comen muchísimos y defecan mucho más y sus purines acaban en el Ankh. Eso hace que en el Ankh huela aún peor y ya no se pueda ni pescar con un arpón andando sobre la superficie.
+
+XXX
+
+Wilbuck sabe tanto que puede predecir cualquier cosa y con sus agentes censales, controla como puede a la población de la ciudad.
+
+XXX
+
+## Buscando derrocar al Patricio Moreless
+
+La única manera de derrotarle es acabar con su fuente de poder, los edificios donde se guardan las encuestas y las estadísticas, o como Wilbuck llama, los almacenes de datos.
 
 Otra opción para acabar con los almacenes de datos es sindicar a los diablillos. Tan fácil como explicarles que lo que pone en sus pactos infernales de servicio que firmaron con Wilbuck, más conocido como convenio colectivo, pone muchas cosas y algunas de ellas no se las han estado dando. De ahí a la huelga hay muy poco.
 

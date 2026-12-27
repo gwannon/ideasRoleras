@@ -8,6 +8,22 @@ Lo normal tras los sucesos del capítulo anterior es que tus jugadoras hayan esc
 
 XXX
 
+## Cómo está la ciudad
+
+XXX
+
+Los almacenes de datos están gestionados por millones geniecillos ultrarrápidos que buscan los datos que Wilbuck requiere en segundos. Estos diablillos gastan muchísima agua para beber y asearse y eso está secando los manantiales de la ciudad. Además, comen muchísimos y defecan mucho más y sus purines acaban en el Ankh. Eso hace que en el Ankh huela aún peor y ya no se pueda ni pescar con un arpón andando sobre la superficie.
+
+XXX
+
+Wilbuck sabe tanto que puede predecir cualquier cosa y con sus agentes censales, controla como puede a la población de la ciudad.
+
+XXX
+
+## Buscando derrocar al Patricio Moreless
+
+La única manera de derrotarle es acabar con su fuente de poder, los edificios donde se guardan las encuestas y las estadísticas, o como Wilbuck llama, los almacenes de datos.
+
 Otra opción para acabar con los almacenes de datos es sindicar a los diablillos. Tan fácil como explicarles que lo que pone en sus pactos infernales de servicio que firmaron con Wilbuck, más conocido como convenio colectivo, pone muchas cosas y algunas de ellas no se las han estado dando. De ahí a la huelga hay muy poco.
 
 XXX
