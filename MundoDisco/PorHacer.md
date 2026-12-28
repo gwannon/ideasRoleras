@@ -14,23 +14,27 @@ Si no consiguen un sombrero o no es muy bueno, puedes ponerles la consecuencia q
 
 Si algo les gusta a los magos de la Universidad Invisible es comer y ese impuesto de los pepinillos es una afrenta a su afición principal.
 
+XXX
+
 \sp
 
 > Como todo el mundo sabe, les gusta tanto comer y beber que la forma más normal de muerte de un mago es morir envenenado, por empacho, por cirrosis alcohólica o por alergias alimentarias. Como los magos tienen el privilegio de que su alma solo se la puede llevar la MUERTE, esta se pasa en día en banquetes, lo que está afectando a su línea, porque comer come poco, pero picar entre horas pica entre horas mucho.
 
 XXX
 
+> Wilbuck había estimado que un 97,5% de los magos iban a secundar los tumultos si el impuesto afectaba a los pepinillos. Como en la universidad hay 100 magos, la Esta-lística ha dejado sin piernas a uno de los magos para que los números cuadren.
+
 ### Parada técnica
 
-La turba es muy tonta, por eso están todo el rato gritando consignas, para recordar por qué estaban enfadados y contra qué se habían levantado. Pero, de repente, todo se ha parado y han dejado de gritar, ha pasado una mama patita con sus patitos, todo supercuqui, y se han quedado callados y mirando abobados. El tema es que estas cosas son como los motores viejos si se paran, luego les cuesta arrancar (los motores nuevos directamente no arrancan). 
+La turba es muy tonta, por eso están todo el rato gritando consignas, para recordar por qué estaban enfadados y contra qué se habían levantado. Pero, de repente, todo se ha parado y han dejado de gritar, ha pasado una mama patita con sus patitos, todo supercuqui, y se han quedado callados y mirando abobados. El tema es que estas cosas son como los motores viejos, si se paran, luego les cuesta arrancar (los motores nuevos directamente no arrancan). 
 
 Tus jugadoras se han quedado atrapadas entre el gentío en una calle estrecha y no pueden ni moverse ni para adelante, ni para atrás. Alguien va a tener que, figuradamente, bajarse, sacar la manivela y arrancar el motor de la turba. Así que deberían buscar una nueva consigna para poner el motor de la turba en marcha. Algo pegadizo, que suene bien y sobre todo que rime.
 
-> Las cosas que riman son verdad, eso es una ley universal inmutable. Ni los campos mágicos de Mundodisco le afectan. 
+> Las cosas que riman son verdad, eso es una ley universal inmutable. Ni los campos mágicos de Mundodisco, ni la narración le afectan. 
 
 Pueden tratar de recordar las antiguas consignas que gritaban, pero como no les has dicho lo que estaban gritando, tendrán que inventárselas igual.
 
-Si lo consiguen, la turba seguirá hacia el palacio, pero si no lo consiguen puede haber consecuencias XXX
+Si lo consiguen, la turba seguirá hacia el palacio e incluso les llevan en volandas por su gran ingenio. Pero si no lo consiguen puede haber consecuencias, desde XXX
 
 \sp
 
