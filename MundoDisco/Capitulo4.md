@@ -104,7 +104,7 @@ Solo quería saber como piensa la masa y usarlo para derrocar al Patricio y asum
 
 Las manifestantes están poniéndose en la cabeza pepinillos encurtidos como forma de demostrar que están en contra del nuevo impuesto, así que tus jugadoras deberán conseguir unos pepinillos para poder moverse sin problemas entre la turba.
 
-El tema no es conseguir pepinillos, el tema es conseguir un gorro que te permita ponerle un pepinillo encima sin que se caiga cada dos por tres y que no se te escurra la vinagrilla en la cara, que si te cae en los ojos jode un huevo. 
+El tema no es encontrar pepinillos, el tema es hacerse con un gorro que te permita ponerle un pepinillo encima sin que se caiga cada dos por tres y que no se te escurra la vinagrilla en la cara, que si te cae en los ojos jode un huevo. 
 
 XXX
 
