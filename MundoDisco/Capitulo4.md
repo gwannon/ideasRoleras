@@ -137,7 +137,7 @@ Los magos van a empezar a lanzar hechizos a diestro y siniestro con diferentes y
 |5|XXX|
 |6|XXX|
 |7|XXX|
-|8|XXX|
+|8|**Tus pantalones ahora son morados y con estrellas blancas de 5 puntas.** Sigue leyendo y sabrás qué ha pasado.|
 
 &nbsp;
 
