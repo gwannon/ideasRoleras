@@ -8,7 +8,11 @@ XXX
 
 Si no consiguen un sombrero o no es muy bueno, puedes ponerles la consecuencia que están medio ciegos, porque el vinagre les entra en los ojos.
 
-### Escena XXX
+### Momentos mágicos
+
+Si algo les gusta a los magos de la Universidad Invisible es comer y ese impuesto de los pepinillos es una afrenta a su afición principal.
+
+> Como todo el mundo sabe, les gusta tanto comer y beber que la forma más normal de muerte de un mago es morir envenenado, por empacho, por cirrosis alcohólica o por alergias alimentarias. Como los magos tienen el privilegio de que su alma solo se la puede llevar la MUERTE, esta se pasa en día en banquetes, lo que está afectando a su línea, porque comer come poco, pero picar entre horas pica entre horas mucho.
 
 XXX
 
