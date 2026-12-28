@@ -22,7 +22,7 @@ XXX
 
 XXX
 
-> Wilbuck había estimado que un 97,5% de los magos iban a secundar los tumultos si el impuesto afectaba a los pepinillos. Como en la universidad hay 100 magos, la Esta-lística ha dejado sin piernas a uno de los magos para que los números cuadren.
+> Wilbuck había estimado que un 97,5% de los magos iban a secundar los tumultos si el impuesto afectaba a los pepinillos. Como en la universidad hay 100 magos, la Esta-lística ha dejado sin piernas a uno de los magos para que los números cuadren y ahora mismo hay por las calles de la ciudad unas piernas con unos pantalones morados con estrellas de 5 puntas andando a trompicones por la ciudad.
 
 ### Parada técnica
 
