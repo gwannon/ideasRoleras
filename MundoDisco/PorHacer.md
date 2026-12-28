@@ -36,7 +36,7 @@ Ya han llegado al palacio patricial, donde se acumulan muchas manifestantes ante
 
 XXX
 
-Es un buen momento para recordarles las pintas que tienen tus jugadoras ahora mismo y el resto de manofestantes:
+Es un buen momento para recordarles las pintas que tienen tus jugadoras ahora mismo y el resto de manifestantes:
 
 * Sombrero chorreando de vinagre con un pepinillo encurtido encima.
 * Una horca en una mano con un perrito caliente pinchado.
