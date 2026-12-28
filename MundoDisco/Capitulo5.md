@@ -8,7 +8,11 @@ Lo normal tras los sucesos del capítulo anterior es que tus jugadoras hayan esc
 
 XXX
 
+\sinc
+
 ## Cómo está la ciudad
+
+\conc
 
 XXX
 
@@ -20,7 +24,11 @@ Wilbuck sabe tanto que puede predecir cualquier cosa y con sus agentes censales,
 
 XXX
 
+\sinc
+
 ## Buscando derrocar al Patricio Moreless
+
+\conc
 
 La única manera de derrotarle es acabar con su fuente de poder, los edificios donde se guardan las encuestas y las estadísticas, o como Wilbuck llama, los almacenes de datos.
 
@@ -30,11 +38,17 @@ XXX
 
 Tus jugadoras recordarán de cuando pidieron un permiso de obra para conectar dos almacenes de datos mediante una tubería, pues otra forma de sabotearlos es hacer una misión subacuática en el río Ankh y cortar esas tuberías. Sabotear las tuberías no es complicado, lo complicado es sumergirte en sus «poco-líquidas-tirando-a-sólidas» aguas. Además, aquí si tienes que «nadar y guardar la ropa», porque como te descuides te la roban de verdad.
 
+\sp
+
 > En realidad nadie se sumerge en el Ankh, solo cavan hasta llegar al fondo, pero si les repites muchas veces lo de sumergirse seguramente no pensarán fuera de la caja y se buscarán la manera de bucear hasta el fondo. Seguro que las locuras que se les ocurran son mucho más divertidas que coger una pala y hacer un hoyo. Si las ves muy desesperadas, ríete de ellas y diles que se pongan a cavar.
 
 XXX
 
+\sinc
+
 ## Si no se han rebelado
+
+\conc
 
 XXX
 

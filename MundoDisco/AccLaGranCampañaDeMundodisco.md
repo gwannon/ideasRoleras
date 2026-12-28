@@ -1156,9 +1156,9 @@ Lo curioso de las gentes de Ankh-Morpork es que es muy imaginativa cuando se mon
 
 > Si a lo largo de este capítulo a alguna de tus jugadoras se le ocurre una consigna chula y la grita para que la plebe la escucha, desde luego no a apaciguarlos, pero dale algunos puntos de suerte por su creatividad. 
 
-Entre los manifestantes podrán ver a Wilbuck dirigiéndolo. Parece que le han escogido como su líder y cada vez que gritar algo la masa enfurecida grita con él enardecidos.
+Entre los manifestantes podrán ver a Wilbuck dirigiéndolos. Parece que le han escogido como su líder y cada vez que gritar algo la masa enfurecida grita con él enardecida.
 
-Si no sospechaban algo, ahora debería quedarle claro a tu mesa, que no la democracia multipersonal, no era el objetivo de Wilbuck, sino saber como piensa la masa y usarlo para derrocar al Patricio y asumir el poder.
+Si no sospechaban algo, ahora debería quedarle claro a tu mesa, que la democracia multipersonal no era el objetivo de Wilbuck, sino saber como piensa la masa y usarlo para derrocar al Patricio y asumir el poder.
 
 
 
@@ -1170,13 +1170,15 @@ Si no sospechaban algo, ahora debería quedarle claro a tu mesa, que no la democ
 
 
 
-### Escena XXX
+### Pepinillos
+
+Las manifestantes están poniéndose en la cabeza pepinillos encurtidos como forma de demostrar que están en contra del nuevo impuesto, así que tus jugadoras deberán conseguir unos pepinillos para poder moverse sin problemas entre la turba. El tema no es conseguir pepinillos, el tema es conseguir un gorro que te permita ponerle un pepinillo encima sin que se caiga cada dos por tres y que no se te escurra la vinagrilla en la cara, que si te cae en los ojos jode un huevo. 
+
+> Y-Voy-A-La-Ruina Escurridizo ya ha montado una franquicia de puestos de pepinillos y sombreros de papel. En realidad, como vendedor de salchichas en bollo ya tenía un buen suministro de pepinillos y está usando sus conocimientos de papiroflexia para convertir las servilletas en sombreros de papel.
 
 XXX
 
-### Escena XXX
-
-XXX
+Si no consiguen un sombrero o no es muy bueno, puedes ponerles la consecuencia que están medio ciegos, porque el vinagre les entra en los ojos.
 
 ### Escena XXX
 
@@ -1208,10 +1210,6 @@ XXX
 
 XXX
 
-### Escena XXX
-
-XXX
-
 
 
 
@@ -1219,10 +1217,6 @@ XXX
 ## Caída del Patricio Vetinari y ascenso del Patricio Moreless
 
 
-
-XXX
-
-### Escena XXX
 
 XXX
 
@@ -1287,7 +1281,11 @@ Lo normal tras los sucesos del capítulo anterior es que tus jugadoras hayan esc
 
 XXX
 
+
+
 ## Cómo está la ciudad
+
+
 
 XXX
 
@@ -1299,7 +1297,11 @@ Wilbuck sabe tanto que puede predecir cualquier cosa y con sus agentes censales,
 
 XXX
 
+
+
 ## Buscando derrocar al Patricio Moreless
+
+
 
 La única manera de derrotarle es acabar con su fuente de poder, los edificios donde se guardan las encuestas y las estadísticas, o como Wilbuck llama, los almacenes de datos.
 
@@ -1309,11 +1311,17 @@ XXX
 
 Tus jugadoras recordarán de cuando pidieron un permiso de obra para conectar dos almacenes de datos mediante una tubería, pues otra forma de sabotearlos es hacer una misión subacuática en el río Ankh y cortar esas tuberías. Sabotear las tuberías no es complicado, lo complicado es sumergirte en sus «poco-líquidas-tirando-a-sólidas» aguas. Además, aquí si tienes que «nadar y guardar la ropa», porque como te descuides te la roban de verdad.
 
+
+
 > En realidad nadie se sumerge en el Ankh, solo cavan hasta llegar al fondo, pero si les repites muchas veces lo de sumergirse seguramente no pensarán fuera de la caja y se buscarán la manera de bucear hasta el fondo. Seguro que las locuras que se les ocurran son mucho más divertidas que coger una pala y hacer un hoyo. Si las ves muy desesperadas, ríete de ellas y diles que se pongan a cavar.
 
 XXX
 
+
+
 ## Si no se han rebelado
+
+
 
 XXX
 
