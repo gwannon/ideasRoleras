@@ -1132,7 +1132,7 @@ Son las típicas manchas que dejan las operadoras de las tuberías de comunicaci
 
 Mientras están fuera de la oficina de Wilbuck haciendo sus cosas de encuestadoras, oirán como Wilbuck grita a pleno pulmón a la calle desde su ventana.
 
-— ¡¡¡El Patricio va a poner un nuevo impuesto del 5 dólares a los pepinillos en vinagre de las salchichas en bollo!!!
+— ¡¡¡El Patricio va a poner un nuevo impuesto de 5 dólares a los pepinillos en vinagre de las salchichas en bollo!!!
 
 En seguida se oirán gritos, pitidos, golpes, orcas alzándose, antorchas encendiéndose, hachas afilándose y más sonidos que claramente señalan que se van a montar unos buenos disturbios.
 
@@ -1182,15 +1182,28 @@ Si no consiguen un sombrero o no es muy bueno, puedes ponerles la consecuencia q
 
 ### Momentos mágicos
 
-Si algo les gusta a los magos de la Universidad Invisible es comer y ese impuesto de los pepinillos es una afrenta a su afición principal.
+Si algo les gusta a los magos de la Universidad Invisible es comer y ese impuesto de los pepinillos es una afrenta a su afición principal. Así que han levantado sus gordos culos de sus sillones y han salido a las calles de la ciudad a quejarse de las políticas fiscales del Patricio Vetinari.
 
-XXX
+Pero claro, los magos no hacen las cosas como el resto de mortales, si no, no serían magos. Así que han empezado a hacer de las suyas y la magia está desbocada por toda la ciudad.
 
 
 
 > Como todo el mundo sabe, les gusta tanto comer y beber que la forma más normal de muerte de un mago es morir envenenado, por empacho, por cirrosis alcohólica o por alergias alimentarias. Como los magos tienen el privilegio de que su alma solo se la puede llevar la MUERTE, esta se pasa en día en banquetes, lo que está afectando a su línea, porque comer come poco, pero picar entre horas pica entre horas mucho.
 
-XXX
+Los magos van a empezar a lanzar hechizos a diestro y siniestro con diferentes y locos efectos por toda la ciudad sin ningún tipo de objetivo o control. Tus jugadores van a sufrir alguno de estos hechizos. 
+
+|1d6|Hechizo|
+|---|---|
+|1|XXX|
+|2|XXX|
+|3|XXX|
+|4|XXX|
+|5|XXX|
+|6|XXX|
+
+Puedes tirarlo al azar o buscar el que mejor se adapte a tus jugadoras o incluso inventarte los tuyos. También pueden afectar a otros personajes que aparezcan.
+
+Esta escena no es una escena en sí misma, sino que puedes meterlo en otras escenas cuando creas que puede quedar divertido y molón. 
 
 > Wilbuck había estimado que un 97,5% de los magos iban a secundar los tumultos si el impuesto afectaba a los pepinillos. Como en la universidad hay 100 magos, la Esta-lística ha dejado sin piernas a uno de los magos para que los números cuadren y ahora mismo hay por las calles de la ciudad unas piernas con unos pantalones morados con estrellas de 5 puntas andando a trompicones por la ciudad.
 
@@ -1274,7 +1287,7 @@ Pasan muchas cosas en este capítulo, así que las posibilidades de momentos est
 
 **Incendio en el orfanato:** El orfanato de la ciudad está quemándose y los huérfanos han conseguido escapar de las llamas. Sin embargo, están gritando de terror, la pequeña Timotea se ha quedado dentro. La _campaña_ con forma de niña se acercará a tu jugadora y le dirá que Timoteo se ha quedado dentro del orfanato y alguien tiene que entrar a salvarlo mientras unas lagrimillas le caen de sus lastimeros ojillos. Timoteo es el perro mascota de los huérfanos, un pastor ejeño gigantesco y muy bobalicón. Tu jugadora tendrá que entrar dentro de un edificio en llamas y salvar a un perro que podría usar de montura. Cuando salga con el perro, este le lamerá la cara en agradecimiento y los niños lo abrazarán haciendo piña. Sí tu jugadora tiene el corazón negro como la pez y no se emociona, aparecerá alguien que le dará algún tipo de recompensa, más allá de saber que has hecho lo que debías y el agradecimiento de unas niñas y su gran can.
 
-**Hipopótamos** Los hipopótamos sagrados de la iglesia de los vástagos del río azul se han escapado de su corral anfibio huyendo del fuego. Su cuidadora le dice a tu jugadora que si consigue montarse y cabalgar el alfa de la manada y llevarlo a un sitio seguro en el río, el resto le seguirán, podrán escapar del fuego y no mataran a ninguna ankhmorkporkiana en su huida.
+**Hipopótamos** Los hipopótamos sagrados de la iglesia de los vástagos del río azul se han escapado de su corral anfibio huyendo del fuego. Su cuidadora le dice a tu jugadora que si consigue montarse y cabalgar el alfa de la manada y llevarlo a un sitio seguro en el río, el resto le seguirán, podrán escapar del fuego y no matarán a ninguna ankhmorkporkiana en su huida.
 
 **Tortugas:** Una pequeña tortuga huye de los disturbios e incendios. Está en mitad de la calle y se mueve extremadamente lenta. Si alguien no la protege, acabará aplastada, quemada o en un caldero de sopa. Puedes que sea una simple tortuga o un dios menor (guiño, guiño, patada, patada, no digas más).
 
