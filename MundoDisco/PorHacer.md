@@ -1,6 +1,47 @@
+### Pepinillos
+
+Las manifestantes están poniéndose en la cabeza pepinillos encurtidos como forma de demostrar que están en contra del nuevo impuesto, así que tus jugadoras deberán conseguir unos pepinillos para poder moverse sin problemas entre la turba. El tema no es conseguir pepinillos, el tema es conseguir un gorro que te permita ponerle un pepinillo encima sin que se caiga cada dos por tres y que no se te escurra la vinagrilla en la cara, que si te cae en los ojos jode un huevo. 
+
+> Y-Voy-A-La-Ruina Escurridizo ya ha montado una franquicia de puestos de pepinillos y sombreros de papel. En realidad, como vendedor de salchichas en bollo ya tenía un buen suministro de pepinillos y está usando sus conocimientos de papiroflexia para convertir las servilletas en sombreros de papel.
+
+XXX
+
+Si no consiguen un sombrero o no es muy bueno, puedes ponerles la consecuencia que están medio ciegos, porque el vinagre les entra en los ojos.
+
 ### Escena XXX
 
 XXX
+
+### Parada técnica
+
+La turba es muy tonta, por eso están todo el rato gritando consignas, para recordar por qué estaban enfadados y contra qué se habían levantado. Pero, de repente, todo se ha parado y han dejado de gritar, ha pasado una mama patita con sus patitos, todo supercuqui, y se han quedado callados y mirando abobados. El tema es que estas cosas son como los motores viejos si se paran, luego les cuesta arrancar (los motores nuevos directamente no arrancan). 
+
+Tus jugadoras se han quedado atrapadas entre el gentío en una calle estrecha y no pueden ni moverse ni para adelante, ni para atrás. Alguien va a tener que, figuradamente, bajarse, sacar la manivela y arrancar el motor de la turba. Así que deberían buscar una nueva consigna para poner el motor de la turba en marcha. Algo pegadizo, que suene bien y sobre todo que rime.
+
+> Las cosas que riman son verdad, eso es una ley universal. 
+
+Pueden tratar de recordar las antiguas consignas, pero como no les has dicho lo que estaban gritando, tendrán que inventárselas igual.
+
+Si lo consiguen, la turba seguirá hacia el palacio, pero si no lo consiguen puede haber consecuencias XXX
+
+\sp
+
+\sinc
+
+## … y saqueos
+
+\conc
+
+Ya han llegado al palacio patricial, donde se acumulan muchas manifestantes antes sus puertas. Gritan consignas como «XXX» o como «XXX». XXX
+
+XXX
+
+Es un buen momento para recordarles las pintas que tienen tus jugadoras ahora mismo y el resto de manofestantes:
+
+* Sombrero chorreando de vinagre con un pepinillo encurtido encima.
+* Una horca en una mano con un perrito caliente pinchado.
+* Antorcha en la otra con la que asan su salchicha en bollo. 
+* XXX
 
 ### Escena XXX
 
