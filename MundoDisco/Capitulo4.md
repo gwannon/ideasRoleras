@@ -167,7 +167,7 @@ Tus jugadoras se han quedado atrapadas entre el gentío en una calle estrecha y 
 
 Pueden tratar de recordar las antiguas consignas que gritaban, pero como no les has dicho lo que estaban gritando, tendrán que inventárselas igual.
 
-Si lo consiguen, la turba seguirá hacia el palacio e incluso les llevan en volandas por su gran ingenio. Pero si no lo consiguen puede haber consecuencias, desde XXX
+Si lo consiguen, la turba seguirá hacia el palacio e incluso les llevan en volandas por su gran ingenio. Pero si no lo consiguen puede haber consecuencias, desde que les roben algo importante entre el tumulto, hasta las consignas sean tan malas que la turba se deshaga y tengas que buscar otra turba enfurecida.
 
 \sp
 
@@ -222,6 +222,11 @@ XXX
 ### El nuevo Patricio Moreless
 
 XXX
+
+```
+Esta leche está pasada —dijo Om —. Dicen que Efebia es una democracia, ¿no? Pues a esta leche se le debería permitir votar.
+```
+**Om, tortuga/dios**
 
 \sp
 

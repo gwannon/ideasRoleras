@@ -11,22 +11,6 @@
 
 ---
 
-### Parada técnica
-
-La turba es muy tonta, por eso están todo el rato gritando consignas, para recordar por qué estaban enfadados y contra qué se habían levantado. Pero, de repente, todo se ha parado y han dejado de gritar, ha pasado una mama patita con sus patitos, todo supercuqui, y se han quedado callados y mirando abobados.
-
-El tema es que estas cosas son como los motores viejos, si se paran, luego les cuesta arrancar (los motores nuevos directamente no arrancan). 
-
-Tus jugadoras se han quedado atrapadas entre el gentío en una calle estrecha y no pueden ni moverse ni para adelante, ni para atrás. Alguien va a tener que, figuradamente, bajarse, sacar la manivela y arrancar el motor de la turba. Así que deberían buscar una nueva consigna para poner el motor de la turba en marcha. Algo pegadizo, que suene bien y sobre todo que rime.
-
-> Las cosas que riman son verdad, eso es una ley universal inmutable. Ni los campos mágicos de Mundodisco, ni la narración le afectan. 
-
-Pueden tratar de recordar las antiguas consignas que gritaban, pero como no les has dicho lo que estaban gritando, tendrán que inventárselas igual.
-
-Si lo consiguen, la turba seguirá hacia el palacio e incluso les llevan en volandas por su gran ingenio. Pero si no lo consiguen puede haber consecuencias, desde XXX
-
----
-
 \sinc
 
 ## … y saqueos
