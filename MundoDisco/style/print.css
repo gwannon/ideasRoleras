@@ -266,7 +266,7 @@ ul, ol {
 
 table {
   border-collapse: collapse;
-  font-size: 0.85em;
+  font-size: 1em;
 }
 
 table td,
@@ -280,13 +280,14 @@ table thead th {
 }
 
 table thead tr {
-  background-color: var(--color-primary);
+  background-color: var(--color-tertiaire);
   color: var(--color-secondary);
 }
 
 
 table tbody tr:nth-child(even) {
-  background-color: var(--color-tertiaire);
+  background-color: var(--color-quaternary);
+  color: var(--color-secondary);
 }
 
 img {

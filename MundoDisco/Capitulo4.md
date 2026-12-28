@@ -124,24 +124,38 @@ Pero claro, los magos no hacen las cosas como el resto de mortales, si no, no se
 
 Los magos van a empezar a lanzar hechizos a diestro y siniestro con diferentes y locos efectos por toda la ciudad sin ningún tipo de objetivo o control. Tus jugadores van a sufrir alguno de estos hechizos. 
 
-|1d6|Hechizo|
+\sinc
+
+&nbsp;
+
+|1d8|Hechizo|
 |---|---|
-|1|XXX|
+|1|**Te conviertes en un pepinillo.** Sin brazos, sin piernas, solo tu cara formada por las arrugas del pepinillo.|
 |2|XXX|
 |3|XXX|
 |4|XXX|
 |5|XXX|
 |6|XXX|
+|7|XXX|
+|8|XXX|
+
+&nbsp;
+
+\conc
 
 Puedes tirarlo al azar o buscar el que mejor se adapte a tus jugadoras o incluso inventarte los tuyos. También pueden afectar a otros personajes que aparezcan.
 
-Esta escena no es una escena en sí misma, sino que puedes meterlo en otras escenas cuando creas que puede quedar divertido y molón. 
+Esta escena no es una escena en sí misma, sino que puedes meterlo en otras escenas cuando creas que puede quedar divertido y molón. [* XXX MIRAR REGLAS DE MAGIA PARA ESCRIBIR COMO DESHACER EL HECHIZO *]
 
 > Wilbuck había estimado que un 97,5% de los magos iban a secundar los tumultos si el impuesto afectaba a los pepinillos. Como en la universidad hay 100 magos, la Esta-lística ha dejado sin piernas a uno de los magos para que los números cuadren y ahora mismo hay por las calles de la ciudad unas piernas con unos pantalones morados con estrellas de 5 puntas andando a trompicones por la ciudad.
 
 ### Parada técnica
 
-La turba es muy tonta, por eso están todo el rato gritando consignas, para recordar por qué estaban enfadados y contra qué se habían levantado. Pero, de repente, todo se ha parado y han dejado de gritar, ha pasado una mama patita con sus patitos, todo supercuqui, y se han quedado callados y mirando abobados. El tema es que estas cosas son como los motores viejos, si se paran, luego les cuesta arrancar (los motores nuevos directamente no arrancan). 
+La turba es muy tonta, por eso están todo el rato gritando consignas, para recordar por qué estaban enfadados y contra qué se habían levantado. Pero, de repente, todo se ha parado y han dejado de gritar, ha pasado una mama patita con sus patitos, todo supercuqui, y se han quedado callados y mirando abobados.
+
+\sp
+
+El tema es que estas cosas son como los motores viejos, si se paran, luego les cuesta arrancar (los motores nuevos directamente no arrancan). 
 
 Tus jugadoras se han quedado atrapadas entre el gentío en una calle estrecha y no pueden ni moverse ni para adelante, ni para atrás. Alguien va a tener que, figuradamente, bajarse, sacar la manivela y arrancar el motor de la turba. Así que deberían buscar una nueva consigna para poner el motor de la turba en marcha. Algo pegadizo, que suene bien y sobre todo que rime.
 
