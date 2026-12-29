@@ -1154,7 +1154,7 @@ Lo curioso de las gentes de Ankh-Morpork es que es muy imaginativa cuando se mon
 
 Entre los manifestantes podrán ver a Wilbuck dirigiéndolos. Parece que le han escogido como su líder y cada vez que gritar algo la masa enfurecida grita con él enardecida. En nada desaparecerá entre el tumulto y si no se dan prisa, lo perderán a él y la oportunidad de saber que planea.
 
-Si no sospechaban algo, ahora debería quedarle claro a tu mesa, que la democracia multipersonal no era el objetivo de Wilbuck. 
+Si no se olían algo, debería quedarle ya claro a tu mesa que el objetivo de Wilbuck no era la democracia multipersonal. 
 
 
 
@@ -1182,7 +1182,7 @@ Lo divertido es que esto es una ciudad medieval donde cada barrio es un gremio y
 
 Realmente, la mejor opción es un casco prusiano con el pincho arriba perfecto para clavar el pepinillo, pero esa opción solo es viable si encuentran una tienda de productos de Überwald o algunos es descendiente de überwaldeses.
 
-Si no consiguen un sombrero o no es muy bueno, puedes ponerles la consecuencia de que están medio ciegos, porque el vinagre les entra en los ojos. Otra opción es que vayan totalmente ridículos y sea difícil tomarles en serio.
+Si no consiguen un sombrero o es muy malo, ponles la consecuencia de que están medio ciegos, porque el vinagre les entra en los ojos. Otra opción es que vayan muy ridículos y sea difícil tomarles en serio.
 
 
 
