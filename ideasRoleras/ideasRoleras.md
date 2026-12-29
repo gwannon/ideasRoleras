@@ -810,3 +810,7 @@ El primero es el _paraguas alcahueto_, bajo el cual si alguna pareja se refugia 
 Un generador de misiones para viajeros a través del tiempo. Tiras en diferentes tablas y te pueden salir opciones muy locas. Por ejemplo, un grupo de PJ deben robar la primera guitarra de Taylor Swift y así convierta en la doctora que curo una futura plaga mortal.
 
 O recoger las manzanas del manzano sobre las que hecho la siesta Newton para que no se quede tonto y en vez de descubrir solo la gravedad, descubra también como viajar a la velocidad de la luz.
+
+### Ibañez-borg
+
+Un Morkborg en el mundo de Ibañez con versiones chungas de los personajes clásicos de Ibañez. Sacado del vídeo de [noticias roleras 2026](https://www.youtube.com/watch?v=nRejUyZreFY) de Rolerøs no representativøs.
