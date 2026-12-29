@@ -1205,27 +1205,40 @@ Los magos van a empezar a lanzar hechizos a diestro y siniestro con diferentes y
 |1d8|Hechizo|
 |---|---|
 |1|**Te conviertes en un pepinillo.** Sin brazos, sin piernas, solo tu cara formada por las arrugas del pepinillo.|
-|2|XXX|
-|3|XXX|
+|2|**XXX.** XXX|
+|3|**XXX.** XXX|
 |4|**Solo puedes decir la palabra pepinillos.** En realidad el hechizo no le ha afectado a la jugadora, sino al resto del universo que solo le oyen decir pepinillos, ella habla con total normalidad. Cómo directora tendrás que informar al resto de la mesa de que solo le entienden decir pepinillos, mientras que le dices a la jugadora que no le ha pasado nada y que no nota nada raro.|
-|5|XXX|
-|6|XXX|
-|7|XXX|
-|8|**Tus pantalones ahora son morados y con estrellas blancas de 5 puntas.** Sigue leyendo y sabrás qué ha pasado. Pero esto puede tener implicaciones para futuras aventuras muy importantes.|
 
 
 
 
+
+
+
+|1d8|Hechizo|
+|---|---|
+|5|**Una nube de tormenta se forma sobre tu cabeza y te sigue.** Sí, es muy de dibujos animados, pero en realidad es que es una putada, vas mojado, recibes descargas eléctricas, la nube delata tu posición y lo peor de todo, todo el mundo cree que estás enfadado y triste.|
+|6|**¡Bola de fuego!** Coge unos de tus manuales del jugador de D&D, ábrelo en la sección de magia y aplica un hechizo al azar. Sí te miran raro tus jugadoras, diles que se ha abierto una mini-grieta temporal entre su dimensión y Forgotten Realms. Y no lo niegues, por muy indie que seas, tienes manuales de D&D.|
+|7|**Mímico.** Aparece un mímico y te ataca. Cúrratelo y que sea algo divertido como una mantequera o una marmita. Sí, cierto, son ejemplos aburridos para que no los trates de usar. Llevamos 4 capítulos, ya deberías haber aprendido algo de cómo meter cosas divertidas en tus sesiones.|
+|8|**Tus pantalones ahora son morados y con estrellas blancas de 5 puntas.** Sigue leyendo y sabrás qué ha pasado. Pero esto puede tener implicaciones muy importantes para futuras aventuras.|
+
+
+
+
+
+> Wilbuck había estimado que un 97,5% de los magos iban a secundar los tumultos si el impuesto afectaba a los pepinillos. Como casualmente en la universidad hay 100 magos, el octarino que hay en el ambiente de la universidad y el poder de la Esta-lística han dejado sin piernas a uno de los magos para que los porcentajes cuadren. Ahora mismo hay por las calles de la ciudad unas piernas con unos pantalones morados con estrellas de 5 puntas andando a trompicones y tropezándose con todo. Si hubiera habido más magos, seguramente no hubiera pasado nada porque a la magia se le dan muy mal las matemáticas. Todo parecido con la película Onward es pura coincidencia.
 
 Puedes tirarlo al azar o buscar el que mejor se adapte a tus jugadoras o incluso inventarte los tuyos. También pueden afectar a otros personajes que aparezcan.
 
-Esta escena no es una escena en sí misma, sino que puedes meterlo en otras escenas cuando creas que puede quedar divertido y molón. 
+La duración del hechizo debería ser hasta el final del capítulo, pero mi consejo es que sea hasta que deje de ser divertido o seos olvide. Lo bonito de todo esto es que conociendo a tus jugadoras será divertido y no se olvidará en años y seguramente que saldrá algún mote gracioso que alguien arrastrará toda la vida. 
 
-> Wilbuck había estimado que un 97,5% de los magos iban a secundar los tumultos si el impuesto afectaba a los pepinillos. Como casualmente en la universidad hay 100 magos, el octarino que hay en el ambiente de la universidad y el poder de la Esta-lística han dejado sin piernas a uno de los magos para que los porcentajes cuadren. Ahora mismo hay por las calles de la ciudad unas piernas con unos pantalones morados con estrellas de 5 puntas andando a trompicones y tropezándose con todo. Si hubiera habido más magos, seguramente no hubiera pasado nada porque a la magia se le dan muy mal las matemáticas. Todo parecido con la película Onward es pura coincidencia.
+Esta escena no es una escena en sí misma, sino que puedes meterlo en otras escenas cuando creas que puede quedar divertido y molón. 
 
 ### Parada técnica
 
 La turba es muy tonta, por eso están todo el rato gritando consignas, para recordar por qué estaban enfadados y contra qué se habían levantado. Pero, de repente, todo se ha parado y han dejado de gritar, ha pasado una mama patita con sus patitos, todo supercuqui, y se han quedado callados y mirando abobados.
+
+
 
 El tema es que estas cosas son como los motores viejos, si se paran, luego les cuesta arrancar (los motores nuevos directamente no arrancan). 
 
@@ -1236,8 +1249,6 @@ Tus jugadoras se han quedado atrapadas entre el gentío en una calle estrecha y 
 Pueden tratar de recordar las antiguas consignas que gritaban, pero como no les has dicho lo que estaban gritando, tendrán que inventárselas igual.
 
 Si lo consiguen, la turba seguirá hacia el palacio e incluso les llevan en volandas por su gran ingenio. Pero si no lo consiguen puede haber consecuencias, desde que les roben algo importante entre el tumulto, hasta las consignas sean tan malas que la turba se deshaga y tengas que buscar otra turba enfurecida.
-
-
 
 
 
