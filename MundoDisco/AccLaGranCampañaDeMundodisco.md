@@ -1256,17 +1256,20 @@ Si lo consiguen, la turba seguirá hacia el palacio e incluso les llevan en vola
 
 
 
-Ya han llegado al palacio patricial, donde se acumulan muchas manifestantes antes sus puertas. Hay tanta gente que las puertas están a punto de ceder, mientras la guardia trata de contenerles.
+Ya han llegado al palacio patricial, donde se acumulan muchas manifestantes antes sus puertas. Hay tanta gente que las puertas están a punto de ceder, mientras la guardia trata de contenerles. Aupado entre la gente está Wilbuck que sigue soltando soflamas revolucionarias. 
 
-XXX
+De repente caen las puertas y la turba entra en el palacio como cuando se rompa una presa y sale el agua retenida en ella. Si se fijan en la torre principal, se ve como una figura corre la cortina de una ventana. Seguramente será el patricio Vetinari viendo la que se le viene encima. Realmente, es el mayordomo del patricio que está pensando a ver quien va a limpiar todo este estropicio, pero claro nadie piensa en la gente que limpia los estropicios que hacen las jugadoras allí por donde pasan.
 
-Es un buen momento para recordarles las pintas que tienen tus jugadoras ahora mismo y el resto de manifestantes:
+> Si te quieres poner narrativo, puedes narrarles como el olor a mucha humanidad, muy junta, haciendo mucho esfuerzo y sin ducharse durante mucho tiempo empieza a ser ya algo sólido, tan sólido que más que olerlo, lo degustas con tus papilas gustativas. Si a eso le sumas el olor a vinagre, esto es un festival para los sentidos.
+
+Antes de empezar esta nueva serie de escenas, es un buen momento para recordarles las pintas que tienen tus jugadoras ahora mismo y el resto de manifestantes:
 
 * Sombrero ridículo chorreando de vinagre con un pepinillo encurtido encima.
 * Una horca en una mano con un perrito caliente pinchado.
 * Antorcha en la otra con la que asan su salchicha en bollo.
-* Algunos puede que lleve unos ridículos pantalones morados con estrellas blancas de 5 puntas.
-* XXX
+* Algunos puede que lleve unos ridículos pantalones morados con estrellas blancas de 5 puntas, tengan la cabeza atrapada dentro de la boca un mímico en forma de mesa camilla o estén repartiendo dulces típicos de Borogravia.
+
+En cada escena iremos visitando una estancia del palacio, no importa cuál sea simplemente déjales decir hacia donde quiere ir y luego adapta la escena a la habitación. Estén donde estén, en la siguiente parte estarán en la planta baja de la torre del homenaje del palacio. 
 
 ### Escena XXX
 
