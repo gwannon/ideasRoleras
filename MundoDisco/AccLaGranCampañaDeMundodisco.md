@@ -1281,11 +1281,17 @@ XXX
 
 Recuerda que lo roben tendrán que llevarlo todo el tiempo. Si han robado las alfombrillas de baño del patricio, pues irán cargados con ellas hasta el final del capítulo.
 
-### Escena XXX
+### Una cena de picoteo
+
+La turba ha encontrado la despensa y la bodega y están trayendo todo lo que pueden a la habitación actual. Han retirado muebles, sillones y han dejado en el centro solo mesas, donde dejan la bebida y la comida. Es un auténtico banquete.
 
 XXX
 
-### Escena XXX
+### Martillo de demolición 
+
+Un grupo de asaltantes ha traído picos y palas y están buscando el tesoro del Patricio. En algún sitio tiene que haber una sala secreta o una caja fuerte donde el patricio guarde las pingües ganancias de su impuesto a los pepinillos.
+
+Están golpeando y tirando paredes abajo, sin ningún tipo de plan o estrategia y podrían hasta derribar partes del palacio.
 
 XXX
 
