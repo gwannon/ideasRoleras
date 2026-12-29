@@ -170,15 +170,17 @@ No deberían sospechar que los almacenes estén contaminando el río, pero puede
 
 Volvemos a las calles de Ankh-Morpork, así que si no has gastado todos los momentos estelares de Capítulo 1, puedes usarlos en este capítulo de nuevo. Aun así aquí tienes algunos momentos estelares nuevos para que los uses con tu mesa:
 
+[![Puesto del mercado](./images/puesto-mercado.png "Puesto del mercado")](https://pixabay.com/es/illustrations/mercado-puesto-tienda-frutas-7173675/ "Puesto del mercado")
+
 **Comida callejera:** La _campaña_ va a buscar la manera de que tu jugadora haga **un descubrimiento gastronómico increíble**. Por ejemplo, haciendo que tu maga (aprovechando un desastre mágico) prenda mágicamente sin querer algún puesto de comida y cree algún tipo de comida deliciosa, como patatas asadas rellenas de queso y bacón. O quizás al frenar un caballo desbocado que tiraba de un carro llevo de toneles, acabe mezclando vodka del Eje y restos de naranjas. Sea como sea, lo divertido es que le dejes a la jugadora ponerle nombre como el «paquecón» (PAtata+QUEso+baCÓN) o «Naranjada ejeña». Si puedes, en siguientes sesiones haz que estos platos y bebidas sean recurrentes en la partida con gente hablando sobre ellos, comiéndolos, bebiéndolos o pidiéndolos delante suyo. Y si reclaman su autoría, nadie les crea.
 
 **Por poderes:** Mientras piden los permisos de obra, tu jugadora se tropieza con una burócrata despistada (encarnada por la _campaña_) que lleva montones de documentos. Se caen todos los papeles y se mezclan al recogerlos. De alguna manera tu jugadora ahora tiene un **permiso especial muy divertido y altamente ridículo**. Quizás ahora puede literalmente, no figuradamente, hacer de «abogado del diablo», se ha inscrito en el gremio de mendigas, tiene permiso para ejercer la cabezología (sea lo que sea eso) en la ciudad o tiene derecho a cobrar un 1% de impuesto por cada «paquecón» que se venda en la ciudad.
 
-**Deslizaplancher:** La chavalada que vive a la orilla del Ankh ha creado **su propio deporte, el «deslizaplancher»**, muy parecido al «skateboard». Cogen unas planchas de madera, las ponen sobre el agua y se impulsan dando zancadas contra el agua.
-
 \sp
 
- No necesitan ruedas en sus tablas, porque la espesa agua no permiten que se hunda y que avance dando impulso con un pie. Hacen toca clase de trucos y usan las pequeñas olas y rápidos del río (bueno son casi más dunas que olas) para hacer saltos y piruetas. Déjale a tu jugadora que se luzca antes las jóvenes y atónitas «deslizaplanchers» con sus piruetas y trucos sacando unas tiradas de pura suerte. Corearán su nombre, le pondrán un mote y le dirán que es un «vieja escuela».
+**Deslizaplancher:** La chavalada que vive a la orilla del Ankh ha creado **su propio deporte, el «deslizaplancher»**, muy parecido al «skateboard». Cogen unas planchas de madera, las ponen sobre el agua y se impulsan dando zancadas contra el agua.
+
+No necesitan ruedas en sus tablas, porque la espesa agua no permiten que se hunda y que avance dando impulso con un pie. Hacen toca clase de trucos y usan las pequeñas olas y rápidos del río (bueno son casi más dunas que olas) para hacer saltos y piruetas. Déjale a tu jugadora que se luzca antes las jóvenes y atónitas «deslizaplanchers» con sus piruetas y trucos sacando unas tiradas de pura suerte. Corearán su nombre, le pondrán un mote y le dirán que es un «vieja escuela».
 
 Y si puedes usar los momentos estelares del Capítulo 1, pues también puedes usar sus cameos. Y adicionalmente esos son los cameos que puedes meter en este capítulo:
 

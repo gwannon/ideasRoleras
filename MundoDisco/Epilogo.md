@@ -57,7 +57,8 @@ Estoy usando imágenes con licencia CC y siguiendo la licencia paso a atribuirla
 * [Havelock Vetinari](https://www.deviantart.com/azany/art/Havelock-Vetinari-471135049) por [Azany](https://www.deviantart.com/azany/)
 * [Antorchas](https://www.magnific.com/free-vector/hands-holding-medieval-torches_395245795.htm) por [upklyak](https://www.magnific.com/author/upklyak) 
 * [Horca](https://www.magnific.com/free-vector/garden-farm-worker-tools-set_419127791.htm) por [upklyak](https://www.magnific.com/author/upklyak) 
-* [Fuego](https://www.magnific.com/free-vector/fire-sparks-flying-black-background_402878551.htm) por [upklyak](https://www.magnific.com/author/upklyak) 
+* [Fuego](https://www.magnific.com/free-vector/fire-sparks-flying-black-background_402878551.htm) por [upklyak](https://www.magnific.com/author/upklyak)
++ [Puesto del mercado](https://pixabay.com/es/illustrations/mercado-puesto-tienda-frutas-7173675/) por [anaterate](https://pixabay.com/es/users/anaterate-2348028/)
 
 Si hay algún error o se me ha colado alguna imagen hecha con IA generativa, hacédmelo saber para corregirlo.
 
