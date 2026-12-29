@@ -1196,7 +1196,7 @@ Pero claro, los magos no hacen las cosas como el resto de mortales, si no, no se
 
 > Como todo el mundo sabe, les gusta tanto comer y beber que la forma más normal de muerte de un mago es morir envenenado, por empacho, por cirrosis alcohólica o por alergias alimentarias. Como los magos tienen el privilegio de que su alma solo se la puede llevar la MUERTE, esta se pasa en día en banquetes, lo que está afectando a su línea, porque comer come poco, pero picar entre horas pica entre horas mucho.
 
-Los magos van a empezar a lanzar hechizos a diestro y siniestro con diferentes y locos efectos por toda la ciudad sin ningún tipo de objetivo o control. Tus jugadores van a sufrir alguno de estos hechizos. 
+Los magos van a empezar a lanzar hechizos a diestro y siniestro con diferentes y locos efectos por toda la ciudad sin ningún tipo de objetivo o control y lo peor es que mucho están medios borrachos y están pifiando mucho de sus hechizos. Tus jugadores van a sufrir alguno de esos hechizos. 
 
 
 
@@ -1205,8 +1205,8 @@ Los magos van a empezar a lanzar hechizos a diestro y siniestro con diferentes y
 |1d8|Hechizo|
 |---|---|
 |1|**Te conviertes en un pepinillo.** Sin brazos, sin piernas, solo tu cara formada por las arrugas del pepinillo.|
-|2|**XXX.** XXX|
-|3|**XXX.** XXX|
+|2|**Cambio de estado.** Tienes dos opciones y puedes elegir la que quieras o ambas. O pasas a estar gaseoso, líquido o demasiado sólido o aparecerás temporalmente en otro país y volverás con souvenirs de ese sitio. Es feo irte a otro país y no traer recuerdos y dulces típicos para todos.|
+|3|**No pasa nada.** Díselo así a tu jugadora «Pues curiosamente no pasa nada». Deja que su imaginación haga el resto y síguele el rollo.|
 |4|**Solo puedes decir la palabra pepinillos.** En realidad el hechizo no le ha afectado a la jugadora, sino al resto del universo que solo le oyen decir pepinillos, ella habla con total normalidad. Cómo directora tendrás que informar al resto de la mesa de que solo le entienden decir pepinillos, mientras que le dices a la jugadora que no le ha pasado nada y que no nota nada raro.|
 
 
