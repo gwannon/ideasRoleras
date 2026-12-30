@@ -40,12 +40,12 @@ Al enfrentarnos a una situación con posibilidades de fallar, debes hacer una ti
 
 |Resultado|Efecto|
 |---|---|
-|<= 0|Fallo + etiqueta - permanente|
-|1-2|Fallo + etiqueta - temporal|
+|<= 0|Fallo + etiqueta negativa permanente|
+|1-2|Fallo + etiqueta negativa temporal|
 |3|Fallo|
-|4|Éxito + etiqueta - temporal|
+|4|Éxito + etiqueta negativa temporal|
 |5-6|Éxito|
-|>= 7|Éxito + etiqueta + temporal|
+|>= 7|Éxito + etiqueta positiva temporal|
 
 Puedes conseguir bonos aplicando las diferentes etiquetas de tu personaje, como su profesión o sus aficiones. Deben tener sentido en la situación en la que este, otorgándole cada etiqueta +1 a la tirada. El DJ puede aplicar también etiquetas que le otorguen más positivos y etiquetas que den bonos negativos de -1 como por ejemplo, cansado o atado.
 
