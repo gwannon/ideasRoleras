@@ -203,7 +203,9 @@ Antes de empezar esta nueva serie de escenas, es un buen momento para recordarle
 * Antorcha en la otra con la que asan su salchicha en bollo.
 * Algunos puede que lleve unos ridículos pantalones morados con estrellas blancas de 5 puntas, tengan la cabeza atrapada dentro de la boca un mímico en forma de mesa camilla o estén repartiendo dulces típicos de Borogravia.
 
-En cada escena iremos visitando una estancia del palacio, no importa cuál sea simplemente déjales decir hacia donde quiere ir y luego adapta la escena a la habitación. Estén donde estén, en la siguiente parte estarán en la planta baja de la torre del homenaje del palacio. 
+En cada escena iremos visitando una estancia del palacio, no importa cuál sea simplemente déjales decir hacia donde quiere ir y luego adapta la escena a la habitación y que se diviertan viendo que aparece al abrir una puerta e interactuen con lo que sea. Son situaciones divertidas, para echarse simplemente unas risas y dejarles hacer sus cosas, mientras ocurre una situación loca y desternillante.
+
+Estén donde estén del palacio, en la siguiente parte estarán en la planta baja de la torre del homenaje del palacio. 
 
 ### Por fin algo que saquear
 
@@ -211,7 +213,12 @@ De normal el mobiliario y la decoración del palacio son tremendamente sobrios, 
 
 XXX
 
-Recuerda que lo roben tendrán que llevarlo todo el tiempo. Si han robado las alfombrillas de baño del patricio, pues irán cargados con ellas hasta el final del capítulo.
+Recuerda que lo roben tendrán que llevarlo todo el tiempo. Si han robado las alfombrillas de baño del patricio, que lo harán, pues irán cargados con ellas hasta el final del capítulo.
+
+```
+¡Swiper, no robes!
+```
+**Dora, la exploradora**
 
 ### Una cena de picoteo
 
@@ -226,6 +233,20 @@ Un grupo de asaltantes ha traído picos y palas y están buscando el tesoro del 
 Están golpeando y tirando paredes abajo, sin ningún tipo de plan o estrategia y podrían hasta derribar partes del palacio.
 
 XXX
+
+\sp
+
+### Día de puertas abiertas
+
+Ankh-Morpork está lleno de jetas, aunque ellos prefieren llamarse emprendedoras. Así que una de esas emprendedoras ya ha montado un día de puertas abiertas para vender o alquilar el palacio patricial.
+
+XXX
+
+### Freetour
+
+Hace ya años de la visita de Dosflores, el primer turista de Ankh-Morpork, pero el Patricio Vetinari voy el potencial el turismo para sacar dinero y alienar a los habitantes. Así que hace ha montado un tour turístico que lleva a los turistas por las partes más importantes del palacio.
+
+Tus jugadoras se van a encontrar a un grupo de personas con ropas raras, cámaras XXX y bolsas de compras, siguiendo a un afable personaje que no para de señalar y hablar con una banderola que pone «Tour por el palacio de Patricio» y una lata que pone «Propinas».
 
 \sp
 
