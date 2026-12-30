@@ -6,6 +6,21 @@ Basado en una idea de que se les ocurrió a [Pau Blackonion](https://bsky.app/pr
 
 XXX
 
+[![Sello de Pergeñado con Inteligencia humana por Ángel G. Ropero](./images/pergenado.png 'Sello de Pergeñado con Inteligencia humana por Ángel G. Ropero')](https://bsky.app/profile/angelgropero.bsky.social 'Sello de Pergeñado con Inteligencia humana por Ángel G. Ropero')
+
+## Mermelada rolera de Seppu 2027
+
+Creado para la [Mermelada rolera de Seppu 2027](XXX) organizada por [Rolerøs No Representativøs](https://rolerosnorepresentativos.itch.io/).
+
+Ingredientes usados en este juego de rol:
+
+* **Ingredientes temáticos:** XXX
+* **Ingredientes mecánicos:** XXX
+
+## Agradecimientos
+
+* [Pau Blackonion](https://bsky.app/profile/blackonion.bsky.social) y a Carlos Z por esa genial idea.
+
 ## Licencia
 
 IBAN̈EZ BORG is an independent production by [Gwannon](https://gwannon.com) and is not affiliated with Ockult Örtmästare Games or Stockholm Kartell. It is published under the [MÖRK BORG Third Party License](https://morkborg.com/license/).
