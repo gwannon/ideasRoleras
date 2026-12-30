@@ -213,7 +213,7 @@ De normal el mobiliario y la decoración del palacio son tremendamente sobrios, 
 
 XXX
 
-Recuerda que lo roben tendrán que llevarlo todo el tiempo. Si han robado las alfombrillas de baño del patricio, que lo harán, pues irán cargados con ellas hasta el final del capítulo.
+Recuerda que lo que roben tendrán que llevarlo todo el tiempo. Si han robado las alfombrillas de baño del patricio, que lo harán, pues irán cargados con ellas hasta el final del capítulo.
 
 ```
 ¡Swiper, no robes!
