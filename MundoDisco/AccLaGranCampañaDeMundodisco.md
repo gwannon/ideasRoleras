@@ -1279,22 +1279,18 @@ Estén donde estén del palacio, en la siguiente parte estarán en la planta baj
 
 ### Por fin algo que saquear
 
-De normal el mobiliario y la decoración del palacio son tremendamente sobrios, como el propio Patricio, pero por fin han entrado en una habitación con algo que digno de ser robado, quizas, sean los incunables de la biblioteca de palacio, las cuberterías de plata de la cocina o las sabanas de hilo de Djelibeibi y las cortinas de terciopelo de los dormitorios.
+De normal el mobiliario y la decoración del palacio son tremendamente sobrios, como el propio Patricio, pero por fin los asaltantes han entrado en una habitación con algo que digno de ser robado, quizas, sean los incunables de la biblioteca de palacio, las cuberterías de plata de la cocina o las sabanas de hilo de Djelibeibi y las cortinas de terciopelo de los dormitorios.
 
-XXX
+Al entrar, todas las asaltantes les mirarán raro, pero cuando vean que no son guardas seguirán con su saqueo.
 
-Recuerda que lo que roben tendrán que llevarlo todo el tiempo. Si han robado las alfombrillas de baño del patricio, que lo harán, pues irán cargados con ellas hasta el final del capítulo.
+Tus jugadoras podrán continuar su aventura o ayudar con el saqueo. La cuestión es que, las pequeñas pequeñas ya se han robado, tan sencillo como meterlos en tus bolsillos. Solo quedan cosas de gran tamaño, así que tus jugadoras solo van a poder llevarse cosas como un violonchelo, una alfombra, una representación esférica de Mundodisco, etc.
+
+Recuerda que lo que roben tendrán que llevarlo todo el tiempo. Si han robado las alfombrillas de baño del patricio, que lo harán, pues irán cargados con ellas hasta el final del capítulo si luego quieren luego venderlo o colocarlo en una pared de su casa.
 
 ```
 ¡Swiper, no robes!
 ```
 **Dora, la exploradora**
-
-### Una cena de picoteo
-
-La turba ha encontrado la despensa y la bodega y están trayendo todo lo que pueden a la habitación actual. Han retirado muebles, sillones y han dejado en el centro solo mesas, donde dejan la bebida y la comida. Es un auténtico banquete.
-
-XXX
 
 ### Martillo de demolición 
 
@@ -1302,21 +1298,39 @@ Un grupo de asaltantes ha traído picos y palas y están buscando el tesoro del 
 
 Están golpeando y tirando paredes abajo, sin ningún tipo de plan o estrategia y podrían hasta derribar partes del palacio.
 
-XXX
+Tus jugadoras pueden unirse a la búsqueda del tesoro, conseguir armas improvisadas entre el equipo de construcción y destrucción o incluso acceder con los martillos de demolición a algún sitio al que no puedan acceder.
 
 
+
+[![Banquete](./images/banquete.jpg "Banquete")](https://www.magnific.com/free-vector/castle-hall-with-king-queen-eat-lunch-feast-table-with-food-banquet-party_2891036.htm "Banquete")
+
+### Una cena de picoteo
+
+La turba ha encontrado la despensa y la bodega y están trayendo todo lo que pueden a la habitación actual. Han retirado muebles, sillones y han dejado en el centro solo mesas, donde dejan la bebida y la comida. Es un auténtico banquete.
+
+Tus jugadoras podrán descansar un poco y darse un buen festín con las vituallas de la despensa y bodega del Patricio. Lo que pasa es que las cosas buenas se han acabado, quedan los platos raros que traían las misiones diplomáticas extranjeras que visitan al Patricio. Ejemplos:
+
+* Masa de pan circular hecha al horno con tomate queso y una fruta tropical llamada piña.
+* Arroz con cosas en una sartén super grande con chorizo, guisantes y pimientos.
+* Masas fritas alargadas y azucaradas para untar en leche con cacao o café.
 
 ### Día de puertas abiertas
 
 Ankh-Morpork está lleno de jetas, aunque ellos prefieren llamarse emprendedoras. Así que una de esas emprendedoras ya ha montado un día de puertas abiertas para vender o alquilar el palacio patricial.
 
-XXX
+Al entrar en la habitación y tipo desaliñado que se llama Scamus Scamusson, con el pelo sucio, sin afeitar y un traje que no es de su talla y con manchas de mostaza, les dirá que pases.
+
+Les explicará la arquitectura del lugar, sus posibilidades habitacionales y de alquiler, incluso si ya han conocido a los turistas del freetour, les dirá que podrían montar un hotel. Les dirá que pueden pujar por el palacio si dejan una señal de 2.000 dólares.
+
+Que sea o no sea una estafa y hasta llega la estafa, es cosa tuya como directora de juego. 
 
 ### Freetour
 
 Hace ya años de la visita de Dosflores, el primer turista de Ankh-Morpork, pero el Patricio Vetinari voy el potencial el turismo para sacar dinero y alienar a los habitantes. Así que hace ha montado un tour turístico que lleva a los turistas por las partes más importantes del palacio.
 
-Tus jugadoras se van a encontrar a un grupo de personas con ropas raras, cámaras XXX y bolsas de compras, siguiendo a un afable personaje que no para de señalar y hablar con una banderola que pone «Tour por el palacio de Patricio» y una lata que pone «Propinas».
+![Bandera Free tour](./images/freetour.png)
+
+Tus jugadoras se van a encontrar a un grupo de personas con ropas raras, iconógrafos y bolsas de compras, siguiendo a un afable personaje que no para de señalar y hablar con una banderola que pone «Tour por el palacio de Patricio» y una lata que pone «Propinas».
 
 
 
@@ -1841,7 +1855,8 @@ Estoy usando imágenes con licencia CC y siguiendo la licencia paso a atribuirla
 * [Antorchas](https://www.magnific.com/free-vector/hands-holding-medieval-torches_395245795.htm) por [upklyak](https://www.magnific.com/author/upklyak) 
 * [Horca](https://www.magnific.com/free-vector/garden-farm-worker-tools-set_419127791.htm) por [upklyak](https://www.magnific.com/author/upklyak) 
 * [Fuego](https://www.magnific.com/free-vector/fire-sparks-flying-black-background_402878551.htm) por [upklyak](https://www.magnific.com/author/upklyak)
-+ [Puesto del mercado](https://pixabay.com/es/illustrations/mercado-puesto-tienda-frutas-7173675/) por [anaterate](https://pixabay.com/es/users/anaterate-2348028/)
+* [Puesto del mercado](https://pixabay.com/es/illustrations/mercado-puesto-tienda-frutas-7173675/) por [anaterate](https://pixabay.com/es/users/anaterate-2348028/)
+* [Banquete](https://www.magnific.com/free-vector/castle-hall-with-king-queen-eat-lunch-feast-table-with-food-banquet-party_2891036.htm) por [vectorpocket](https://www.magnific.com/author/vectorpocket)
 
 Si hay algún error o se me ha colado alguna imagen hecha con IA generativa, hacédmelo saber para corregirlo.
 

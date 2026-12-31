@@ -1,34 +1,27 @@
-### Por fin algo que saquear
+## Caída del Patricio Vetinari y ascenso del Patricio Moreless
 
-De normal el mobiliario y la decoración del palacio son tremendamente sobrios, como el propio Patricio, pero por fin han entrado en una habitación con algo que digno de ser robado, quizas, sean los incunables de la biblioteca de palacio, las cuberterías de plata de la cocina o las sabanas de hilo de Djelibeibi y las cortinas de terciopelo de los dormitorios.
+\conc
+
+Y como ya dijimos tus jugadoras acaban en al principio de las escaleras de la torre del homenaje del palacio patricial. Un par de pisos por arriba Wilbuck lidera la turba que quiere acabar con la vida del Patricio Vetinari por subir los impuestos al consumo de los pepinillos encurtidos cortados en rodajas para su uso en la preparación de las famosas salchichas en bollo de Ankh-Morpork.
+
+> Visto así parece una tontería y lo es, pero tus jugadoras podrán decir que estuvieron en las revueltas que derrocaron a un tirano que puso precios prohibitivos a un alimento de no-primera necesidad.
 
 XXX
 
-Recuerda que lo que roben tendrán que llevarlo todo el tiempo. Si han robado las alfombrillas de baño del patricio, que lo harán, pues irán cargados con ellas hasta el final del capítulo.
+### Havelock Vetinari puede que esta vez no caiga de pies
+
+XXX
+
+Si en las escenas anteriores lo han hecho terriblemente mal y han perdido mucho tiempo, pues no van a llegar tiempo para poder decidir si tratan de salvar a Vetinari o dejan que la turba lo atrape.
+
+### El nuevo Patricio Moreless
+
+Seamos sinceros, más que una escena, esto es una cinemática, en la que tus jugadoras poco o nada van a poder hacer. Wilbuck se autoproclamará como nuevo Patricio, mientras tus jugadoras escapan con Vetinari, si han podido salvarlo de la turba que quería acabar con él, o viendo como es sepultado en grilletes y cadenas y enviado a las mazmorras de palacio. 
+
 
 ```
-¡Swiper, no robes!
+Esta leche está pasada —dijo Om —. Dicen que Efebia es una democracia, ¿no? Pues a esta leche se le debería permitir votar.
 ```
-**Dora, la exploradora**
-
-### Una cena de picoteo
-
-La turba ha encontrado la despensa y la bodega y están trayendo todo lo que pueden a la habitación actual. Han retirado muebles, sillones y han dejado en el centro solo mesas, donde dejan la bebida y la comida. Es un auténtico banquete.
-
-XXX
-
-### Martillo de demolición 
-
-Un grupo de asaltantes ha traído picos y palas y están buscando el tesoro del Patricio. En algún sitio tiene que haber una sala secreta o una caja fuerte donde el patricio guarde las pingües ganancias de su impuesto a los pepinillos.
-
-Están golpeando y tirando paredes abajo, sin ningún tipo de plan o estrategia y podrían hasta derribar partes del palacio.
-
-XXX
-
-\sp
-
-### Día de puertas abiertas
-
-Ankh-Morpork está lleno de jetas, aunque ellos prefieren llamarse emprendedoras. Así que una de esas emprendedoras ya ha montado un día de puertas abiertas para vender o alquilar el palacio patricial.
+**Om, tortuga/dios**
 
 XXX

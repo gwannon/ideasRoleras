@@ -58,7 +58,8 @@ Estoy usando imágenes con licencia CC y siguiendo la licencia paso a atribuirla
 * [Antorchas](https://www.magnific.com/free-vector/hands-holding-medieval-torches_395245795.htm) por [upklyak](https://www.magnific.com/author/upklyak) 
 * [Horca](https://www.magnific.com/free-vector/garden-farm-worker-tools-set_419127791.htm) por [upklyak](https://www.magnific.com/author/upklyak) 
 * [Fuego](https://www.magnific.com/free-vector/fire-sparks-flying-black-background_402878551.htm) por [upklyak](https://www.magnific.com/author/upklyak)
-+ [Puesto del mercado](https://pixabay.com/es/illustrations/mercado-puesto-tienda-frutas-7173675/) por [anaterate](https://pixabay.com/es/users/anaterate-2348028/)
+* [Puesto del mercado](https://pixabay.com/es/illustrations/mercado-puesto-tienda-frutas-7173675/) por [anaterate](https://pixabay.com/es/users/anaterate-2348028/)
+* [Banquete](https://www.magnific.com/free-vector/castle-hall-with-king-queen-eat-lunch-feast-table-with-food-banquet-party_2891036.htm) por [vectorpocket](https://www.magnific.com/author/vectorpocket)
 
 Si hay algún error o se me ha colado alguna imagen hecha con IA generativa, hacédmelo saber para corregirlo.
 
