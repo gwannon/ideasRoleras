@@ -70,7 +70,7 @@ Con la cantidad de encuestas rellenadas, Wilbuck necesita más almacenes de dato
 
 Las encuestas censales y con tres almacenes de datos conectados, el proyecto democrático de Wilbuck va viento en poca. En el momento que consigue 5621 encuestas rellenadas las lanza a su red almacenes conectados y consigue los porcentajes necesarios para poder montar una revuelta popular que deponga al Patricio Vetinari y le nombren a él como nuevo Patricio de la ciudad.
 
-Cuando descubran todo el plan de Wilbuck, debería ser demasiado tarde para pararlo y tus jugadoras tendrán que enfrentarse a todo tipo de pillaje, disturbios, incendios por toda la ciudad hasta acabar en el palacio del Patricio.Allí verán como Moreless se convierte en el nuevo Patricio, tras la fuga del Patricio Vetinari.
+Cuando descubran todo el plan de Wilbuck, debería ser demasiado tarde para pararlo y tus jugadoras tendrán que enfrentarse a todo tipo de pillaje, disturbios, incendios por toda la ciudad hasta acabar en el palacio del Patricio. Allí verán como Moreless se convierte en el nuevo Patricio, tras la fuga del Patricio Vetinari.
 
 Wilbuck se ha quitado la máscara y enseñado sus cartas. Todo el tiempo quería hacerse el nuevo dirigente de la ciudad. Tus jugadoras han sido engañadas y, pensando que ayudaban a la ciudad y la hacían más libre y democrática multipersonal (ya es unipersonal), se darán cuenta de que han ayudado a que un nuevo tirano se quede con la ciudad.
 
@@ -226,7 +226,7 @@ Cuando consiga tener un censo lo suficientemente grande, podrá usar su magia po
 
 «La gran campaña de Mundodisco» es una campaña NO OFICIAL creado por [Gwannon](https://gwannon.com) para «Terry Pratchett’s Discworld: Adventures in Ankh-Morpork» de la editorial Modiphius. Está preparada para una directora de juego y de 1 a 4 jugadoras con personajes recién creados o muy poca experiencia.
 
-La campaña trae en sus 72 páginas reglas de específicas de creación de personajes, una nueva forma de magia, la Esta-Listica, una campaña estructurada en 6 capítulos con sus PNJ y cameos, muchísimos cameos.
+La campaña trae en sus 82 páginas reglas de específicas de creación de personajes, una nueva forma de magia, la Esta-Listica, una campaña estructurada en 6 capítulos con sus PNJ y cameos, muchísimos cameos.
 
 La campaña se entrega sin haber sido testeada para nada. Como autor, si testeara lo que escribo, sería de esos que testea sus juegos.
 
