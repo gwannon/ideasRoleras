@@ -34,6 +34,14 @@ XXX
 
 XXX
 
+## Dando el tono a la partida
+
+XXX
+
+En los comics de Ibáñez hay montones de carteles con frases tontas, pero esos carteles han sido sustituidos por graffitis.
+
+XXX
+
 [![Sello de Pergeñado con Inteligencia humana por Ángel G. Ropero](./images/pergenado.png 'Sello de Pergeñado con Inteligencia humana por Ángel G. Ropero')](https://bsky.app/profile/angelgropero.bsky.social 'Sello de Pergeñado con Inteligencia humana por Ángel G. Ropero')
 
 ## Mermelada rolera de Seppu 2027
