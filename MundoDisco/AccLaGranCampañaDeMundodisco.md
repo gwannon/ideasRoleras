@@ -70,7 +70,7 @@ Con la cantidad de encuestas rellenadas, Wilbuck necesita más almacenes de dato
 
 Las encuestas censales y con tres almacenes de datos conectados, el proyecto democrático de Wilbuck va viento en poca. En el momento que consigue 5621 encuestas rellenadas las lanza a su red almacenes conectados y consigue los porcentajes necesarios para poder montar una revuelta popular que deponga al Patricio Vetinari y le nombren a él como nuevo Patricio de la ciudad.
 
-Cuando descubran todo el plan de Wilbuck, debería ser demasiado tarde para pararlo y tus jugadoras tendrán que enfrentarse a todo tipo de pillaje, disturbios, incendios por toda la ciudad hasta acabar en el palacio del Patricio.Allí verán como Moreless se convierte en el nuevo Patricio, tras la fuga del Patricio Vetinari.
+Cuando descubran todo el plan de Wilbuck, debería ser demasiado tarde para pararlo y tus jugadoras tendrán que enfrentarse a todo tipo de pillaje, disturbios, incendios por toda la ciudad hasta acabar en el palacio del Patricio. Allí verán como Moreless se convierte en el nuevo Patricio, tras la fuga del Patricio Vetinari.
 
 Wilbuck se ha quitado la máscara y enseñado sus cartas. Todo el tiempo quería hacerse el nuevo dirigente de la ciudad. Tus jugadoras han sido engañadas y, pensando que ayudaban a la ciudad y la hacían más libre y democrática multipersonal (ya es unipersonal), se darán cuenta de que han ayudado a que un nuevo tirano se quede con la ciudad.
 
@@ -1310,7 +1310,7 @@ La turba ha encontrado la despensa y la bodega y están trayendo todo lo que pue
 
 Tus jugadoras podrán descansar un poco y darse un buen festín con las vituallas de la despensa y bodega del Patricio. Lo que pasa es que las cosas buenas se han acabado, quedan los platos raros que traían las misiones diplomáticas extranjeras que visitan al Patricio. Ejemplos:
 
-* Masa de pan circular hecha al horno con tomate queso y una fruta tropical llamada piña.
+* Masa de pan circular hecha al horno con tomate, queso y una fruta tropical llamada piña.
 * Arroz con cosas en una sartén super grande con chorizo, guisantes y pimientos.
 * Masas fritas alargadas y azucaradas para untar en leche con cacao o café.
 
@@ -1344,6 +1344,8 @@ Y como ya dijimos tus jugadoras acaban en al principio de las escaleras de la to
 
 > Visto así parece una tontería y lo es, pero tus jugadoras podrán decir que estuvieron en las revueltas que derrocaron a un tirano que puso precios prohibitivos a un alimento de no-primera necesidad.
 
+El principal problema es llegar a la parte de arriba de la escalera y son varios pisos de escaleras llenas de gente.
+
 XXX
 
 ### Havelock Vetinari puede que esta vez no caiga de pies
@@ -1356,13 +1358,28 @@ Si en las escenas anteriores lo han hecho terriblemente mal y han perdido mucho 
 
 Seamos sinceros, más que una escena, esto es una cinemática, en la que tus jugadoras poco o nada van a poder hacer. Wilbuck se autoproclamará como nuevo Patricio, mientras tus jugadoras escapan con Vetinari, si han podido salvarlo de la turba que quería acabar con él, o viendo como es sepultado en grilletes y cadenas y enviado a las mazmorras de palacio. 
 
-
 ```
 Esta leche está pasada —dijo Om —. Dicen que Efebia es una democracia, ¿no? Pues a esta leche se le debería permitir votar.
 ```
 **Om, tortuga/dios**
 
 XXX
+
+
+
+
+
+## Y si tus jugadoras han pasado del tema
+
+
+
+Pues oye, si no han querido seguir la trama y ver qué estaba haciendo Moreless y qué pasaba con Vetinari, pues nada, no tienen por qué hacerlo. Simplemente nárrales lo que pasa y añade que tras tomar el poder, el nuevo patricio ha puesto precio a su cabeza por traición. Wilbuck teme que sus antiguos ayudantes sepan demasiado y puedan hacer algo que le haga caer.
+
+Eso debería dejarlos de nuevo en la situación perfecta para empezar el capítulo 5, son prófugos buscados por el nuevo patricio y deben buscar la manera de derrocarlo para volver a sus vidas normales.
+
+Si pasan de combatir la nueva situación y, por ejemplo, deciden marcharse de Ankh Morpork para evitar ser apresados, pues nada ya lo has intentado una vez. Cierra ya la campaña, pensad un nuevo juego al que jugar y a hacer PJ nuevos.
+
+> En cierta medida, la conducta de tus jugadoras es hasta normal, las invasiones de la ciudad y los intentos de derrocar al patricio son tan frecuentes que la gente ya ni se inmuta, es que lo se llama el efecto «Los problemas crecen». Ankh Morpork, en cierta medida, es como las comedias familiares de los 80, por muchos eventos importantes o radicales que pasen durante el capítulo, en el siguiente capítulo todo sigue igual.
 
 
 
@@ -1418,13 +1435,35 @@ XXX
 
 
 
+En pocas semanas tras la caída de Vetinari, la ciudad se ha convertido en un desastre total, Todos los males de la ciudad se pueden clasificar en tres grupos: 
+
+1. Cosas que no funcionan porque solo Vetinari sabía cómo hacerlas funcionar.
+2. Cosas que van mal porque Moreless no sabe cómo hacerlas.
+3. Por último, desastres debidos a los almacenes de datos.
+
+El primer grupo ya es conocido por las propias ciudadanas de Ankh-Morpork. Cada vez que un ejército invasor llega a la ciudad y la invade, cosa que nunca se evita, deponen al Patricio y se ponen a manejar a la ciudad. En seguida todo empieza a ir mal y el invasor termina por restituir al Patricio, porque es el único que sbe mover los hilos para que todo funcione. Poco a poco el patricio se adueña de nuevo del poder y la ciudad asimila al ejército invasor.
+
+> Es famoso el caso de la XIII legión del antiguo Imperio Exemio, que fue enviado a acabar con las revueltas campesinas en una esquina de su imperio. La legión se perdió y acabo tomando Ankh-Morpork, que, como hace siempre, asimiló a la legión invasora. Hoy en día el barrio exemio es famoso por su vino, por sus platos de fideos largos y por sus discos de masa con tomate y queso. Los historiadores exemios tuvieron que inventarse una historia de que la Legión se perdió y que seguramente acabaron en algún continente perdido, para no tener que reconocer que la mayoría de sus soldados acabaron borrachos y sin dinero en las tabernas de Ankh-Morpork.
+
+El último punto son los desastres e incidentes que han provocado los almacenes de datos. Los almacenes de datos están gestionados por millones geniecillos ultrarrápidos que buscan los datos que Wilbuck requiere en segundos. Estos diablillos gastan muchísima agua para beber y asearse y eso está secando los manantiales de la ciudad. Además, comen muchísimos y defecan mucho más y sus purines acaban en el Ankh. Eso hace que en el Ankh huela aún peor y ya no se pueda ni pescar con un arpón andando sobre la superficie.
+
 XXX
 
-Los almacenes de datos están gestionados por millones geniecillos ultrarrápidos que buscan los datos que Wilbuck requiere en segundos. Estos diablillos gastan muchísima agua para beber y asearse y eso está secando los manantiales de la ciudad. Además, comen muchísimos y defecan mucho más y sus purines acaban en el Ankh. Eso hace que en el Ankh huela aún peor y ya no se pueda ni pescar con un arpón andando sobre la superficie.
+
+
+### Las políticas del Patricio Moreless
 
 XXX
 
 Wilbuck sabe tanto que puede predecir cualquier cosa y con sus agentes censales, controla como puede a la población de la ciudad.
+
+XXX
+
+
+
+## Creando La Résistance
+
+
 
 XXX
 
@@ -1442,17 +1481,7 @@ XXX
 
 Tus jugadoras recordarán de cuando pidieron un permiso de obra para conectar dos almacenes de datos mediante una tubería, pues otra forma de sabotearlos es hacer una misión subacuática en el río Ankh y cortar esas tuberías. Sabotear las tuberías no es complicado, lo complicado es sumergirte en sus «poco-líquidas-tirando-a-sólidas» aguas. Además, aquí si tienes que «nadar y guardar la ropa», porque como te descuides te la roban de verdad.
 
-
-
 > En realidad nadie se sumerge en el Ankh, solo cavan hasta llegar al fondo, pero si les repites muchas veces lo de sumergirse seguramente no pensarán fuera de la caja y se buscarán la manera de bucear hasta el fondo. Seguro que las locuras que se les ocurran son mucho más divertidas que coger una pala y hacer un hoyo. Si las ves muy desesperadas, ríete de ellas y diles que se pongan a cavar.
-
-XXX
-
-
-
-## Si no se han rebelado
-
-
 
 XXX
 
@@ -1857,6 +1886,7 @@ Estoy usando imágenes con licencia CC y siguiendo la licencia paso a atribuirla
 * [Fuego](https://www.magnific.com/free-vector/fire-sparks-flying-black-background_402878551.htm) por [upklyak](https://www.magnific.com/author/upklyak)
 * [Puesto del mercado](https://pixabay.com/es/illustrations/mercado-puesto-tienda-frutas-7173675/) por [anaterate](https://pixabay.com/es/users/anaterate-2348028/)
 * [Banquete](https://www.magnific.com/free-vector/castle-hall-with-king-queen-eat-lunch-feast-table-with-food-banquet-party_2891036.htm) por [vectorpocket](https://www.magnific.com/author/vectorpocket)
+* [Noche sobre el distrito pobre](https://www.deviantart.com/artofragnar/art/Night-over-the-poor-district-411611698) por [artOfRagnar](https://www.deviantart.com/artofragnar/)
 
 Si hay algún error o se me ha colado alguna imagen hecha con IA generativa, hacédmelo saber para corregirlo.
 
@@ -1875,7 +1905,7 @@ Pues, esto es muy sencillo. Después de leerte toda la campaña y ver de qué tr
 
 «La gran campaña de Mundodisco» es una campaña NO OFICIAL creado por [Gwannon](https://gwannon.com) para «Terry Pratchett’s Discworld: Adventures in Ankh-Morpork» de la editorial Modiphius. Está preparada para una directora de juego y de 1 a 4 jugadoras con personajes recién creados o muy poca experiencia.
 
-La campaña trae en sus 72 páginas reglas de específicas de creación de personajes, una nueva forma de magia, la Esta-Listica, una campaña estructurada en 6 capítulos con sus PNJ y cameos, muchísimos cameos.
+La campaña trae en sus 83 páginas reglas de específicas de creación de personajes, una nueva forma de magia, la Esta-Listica, una campaña estructurada en 6 capítulos con sus PNJ y cameos, muchísimos cameos.
 
 La campaña se entrega sin haber sido testeada para nada. Como autor, si testeara lo que escribo, sería de esos que testea sus juegos.
 

@@ -240,7 +240,7 @@ La turba ha encontrado la despensa y la bodega y están trayendo todo lo que pue
 
 Tus jugadoras podrán descansar un poco y darse un buen festín con las vituallas de la despensa y bodega del Patricio. Lo que pasa es que las cosas buenas se han acabado, quedan los platos raros que traían las misiones diplomáticas extranjeras que visitan al Patricio. Ejemplos:
 
-* Masa de pan circular hecha al horno con tomate queso y una fruta tropical llamada piña.
+* Masa de pan circular hecha al horno con tomate, queso y una fruta tropical llamada piña.
 * Arroz con cosas en una sartén super grande con chorizo, guisantes y pimientos.
 * Masas fritas alargadas y azucaradas para untar en leche con cacao o café.
 
@@ -274,6 +274,8 @@ Y como ya dijimos tus jugadoras acaban en al principio de las escaleras de la to
 
 > Visto así parece una tontería y lo es, pero tus jugadoras podrán decir que estuvieron en las revueltas que derrocaron a un tirano que puso precios prohibitivos a un alimento de no-primera necesidad.
 
+El principal problema es llegar a la parte de arriba de la escalera y son varios pisos de escaleras llenas de gente.
+
 XXX
 
 ### Havelock Vetinari puede que esta vez no caiga de pies
@@ -286,13 +288,28 @@ Si en las escenas anteriores lo han hecho terriblemente mal y han perdido mucho 
 
 Seamos sinceros, más que una escena, esto es una cinemática, en la que tus jugadoras poco o nada van a poder hacer. Wilbuck se autoproclamará como nuevo Patricio, mientras tus jugadoras escapan con Vetinari, si han podido salvarlo de la turba que quería acabar con él, o viendo como es sepultado en grilletes y cadenas y enviado a las mazmorras de palacio. 
 
-
 ```
 Esta leche está pasada —dijo Om —. Dicen que Efebia es una democracia, ¿no? Pues a esta leche se le debería permitir votar.
 ```
 **Om, tortuga/dios**
 
 XXX
+
+\sp
+
+\sinc
+
+## Y si tus jugadoras han pasado del tema
+
+\conc
+
+Pues oye, si no han querido seguir la trama y ver qué estaba haciendo Moreless y qué pasaba con Vetinari, pues nada, no tienen por qué hacerlo. Simplemente nárrales lo que pasa y añade que tras tomar el poder, el nuevo patricio ha puesto precio a su cabeza por traición. Wilbuck teme que sus antiguos ayudantes sepan demasiado y puedan hacer algo que le haga caer.
+
+Eso debería dejarlos de nuevo en la situación perfecta para empezar el capítulo 5, son prófugos buscados por el nuevo patricio y deben buscar la manera de derrocarlo para volver a sus vidas normales.
+
+Si pasan de combatir la nueva situación y, por ejemplo, deciden marcharse de Ankh Morpork para evitar ser apresados, pues nada ya lo has intentado una vez. Cierra ya la campaña, pensad un nuevo juego al que jugar y a hacer PJ nuevos.
+
+> En cierta medida, la conducta de tus jugadoras es hasta normal, las invasiones de la ciudad y los intentos de derrocar al patricio son tan frecuentes que la gente ya ni se inmuta, es que lo se llama el efecto «Los problemas crecen». Ankh Morpork, en cierta medida, es como las comedias familiares de los 80, por muchos eventos importantes o radicales que pasen durante el capítulo, en el siguiente capítulo todo sigue igual.
 
 \sp
 

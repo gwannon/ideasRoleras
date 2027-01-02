@@ -60,6 +60,7 @@ Estoy usando imágenes con licencia CC y siguiendo la licencia paso a atribuirla
 * [Fuego](https://www.magnific.com/free-vector/fire-sparks-flying-black-background_402878551.htm) por [upklyak](https://www.magnific.com/author/upklyak)
 * [Puesto del mercado](https://pixabay.com/es/illustrations/mercado-puesto-tienda-frutas-7173675/) por [anaterate](https://pixabay.com/es/users/anaterate-2348028/)
 * [Banquete](https://www.magnific.com/free-vector/castle-hall-with-king-queen-eat-lunch-feast-table-with-food-banquet-party_2891036.htm) por [vectorpocket](https://www.magnific.com/author/vectorpocket)
+* [Noche sobre el distrito pobre](https://www.deviantart.com/artofragnar/art/Night-over-the-poor-district-411611698) por [artOfRagnar](https://www.deviantart.com/artofragnar/)
 
 Si hay algún error o se me ha colado alguna imagen hecha con IA generativa, hacédmelo saber para corregirlo.
 
